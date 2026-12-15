@@ -124,6 +124,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowndegrees_to_turns_1() {
+		let result: f64 = angle::degrees::to_turns(1100.0);
+		assert_approx_eq!(3.055555555556, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndegrees_to_turns_2() {
+		let result: f64 = angle::degrees::to_turns(2500.0);
+		assert_approx_eq!(6.944444444444, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndegrees_to_turns_3() {
+		let result: f64 = angle::degrees::to_turns(987.6);
+		assert_approx_eq!(2.743333333333, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngradians_to_degrees_1() {
 		let result: f64 = angle::gradians::to_degrees(5.6);
 		assert_approx_eq!(5.04, result, 0.01);
@@ -225,6 +246,27 @@ mod tests {
 	fn it_convert_knowngradians_to_seconds_of_arc_3() {
 		let result: f64 = angle::gradians::to_seconds_of_arc(5.1);
 		assert_approx_eq!(16524.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngradians_to_turns_1() {
+		let result: f64 = angle::gradians::to_turns(2500.0);
+		assert_approx_eq!(6.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngradians_to_turns_2() {
+		let result: f64 = angle::gradians::to_turns(3660.0);
+		assert_approx_eq!(9.15, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngradians_to_turns_3() {
+		let result: f64 = angle::gradians::to_turns(789.0);
+		assert_approx_eq!(1.9725, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -341,6 +383,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmilliradians_to_turns_1() {
+		let result: f64 = angle::milliradians::to_turns(17000.0);
+		assert_approx_eq!(2.705634032562, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliradians_to_turns_2() {
+		let result: f64 = angle::milliradians::to_turns(7130.0);
+		assert_approx_eq!(1.134774744245, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliradians_to_turns_3() {
+		let result: f64 = angle::milliradians::to_turns(8125.0);
+		assert_approx_eq!(1.293133912622, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownminute_of_arc_to_degrees_1() {
 		let result: f64 = angle::minute_of_arc::to_degrees(89.0);
 		assert_approx_eq!(1.48333, result, 0.01);
@@ -442,6 +505,27 @@ mod tests {
 	fn it_convert_knownminute_of_arc_to_seconds_of_arc_3() {
 		let result: f64 = angle::minute_of_arc::to_seconds_of_arc(901.6);
 		assert_approx_eq!(54096.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminute_of_arc_to_turns_1() {
+		let result: f64 = angle::minute_of_arc::to_turns(81250.0);
+		assert_approx_eq!(3.761574074074, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminute_of_arc_to_turns_2() {
+		let result: f64 = angle::minute_of_arc::to_turns(55550.0);
+		assert_approx_eq!(2.571759259259, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminute_of_arc_to_turns_3() {
+		let result: f64 = angle::minute_of_arc::to_turns(78900.0);
+		assert_approx_eq!(3.652777777778, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -558,6 +642,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownradians_to_turns_1() {
+		let result: f64 = angle::radians::to_turns(7.0);
+		assert_approx_eq!(1.114084601643, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownradians_to_turns_2() {
+		let result: f64 = angle::radians::to_turns(8.1);
+		assert_approx_eq!(1.289155039044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownradians_to_turns_3() {
+		let result: f64 = angle::radians::to_turns(812.5);
+		assert_approx_eq!(129.3133912622, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownseconds_of_arc_to_degrees_1() {
 		let result: f64 = angle::seconds_of_arc::to_degrees(900.0);
 		assert_approx_eq!(0.25, result, 0.01);
@@ -659,6 +764,153 @@ mod tests {
 	fn it_convert_knownseconds_of_arc_to_minute_of_arc_3() {
 		let result: f64 = angle::seconds_of_arc::to_minute_of_arc(8091.0);
 		assert_approx_eq!(134.85, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_of_arc_to_turns_1() {
+		let result: f64 = angle::seconds_of_arc::to_turns(1.2e+7);
+		assert_approx_eq!(9.259259259259, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_of_arc_to_turns_2() {
+		let result: f64 = angle::seconds_of_arc::to_turns(5.555e+6);
+		assert_approx_eq!(4.286265432099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_of_arc_to_turns_3() {
+		let result: f64 = angle::seconds_of_arc::to_turns(1.1e+7);
+		assert_approx_eq!(8.487654320988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_degrees_1() {
+		let result: f64 = angle::turns::to_degrees(19.99);
+		assert_approx_eq!(7196.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_degrees_2() {
+		let result: f64 = angle::turns::to_degrees(5.08);
+		assert_approx_eq!(1828.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_degrees_3() {
+		let result: f64 = angle::turns::to_degrees(98.76);
+		assert_approx_eq!(35553.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_radians_1() {
+		let result: f64 = angle::turns::to_radians(90.9);
+		assert_approx_eq!(571.1415444226, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_radians_2() {
+		let result: f64 = angle::turns::to_radians(12.0);
+		assert_approx_eq!(75.39822368616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_radians_3() {
+		let result: f64 = angle::turns::to_radians(3.3);
+		assert_approx_eq!(20.73451151369, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_gradians_1() {
+		let result: f64 = angle::turns::to_gradians(55.55);
+		assert_approx_eq!(22220.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_gradians_2() {
+		let result: f64 = angle::turns::to_gradians(8.1);
+		assert_approx_eq!(3240.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_gradians_3() {
+		let result: f64 = angle::turns::to_gradians(1.1);
+		assert_approx_eq!(440.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_milliradians_1() {
+		let result: f64 = angle::turns::to_milliradians(12.0);
+		assert_approx_eq!(75398.22368616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_milliradians_2() {
+		let result: f64 = angle::turns::to_milliradians(81.25);
+		assert_approx_eq!(510508.8062083, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_milliradians_3() {
+		let result: f64 = angle::turns::to_milliradians(36.6);
+		assert_approx_eq!(229964.5822428, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_minute_of_arc_1() {
+		let result: f64 = angle::turns::to_minute_of_arc(7.13);
+		assert_approx_eq!(154008.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_minute_of_arc_2() {
+		let result: f64 = angle::turns::to_minute_of_arc(8.125);
+		assert_approx_eq!(175500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_minute_of_arc_3() {
+		let result: f64 = angle::turns::to_minute_of_arc(12.0);
+		assert_approx_eq!(259200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_seconds_of_arc_1() {
+		let result: f64 = angle::turns::to_seconds_of_arc(0.1999);
+		assert_approx_eq!(259070.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_seconds_of_arc_2() {
+		let result: f64 = angle::turns::to_seconds_of_arc(0.08125);
+		assert_approx_eq!(105300.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownturns_to_seconds_of_arc_3() {
+		let result: f64 = angle::turns::to_seconds_of_arc(0.333);
+		assert_approx_eq!(431568.0, result, 0.01);
 	}
 
 }

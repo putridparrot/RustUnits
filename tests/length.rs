@@ -180,6 +180,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowncentimetres_to_micrometres_1() {
+		let result: f64 = length::centimetres::to_micrometres(64.0);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncentimetres_to_micrometres_2() {
+		let result: f64 = length::centimetres::to_micrometres(12.0);
+		assert_approx_eq!(120000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncentimetres_to_micrometres_3() {
+		let result: f64 = length::centimetres::to_micrometres(55.55);
+		assert_approx_eq!(555500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncentimetres_to_nanometres_1() {
+		let result: f64 = length::centimetres::to_nanometres(0.011);
+		assert_approx_eq!(110000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncentimetres_to_nanometres_2() {
+		let result: f64 = length::centimetres::to_nanometres(0.0789);
+		assert_approx_eq!(789000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncentimetres_to_nanometres_3() {
+		let result: f64 = length::centimetres::to_nanometres(0.042195);
+		assert_approx_eq!(421950.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownfeet_to_millimetres_1() {
 		let result: f64 = length::feet::to_millimetres(0.3);
 		assert_approx_eq!(91.44, result, 0.01);
@@ -344,6 +386,48 @@ mod tests {
 	fn it_convert_knownfeet_to_nautical_miles_3() {
 		let result: f64 = length::feet::to_nautical_miles(1000.0);
 		assert_approx_eq!(0.164579, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_micrometres_1() {
+		let result: f64 = length::feet::to_micrometres(0.713);
+		assert_approx_eq!(217322.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_micrometres_2() {
+		let result: f64 = length::feet::to_micrometres(2.5);
+		assert_approx_eq!(762000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_micrometres_3() {
+		let result: f64 = length::feet::to_micrometres(0.42195);
+		assert_approx_eq!(128610.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_nanometres_1() {
+		let result: f64 = length::feet::to_nanometres(0.0009876);
+		assert_approx_eq!(301020.48, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_nanometres_2() {
+		let result: f64 = length::feet::to_nanometres(0.00067);
+		assert_approx_eq!(204216.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownfeet_to_nanometres_3() {
+		let result: f64 = length::feet::to_nanometres(0.0005555);
+		assert_approx_eq!(169316.4, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -516,6 +600,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowninches_to_micrometres_1() {
+		let result: f64 = length::inches::to_micrometres(9.09);
+		assert_approx_eq!(230886.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_to_micrometres_2() {
+		let result: f64 = length::inches::to_micrometres(4.2195);
+		assert_approx_eq!(107175.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_to_micrometres_3() {
+		let result: f64 = length::inches::to_micrometres(17.0);
+		assert_approx_eq!(431800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_to_nanometres_1() {
+		let result: f64 = length::inches::to_nanometres(0.00909);
+		assert_approx_eq!(230886.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_to_nanometres_2() {
+		let result: f64 = length::inches::to_nanometres(0.0081);
+		assert_approx_eq!(205740.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_to_nanometres_3() {
+		let result: f64 = length::inches::to_nanometres(0.0042195);
+		assert_approx_eq!(107175.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilometres_to_millimetres_1() {
 		let result: f64 = length::kilometres::to_millimetres(0.09);
 		assert_approx_eq!(90000.0, result, 0.01);
@@ -680,6 +806,48 @@ mod tests {
 	fn it_convert_knownkilometres_to_nautical_miles_3() {
 		let result: f64 = length::kilometres::to_nautical_miles(99.9);
 		assert_approx_eq!(53.94168, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_micrometres_1() {
+		let result: f64 = length::kilometres::to_micrometres(0.00045);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_micrometres_2() {
+		let result: f64 = length::kilometres::to_micrometres(0.000909);
+		assert_approx_eq!(909000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_micrometres_3() {
+		let result: f64 = length::kilometres::to_micrometres(0.0008125);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_nanometres_1() {
+		let result: f64 = length::kilometres::to_nanometres(1.1e-7);
+		assert_approx_eq!(110000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_nanometres_2() {
+		let result: f64 = length::kilometres::to_nanometres(3.3e-7);
+		assert_approx_eq!(330000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilometres_to_nanometres_3() {
+		let result: f64 = length::kilometres::to_nanometres(3.66e-7);
+		assert_approx_eq!(366000.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -852,6 +1020,258 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmetres_to_micrometres_1() {
+		let result: f64 = length::metres::to_micrometres(0.64);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetres_to_micrometres_2() {
+		let result: f64 = length::metres::to_micrometres(0.5555);
+		assert_approx_eq!(555500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetres_to_micrometres_3() {
+		let result: f64 = length::metres::to_micrometres(0.909);
+		assert_approx_eq!(909000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetres_to_nanometres_1() {
+		let result: f64 = length::metres::to_nanometres(0.00017);
+		assert_approx_eq!(170000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetres_to_nanometres_2() {
+		let result: f64 = length::metres::to_nanometres(0.00033);
+		assert_approx_eq!(330000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetres_to_nanometres_3() {
+		let result: f64 = length::metres::to_nanometres(0.00015);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_millimetres_1() {
+		let result: f64 = length::micrometres::to_millimetres(1200.0);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_millimetres_2() {
+		let result: f64 = length::micrometres::to_millimetres(1100.0);
+		assert_approx_eq!(1.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_millimetres_3() {
+		let result: f64 = length::micrometres::to_millimetres(4500.0);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_centimetres_1() {
+		let result: f64 = length::micrometres::to_centimetres(70000.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_centimetres_2() {
+		let result: f64 = length::micrometres::to_centimetres(12000.0);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_centimetres_3() {
+		let result: f64 = length::micrometres::to_centimetres(98760.0);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_metres_1() {
+		let result: f64 = length::micrometres::to_metres(7.0e+6);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_metres_2() {
+		let result: f64 = length::micrometres::to_metres(1.234e+6);
+		assert_approx_eq!(1.234, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_metres_3() {
+		let result: f64 = length::micrometres::to_metres(6.7e+6);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_kilometres_1() {
+		let result: f64 = length::micrometres::to_kilometres(9.09e+9);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_kilometres_2() {
+		let result: f64 = length::micrometres::to_kilometres(7.89e+9);
+		assert_approx_eq!(7.89, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_kilometres_3() {
+		let result: f64 = length::micrometres::to_kilometres(7.13e+9);
+		assert_approx_eq!(7.13, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_inches_1() {
+		let result: f64 = length::micrometres::to_inches(55550.0);
+		assert_approx_eq!(2.187007874016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_inches_2() {
+		let result: f64 = length::micrometres::to_inches(170000.0);
+		assert_approx_eq!(6.692913385827, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_inches_3() {
+		let result: f64 = length::micrometres::to_inches(36600.0);
+		assert_approx_eq!(1.44094488189, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_feet_1() {
+		let result: f64 = length::micrometres::to_feet(421950.0);
+		assert_approx_eq!(1.384350393701, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_feet_2() {
+		let result: f64 = length::micrometres::to_feet(713000.0);
+		assert_approx_eq!(2.339238845144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_feet_3() {
+		let result: f64 = length::micrometres::to_feet(987600.0);
+		assert_approx_eq!(3.240157480315, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_yards_1() {
+		let result: f64 = length::micrometres::to_yards(7.13e+6);
+		assert_approx_eq!(7.797462817148, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_yards_2() {
+		let result: f64 = length::micrometres::to_yards(8.125e+6);
+		assert_approx_eq!(8.885608048994, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_yards_3() {
+		let result: f64 = length::micrometres::to_yards(6.4e+6);
+		assert_approx_eq!(6.999125109361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_miles_1() {
+		let result: f64 = length::micrometres::to_miles(3.3e+9);
+		assert_approx_eq!(2.050524934383, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_miles_2() {
+		let result: f64 = length::micrometres::to_miles(1.7e+9);
+		assert_approx_eq!(1.056331026803, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_miles_3() {
+		let result: f64 = length::micrometres::to_miles(4219500000.0);
+		assert_approx_eq!(2.621875745645, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nautical_miles_1() {
+		let result: f64 = length::micrometres::to_nautical_miles(2.5e+9);
+		assert_approx_eq!(1.349892008639, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nautical_miles_2() {
+		let result: f64 = length::micrometres::to_nautical_miles(6.4e+9);
+		assert_approx_eq!(3.455723542117, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nautical_miles_3() {
+		let result: f64 = length::micrometres::to_nautical_miles(8.125e+9);
+		assert_approx_eq!(4.387149028078, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nanometres_1() {
+		let result: f64 = length::micrometres::to_nanometres(8.1);
+		assert_approx_eq!(8100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nanometres_2() {
+		let result: f64 = length::micrometres::to_nanometres(7.89);
+		assert_approx_eq!(7890.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicrometres_to_nanometres_3() {
+		let result: f64 = length::micrometres::to_nanometres(6.7);
+		assert_approx_eq!(6700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmiles_to_millimetres_1() {
 		let result: f64 = length::miles::to_millimetres(0.09);
 		assert_approx_eq!(144840.95999, result, 0.01);
@@ -1016,6 +1436,48 @@ mod tests {
 	fn it_convert_knownmiles_to_nautical_miles_3() {
 		let result: f64 = length::miles::to_nautical_miles(1.2);
 		assert_approx_eq!(1.04277, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_micrometres_1() {
+		let result: f64 = length::miles::to_micrometres(0.00008125);
+		assert_approx_eq!(130759.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_micrometres_2() {
+		let result: f64 = length::miles::to_micrometres(0.0000713);
+		assert_approx_eq!(114746.2272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_micrometres_3() {
+		let result: f64 = length::miles::to_micrometres(0.00012);
+		assert_approx_eq!(193121.28, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_nanometres_1() {
+		let result: f64 = length::miles::to_nanometres(1.234e-7);
+		assert_approx_eq!(198593.0496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_nanometres_2() {
+		let result: f64 = length::miles::to_nanometres(7.0e-8);
+		assert_approx_eq!(112654.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmiles_to_nanometres_3() {
+		let result: f64 = length::miles::to_nanometres(5.08e-7);
+		assert_approx_eq!(817546.752, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1188,6 +1650,258 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmillimetres_to_micrometres_1() {
+		let result: f64 = length::millimetres::to_micrometres(6.7);
+		assert_approx_eq!(6700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_to_micrometres_2() {
+		let result: f64 = length::millimetres::to_micrometres(90.9);
+		assert_approx_eq!(90900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_to_micrometres_3() {
+		let result: f64 = length::millimetres::to_micrometres(12.0);
+		assert_approx_eq!(12000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_to_nanometres_1() {
+		let result: f64 = length::millimetres::to_nanometres(0.713);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_to_nanometres_2() {
+		let result: f64 = length::millimetres::to_nanometres(0.33);
+		assert_approx_eq!(330000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_to_nanometres_3() {
+		let result: f64 = length::millimetres::to_nanometres(0.64);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_millimetres_1() {
+		let result: f64 = length::nanometres::to_millimetres(6.4e+6);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_millimetres_2() {
+		let result: f64 = length::nanometres::to_millimetres(9.09e+6);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_millimetres_3() {
+		let result: f64 = length::nanometres::to_millimetres(3.66e+6);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_centimetres_1() {
+		let result: f64 = length::nanometres::to_centimetres(8.1e+7);
+		assert_approx_eq!(8.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_centimetres_2() {
+		let result: f64 = length::nanometres::to_centimetres(1.7e+7);
+		assert_approx_eq!(1.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_centimetres_3() {
+		let result: f64 = length::nanometres::to_centimetres(9.876e+7);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_metres_1() {
+		let result: f64 = length::nanometres::to_metres(7.89e+9);
+		assert_approx_eq!(7.89, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_metres_2() {
+		let result: f64 = length::nanometres::to_metres(5.08e+9);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_metres_3() {
+		let result: f64 = length::nanometres::to_metres(8.1e+9);
+		assert_approx_eq!(8.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_kilometres_1() {
+		let result: f64 = length::nanometres::to_kilometres(5.555e+12);
+		assert_approx_eq!(5.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_kilometres_2() {
+		let result: f64 = length::nanometres::to_kilometres(1.2e+12);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_kilometres_3() {
+		let result: f64 = length::nanometres::to_kilometres(4219500000000.0);
+		assert_approx_eq!(4.2195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_inches_1() {
+		let result: f64 = length::nanometres::to_inches(1.234e+8);
+		assert_approx_eq!(4.858267716535, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_inches_2() {
+		let result: f64 = length::nanometres::to_inches(1.7e+8);
+		assert_approx_eq!(6.692913385827, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_inches_3() {
+		let result: f64 = length::nanometres::to_inches(6.7e+7);
+		assert_approx_eq!(2.637795275591, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_feet_1() {
+		let result: f64 = length::nanometres::to_feet(1.2e+9);
+		assert_approx_eq!(3.937007874016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_feet_2() {
+		let result: f64 = length::nanometres::to_feet(5.555e+8);
+		assert_approx_eq!(1.82250656168, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_feet_3() {
+		let result: f64 = length::nanometres::to_feet(2.5e+9);
+		assert_approx_eq!(8.202099737533, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_yards_1() {
+		let result: f64 = length::nanometres::to_yards(1.1e+9);
+		assert_approx_eq!(1.202974628171, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_yards_2() {
+		let result: f64 = length::nanometres::to_yards(4219500000.0);
+		assert_approx_eq!(4.614501312336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_yards_3() {
+		let result: f64 = length::nanometres::to_yards(3.3e+9);
+		assert_approx_eq!(3.608923884514, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_miles_1() {
+		let result: f64 = length::nanometres::to_miles(9.09e+12);
+		assert_approx_eq!(5.648264137437, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_miles_2() {
+		let result: f64 = length::nanometres::to_miles(9.876e+12);
+		assert_approx_eq!(6.136661894536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_miles_3() {
+		let result: f64 = length::nanometres::to_miles(8.1e+12);
+		assert_approx_eq!(5.033106657122, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_nautical_miles_1() {
+		let result: f64 = length::nanometres::to_nautical_miles(5.08e+12);
+		assert_approx_eq!(2.742980561555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_nautical_miles_2() {
+		let result: f64 = length::nanometres::to_nautical_miles(7.0e+12);
+		assert_approx_eq!(3.77969762419, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_nautical_miles_3() {
+		let result: f64 = length::nanometres::to_nautical_miles(9.876e+12);
+		assert_approx_eq!(5.332613390929, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_micrometres_1() {
+		let result: f64 = length::nanometres::to_micrometres(8100.0);
+		assert_approx_eq!(8.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_micrometres_2() {
+		let result: f64 = length::nanometres::to_micrometres(7890.0);
+		assert_approx_eq!(7.89, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanometres_to_micrometres_3() {
+		let result: f64 = length::nanometres::to_micrometres(5555.0);
+		assert_approx_eq!(5.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownnautical_miles_to_millimetres_1() {
 		let result: f64 = length::nautical_miles::to_millimetres(0.08);
 		assert_approx_eq!(148160.0, result, 0.01);
@@ -1356,6 +2070,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownnautical_miles_to_micrometres_1() {
+		let result: f64 = length::nautical_miles::to_micrometres(0.00025);
+		assert_approx_eq!(463000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnautical_miles_to_micrometres_2() {
+		let result: f64 = length::nautical_miles::to_micrometres(0.0001234);
+		assert_approx_eq!(228536.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnautical_miles_to_micrometres_3() {
+		let result: f64 = length::nautical_miles::to_micrometres(0.00012);
+		assert_approx_eq!(222240.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnautical_miles_to_nanometres_1() {
+		let result: f64 = length::nautical_miles::to_nanometres(1.5e-7);
+		assert_approx_eq!(277800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnautical_miles_to_nanometres_2() {
+		let result: f64 = length::nautical_miles::to_nanometres(3.3e-7);
+		assert_approx_eq!(611160.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnautical_miles_to_nanometres_3() {
+		let result: f64 = length::nautical_miles::to_nanometres(8.125e-8);
+		assert_approx_eq!(150475.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownyards_to_millimetres_1() {
 		let result: f64 = length::yards::to_millimetres(34.0);
 		assert_approx_eq!(31089.6, result, 0.01);
@@ -1520,6 +2276,48 @@ mod tests {
 	fn it_convert_knownyards_to_nautical_miles_3() {
 		let result: f64 = length::yards::to_nautical_miles(71928.0);
 		assert_approx_eq!(35.513479, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_micrometres_1() {
+		let result: f64 = length::yards::to_micrometres(0.7);
+		assert_approx_eq!(640080.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_micrometres_2() {
+		let result: f64 = length::yards::to_micrometres(0.713);
+		assert_approx_eq!(651967.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_micrometres_3() {
+		let result: f64 = length::yards::to_micrometres(0.789);
+		assert_approx_eq!(721461.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_nanometres_1() {
+		let result: f64 = length::yards::to_nanometres(0.00017);
+		assert_approx_eq!(155448.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_nanometres_2() {
+		let result: f64 = length::yards::to_nanometres(0.00025);
+		assert_approx_eq!(228600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyards_to_nanometres_3() {
+		let result: f64 = length::yards::to_nanometres(0.000909);
+		assert_approx_eq!(831189.6, result, 0.01);
 	}
 
 }

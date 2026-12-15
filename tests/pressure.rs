@@ -96,6 +96,111 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownatmospheres_to_kilopascals_1() {
+		let result: f64 = pressure::atmospheres::to_kilopascals(25.0);
+		assert_approx_eq!(2533.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_kilopascals_2() {
+		let result: f64 = pressure::atmospheres::to_kilopascals(1.1);
+		assert_approx_eq!(111.4575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_kilopascals_3() {
+		let result: f64 = pressure::atmospheres::to_kilopascals(12.0);
+		assert_approx_eq!(1215.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_hectopascals_1() {
+		let result: f64 = pressure::atmospheres::to_hectopascals(4.5);
+		assert_approx_eq!(4559.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_hectopascals_2() {
+		let result: f64 = pressure::atmospheres::to_hectopascals(812.5);
+		assert_approx_eq!(823265.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_hectopascals_3() {
+		let result: f64 = pressure::atmospheres::to_hectopascals(2.5);
+		assert_approx_eq!(2533.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_megapascals_1() {
+		let result: f64 = pressure::atmospheres::to_megapascals(17.0);
+		assert_approx_eq!(1.722525, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_megapascals_2() {
+		let result: f64 = pressure::atmospheres::to_megapascals(36.6);
+		assert_approx_eq!(3.708495, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_megapascals_3() {
+		let result: f64 = pressure::atmospheres::to_megapascals(25.0);
+		assert_approx_eq!(2.533125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::atmospheres::to_millimetres_of_mercury(7.89);
+		assert_approx_eq!(5996.399145715, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::atmospheres::to_millimetres_of_mercury(17.0);
+		assert_approx_eq!(12919.99815934, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::atmospheres::to_millimetres_of_mercury(812.5);
+		assert_approx_eq!(617499.9120271, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_inches_of_mercury_1() {
+		let result: f64 = pressure::atmospheres::to_inches_of_mercury(6.7);
+		assert_approx_eq!(200.4724123843, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_inches_of_mercury_2() {
+		let result: f64 = pressure::atmospheres::to_inches_of_mercury(71.3);
+		assert_approx_eq!(2133.385522836, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatmospheres_to_inches_of_mercury_3() {
+		let result: f64 = pressure::atmospheres::to_inches_of_mercury(1.1);
+		assert_approx_eq!(32.91338113772, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbars_to_atmospheres_1() {
 		let result: f64 = pressure::bars::to_atmospheres(800.0);
 		assert_approx_eq!(789.539, result, 0.01);
@@ -176,6 +281,1056 @@ mod tests {
 	fn it_convert_knownbars_to_psi_3() {
 		let result: f64 = pressure::bars::to_psi(6.0);
 		assert_approx_eq!(87.0226, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_kilopascals_1() {
+		let result: f64 = pressure::bars::to_kilopascals(36.6);
+		assert_approx_eq!(3660.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_kilopascals_2() {
+		let result: f64 = pressure::bars::to_kilopascals(5.08);
+		assert_approx_eq!(508.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_kilopascals_3() {
+		let result: f64 = pressure::bars::to_kilopascals(6.7);
+		assert_approx_eq!(670.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_hectopascals_1() {
+		let result: f64 = pressure::bars::to_hectopascals(55.55);
+		assert_approx_eq!(55550.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_hectopascals_2() {
+		let result: f64 = pressure::bars::to_hectopascals(6.7);
+		assert_approx_eq!(6700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_hectopascals_3() {
+		let result: f64 = pressure::bars::to_hectopascals(98.76);
+		assert_approx_eq!(98760.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_megapascals_1() {
+		let result: f64 = pressure::bars::to_megapascals(19.99);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_megapascals_2() {
+		let result: f64 = pressure::bars::to_megapascals(70.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_megapascals_3() {
+		let result: f64 = pressure::bars::to_megapascals(45.0);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::bars::to_millimetres_of_mercury(4.5);
+		assert_approx_eq!(3375.277091305, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::bars::to_millimetres_of_mercury(90.9);
+		assert_approx_eq!(68180.59724437, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::bars::to_millimetres_of_mercury(17.0);
+		assert_approx_eq!(12751.04678938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_inches_of_mercury_1() {
+		let result: f64 = pressure::bars::to_inches_of_mercury(1.1);
+		assert_approx_eq!(32.48298163111, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_inches_of_mercury_2() {
+		let result: f64 = pressure::bars::to_inches_of_mercury(42.195);
+		assert_approx_eq!(1246.017645386, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbars_to_inches_of_mercury_3() {
+		let result: f64 = pressure::bars::to_inches_of_mercury(333.0);
+		assert_approx_eq!(9833.484439236, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_pascals_1() {
+		let result: f64 = pressure::hectopascals::to_pascals(98.76);
+		assert_approx_eq!(9876.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_pascals_2() {
+		let result: f64 = pressure::hectopascals::to_pascals(19.99);
+		assert_approx_eq!(1999.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_pascals_3() {
+		let result: f64 = pressure::hectopascals::to_pascals(36.6);
+		assert_approx_eq!(3660.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_bars_1() {
+		let result: f64 = pressure::hectopascals::to_bars(6400.0);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_bars_2() {
+		let result: f64 = pressure::hectopascals::to_bars(8125.0);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_bars_3() {
+		let result: f64 = pressure::hectopascals::to_bars(4500.0);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_atmospheres_1() {
+		let result: f64 = pressure::hectopascals::to_atmospheres(3660.0);
+		assert_approx_eq!(3.612139156181, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_atmospheres_2() {
+		let result: f64 = pressure::hectopascals::to_atmospheres(6700.0);
+		assert_approx_eq!(6.612385886997, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_atmospheres_3() {
+		let result: f64 = pressure::hectopascals::to_atmospheres(1200.0);
+		assert_approx_eq!(1.184307920059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_torrs_1() {
+		let result: f64 = pressure::hectopascals::to_torrs(333.0);
+		assert_approx_eq!(249.7705403405, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_torrs_2() {
+		let result: f64 = pressure::hectopascals::to_torrs(98.76);
+		assert_approx_eq!(74.07609178386, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_torrs_3() {
+		let result: f64 = pressure::hectopascals::to_torrs(36.6);
+		assert_approx_eq!(27.45225758697, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_psi_1() {
+		let result: f64 = pressure::hectopascals::to_psi(150.0);
+		assert_approx_eq!(2.175566065953, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_psi_2() {
+		let result: f64 = pressure::hectopascals::to_psi(250.0);
+		assert_approx_eq!(3.625943443255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_psi_3() {
+		let result: f64 = pressure::hectopascals::to_psi(123.4);
+		assert_approx_eq!(1.789765683591, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_kilopascals_1() {
+		let result: f64 = pressure::hectopascals::to_kilopascals(25.0);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_kilopascals_2() {
+		let result: f64 = pressure::hectopascals::to_kilopascals(70.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_kilopascals_3() {
+		let result: f64 = pressure::hectopascals::to_kilopascals(333.0);
+		assert_approx_eq!(33.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_megapascals_1() {
+		let result: f64 = pressure::hectopascals::to_megapascals(71300.0);
+		assert_approx_eq!(7.13, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_megapascals_2() {
+		let result: f64 = pressure::hectopascals::to_megapascals(78900.0);
+		assert_approx_eq!(7.89, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_megapascals_3() {
+		let result: f64 = pressure::hectopascals::to_megapascals(33300.0);
+		assert_approx_eq!(3.33, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::hectopascals::to_millimetres_of_mercury(12.0);
+		assert_approx_eq!(9.000738910148, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::hectopascals::to_millimetres_of_mercury(333.0);
+		assert_approx_eq!(249.7705047566, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::hectopascals::to_millimetres_of_mercury(98.76);
+		assert_approx_eq!(74.07608123052, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_inches_of_mercury_1() {
+		let result: f64 = pressure::hectopascals::to_inches_of_mercury(199.9);
+		assert_approx_eq!(5.903043661872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_inches_of_mercury_2() {
+		let result: f64 = pressure::hectopascals::to_inches_of_mercury(42.195);
+		assert_approx_eq!(1.246017645386, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhectopascals_to_inches_of_mercury_3() {
+		let result: f64 = pressure::hectopascals::to_inches_of_mercury(50.8);
+		assert_approx_eq!(1.500123151691, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_pascals_1() {
+		let result: f64 = pressure::inches_of_mercury::to_pascals(25.0);
+		assert_approx_eq!(84659.71600853, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_pascals_2() {
+		let result: f64 = pressure::inches_of_mercury::to_pascals(3.3);
+		assert_approx_eq!(11175.08251313, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_pascals_3() {
+		let result: f64 = pressure::inches_of_mercury::to_pascals(17.0);
+		assert_approx_eq!(57568.6068858, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_bars_1() {
+		let result: f64 = pressure::inches_of_mercury::to_bars(170.0);
+		assert_approx_eq!(5.75686068858, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_bars_2() {
+		let result: f64 = pressure::inches_of_mercury::to_bars(42.195);
+		assert_approx_eq!(1.428886686792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_bars_3() {
+		let result: f64 = pressure::inches_of_mercury::to_bars(199.9);
+		assert_approx_eq!(6.769390892042, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_atmospheres_1() {
+		let result: f64 = pressure::inches_of_mercury::to_atmospheres(78.9);
+		assert_approx_eq!(2.636921428304, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_atmospheres_2() {
+		let result: f64 = pressure::inches_of_mercury::to_atmospheres(45.0);
+		assert_approx_eq!(1.503947582683, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_atmospheres_3() {
+		let result: f64 = pressure::inches_of_mercury::to_atmospheres(55.55);
+		assert_approx_eq!(1.856539738179, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_torrs_1() {
+		let result: f64 = pressure::inches_of_mercury::to_torrs(4.5);
+		assert_approx_eq!(114.3000162839, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_torrs_2() {
+		let result: f64 = pressure::inches_of_mercury::to_torrs(90.9);
+		assert_approx_eq!(2308.860328935, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_torrs_3() {
+		let result: f64 = pressure::inches_of_mercury::to_torrs(812.5);
+		assert_approx_eq!(20637.50294015, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_psi_1() {
+		let result: f64 = pressure::inches_of_mercury::to_psi(36.6);
+		assert_approx_eq!(17.97624179741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_psi_2() {
+		let result: f64 = pressure::inches_of_mercury::to_psi(42.195);
+		assert_approx_eq!(20.72424925251, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_psi_3() {
+		let result: f64 = pressure::inches_of_mercury::to_psi(55.55);
+		assert_approx_eq!(27.28361289198, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_kilopascals_1() {
+		let result: f64 = pressure::inches_of_mercury::to_kilopascals(2.5);
+		assert_approx_eq!(8.465971600853, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_kilopascals_2() {
+		let result: f64 = pressure::inches_of_mercury::to_kilopascals(150.0);
+		assert_approx_eq!(507.9582960512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_kilopascals_3() {
+		let result: f64 = pressure::inches_of_mercury::to_kilopascals(98.76);
+		assert_approx_eq!(334.4397421201, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_hectopascals_1() {
+		let result: f64 = pressure::inches_of_mercury::to_hectopascals(42.195);
+		assert_approx_eq!(1428.886686792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_hectopascals_2() {
+		let result: f64 = pressure::inches_of_mercury::to_hectopascals(71.3);
+		assert_approx_eq!(2414.495100563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_hectopascals_3() {
+		let result: f64 = pressure::inches_of_mercury::to_hectopascals(25.0);
+		assert_approx_eq!(846.5971600853, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_megapascals_1() {
+		let result: f64 = pressure::inches_of_mercury::to_megapascals(366.0);
+		assert_approx_eq!(1.239418242365, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_megapascals_2() {
+		let result: f64 = pressure::inches_of_mercury::to_megapascals(555.5);
+		assert_approx_eq!(1.881138889709, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_megapascals_3() {
+		let result: f64 = pressure::inches_of_mercury::to_megapascals(987.6);
+		assert_approx_eq!(3.344397421201, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::inches_of_mercury::to_millimetres_of_mercury(64.0);
+		assert_approx_eq!(1625.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::inches_of_mercury::to_millimetres_of_mercury(0.7);
+		assert_approx_eq!(17.78, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowninches_of_mercury_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::inches_of_mercury::to_millimetres_of_mercury(25.0);
+		assert_approx_eq!(635.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_pascals_1() {
+		let result: f64 = pressure::kilopascals::to_pascals(98.76);
+		assert_approx_eq!(98760.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_pascals_2() {
+		let result: f64 = pressure::kilopascals::to_pascals(8.1);
+		assert_approx_eq!(8100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_pascals_3() {
+		let result: f64 = pressure::kilopascals::to_pascals(90.9);
+		assert_approx_eq!(90900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_bars_1() {
+		let result: f64 = pressure::kilopascals::to_bars(333.0);
+		assert_approx_eq!(3.33, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_bars_2() {
+		let result: f64 = pressure::kilopascals::to_bars(640.0);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_bars_3() {
+		let result: f64 = pressure::kilopascals::to_bars(150.0);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_atmospheres_1() {
+		let result: f64 = pressure::kilopascals::to_atmospheres(700.0);
+		assert_approx_eq!(6.908462867012, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_atmospheres_2() {
+		let result: f64 = pressure::kilopascals::to_atmospheres(120.0);
+		assert_approx_eq!(1.184307920059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_atmospheres_3() {
+		let result: f64 = pressure::kilopascals::to_atmospheres(150.0);
+		assert_approx_eq!(1.480384900074, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_torrs_1() {
+		let result: f64 = pressure::kilopascals::to_torrs(3.3);
+		assert_approx_eq!(24.75203552924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_torrs_2() {
+		let result: f64 = pressure::kilopascals::to_torrs(98.76);
+		assert_approx_eq!(740.7609178386, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_torrs_3() {
+		let result: f64 = pressure::kilopascals::to_torrs(55.55);
+		assert_approx_eq!(416.6592647422, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_psi_1() {
+		let result: f64 = pressure::kilopascals::to_psi(71.3);
+		assert_approx_eq!(10.34119070016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_psi_2() {
+		let result: f64 = pressure::kilopascals::to_psi(25.0);
+		assert_approx_eq!(3.625943443255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_psi_3() {
+		let result: f64 = pressure::kilopascals::to_psi(150.0);
+		assert_approx_eq!(21.75566065953, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_hectopascals_1() {
+		let result: f64 = pressure::kilopascals::to_hectopascals(36.6);
+		assert_approx_eq!(366.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_hectopascals_2() {
+		let result: f64 = pressure::kilopascals::to_hectopascals(7.89);
+		assert_approx_eq!(78.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_hectopascals_3() {
+		let result: f64 = pressure::kilopascals::to_hectopascals(123.4);
+		assert_approx_eq!(1234.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_megapascals_1() {
+		let result: f64 = pressure::kilopascals::to_megapascals(3300.0);
+		assert_approx_eq!(3.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_megapascals_2() {
+		let result: f64 = pressure::kilopascals::to_megapascals(6400.0);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_megapascals_3() {
+		let result: f64 = pressure::kilopascals::to_megapascals(7000.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::kilopascals::to_millimetres_of_mercury(55.55);
+		assert_approx_eq!(416.6592053823, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::kilopascals::to_millimetres_of_mercury(19.99);
+		assert_approx_eq!(149.9373090115, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::kilopascals::to_millimetres_of_mercury(812.5);
+		assert_approx_eq!(6094.250303746, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_inches_of_mercury_1() {
+		let result: f64 = pressure::kilopascals::to_inches_of_mercury(12.0);
+		assert_approx_eq!(3.543597996121, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_inches_of_mercury_2() {
+		let result: f64 = pressure::kilopascals::to_inches_of_mercury(333.0);
+		assert_approx_eq!(98.33484439236, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilopascals_to_inches_of_mercury_3() {
+		let result: f64 = pressure::kilopascals::to_inches_of_mercury(25.0);
+		assert_approx_eq!(7.382495825253, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_pascals_1() {
+		let result: f64 = pressure::megapascals::to_pascals(0.67);
+		assert_approx_eq!(670000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_pascals_2() {
+		let result: f64 = pressure::megapascals::to_pascals(0.8125);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_pascals_3() {
+		let result: f64 = pressure::megapascals::to_pascals(0.9876);
+		assert_approx_eq!(987600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_bars_1() {
+		let result: f64 = pressure::megapascals::to_bars(123.4);
+		assert_approx_eq!(1234.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_bars_2() {
+		let result: f64 = pressure::megapascals::to_bars(333.0);
+		assert_approx_eq!(3330.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_bars_3() {
+		let result: f64 = pressure::megapascals::to_bars(64.0);
+		assert_approx_eq!(640.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_atmospheres_1() {
+		let result: f64 = pressure::megapascals::to_atmospheres(64.0);
+		assert_approx_eq!(631.6308906982, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_atmospheres_2() {
+		let result: f64 = pressure::megapascals::to_atmospheres(6.7);
+		assert_approx_eq!(66.12385886997, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_atmospheres_3() {
+		let result: f64 = pressure::megapascals::to_atmospheres(12.0);
+		assert_approx_eq!(118.4307920059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_torrs_1() {
+		let result: f64 = pressure::megapascals::to_torrs(123.4);
+		assert_approx_eq!(925576.1164569, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_torrs_2() {
+		let result: f64 = pressure::megapascals::to_torrs(4.5);
+		assert_approx_eq!(33752.77572169, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_torrs_3() {
+		let result: f64 = pressure::megapascals::to_torrs(3.3);
+		assert_approx_eq!(24752.03552924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_psi_1() {
+		let result: f64 = pressure::megapascals::to_psi(1.1);
+		assert_approx_eq!(159.5415115032, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_psi_2() {
+		let result: f64 = pressure::megapascals::to_psi(17.0);
+		assert_approx_eq!(2465.641541414, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_psi_3() {
+		let result: f64 = pressure::megapascals::to_psi(98.76);
+		assert_approx_eq!(14323.92697824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_kilopascals_1() {
+		let result: f64 = pressure::megapascals::to_kilopascals(64.0);
+		assert_approx_eq!(64000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_kilopascals_2() {
+		let result: f64 = pressure::megapascals::to_kilopascals(333.0);
+		assert_approx_eq!(333000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_kilopascals_3() {
+		let result: f64 = pressure::megapascals::to_kilopascals(8.1);
+		assert_approx_eq!(8100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_hectopascals_1() {
+		let result: f64 = pressure::megapascals::to_hectopascals(12.34);
+		assert_approx_eq!(123400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_hectopascals_2() {
+		let result: f64 = pressure::megapascals::to_hectopascals(90.9);
+		assert_approx_eq!(909000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_hectopascals_3() {
+		let result: f64 = pressure::megapascals::to_hectopascals(3.3);
+		assert_approx_eq!(33000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::megapascals::to_millimetres_of_mercury(123.4);
+		assert_approx_eq!(925575.9845935, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::megapascals::to_millimetres_of_mercury(17.0);
+		assert_approx_eq!(127510.4678938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::megapascals::to_millimetres_of_mercury(8.1);
+		assert_approx_eq!(60754.9876435, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_inches_of_mercury_1() {
+		let result: f64 = pressure::megapascals::to_inches_of_mercury(5.08);
+		assert_approx_eq!(1500.123151691, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_inches_of_mercury_2() {
+		let result: f64 = pressure::megapascals::to_inches_of_mercury(8.1);
+		assert_approx_eq!(2391.928647382, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegapascals_to_inches_of_mercury_3() {
+		let result: f64 = pressure::megapascals::to_inches_of_mercury(123.4);
+		assert_approx_eq!(36439.99939345, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_pascals_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_pascals(42.195);
+		assert_approx_eq!(5625.538136976, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_pascals_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_pascals(123.4);
+		assert_approx_eq!(16451.98260701, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_pascals_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_pascals(19.99);
+		assert_approx_eq!(2665.114524426, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_bars_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_bars(5555.0);
+		assert_approx_eq!(7.406058620903, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_bars_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_bars(1999.0);
+		assert_approx_eq!(2.665114524426, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_bars_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_bars(3330.0);
+		assert_approx_eq!(4.43963550092, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_atmospheres_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_atmospheres(5555.0);
+		assert_approx_eq!(7.309211567632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_atmospheres_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_atmospheres(2500.0);
+		assert_approx_eq!(3.28947415285, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_atmospheres_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_atmospheres(6700.0);
+		assert_approx_eq!(8.815790729637, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_torrs_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_torrs(90.9);
+		assert_approx_eq!(90.90001295019, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_torrs_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_torrs(333.0);
+		assert_approx_eq!(333.0000474413, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_torrs_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_torrs(25.0);
+		assert_approx_eq!(25.00000356166, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_psi_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_psi(123.4);
+		assert_approx_eq!(2.386158338498, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_psi_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_psi(250.0);
+		assert_approx_eq!(4.834194364866, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_psi_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_psi(70.0);
+		assert_approx_eq!(1.353574422162, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_kilopascals_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_kilopascals(150.0);
+		assert_approx_eq!(19.99835811225, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_kilopascals_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_kilopascals(8.1);
+		assert_approx_eq!(1.079911338062, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_kilopascals_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_kilopascals(812.5);
+		assert_approx_eq!(108.3244397747, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_hectopascals_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_hectopascals(19.99);
+		assert_approx_eq!(26.65114524426, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_hectopascals_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_hectopascals(55.55);
+		assert_approx_eq!(74.06058620903, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_hectopascals_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_hectopascals(3.3);
+		assert_approx_eq!(4.399638784695, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_megapascals_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_megapascals(33000.0);
+		assert_approx_eq!(4.399638784695, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_megapascals_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_megapascals(25000.0);
+		assert_approx_eq!(3.333059685375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_megapascals_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_megapascals(19990.0);
+		assert_approx_eq!(2.665114524426, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_inches_of_mercury_1() {
+		let result: f64 = pressure::millimetres_of_mercury::to_inches_of_mercury(250.0);
+		assert_approx_eq!(9.842519685039, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_inches_of_mercury_2() {
+		let result: f64 = pressure::millimetres_of_mercury::to_inches_of_mercury(81.0);
+		assert_approx_eq!(3.188976377953, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmillimetres_of_mercury_to_inches_of_mercury_3() {
+		let result: f64 = pressure::millimetres_of_mercury::to_inches_of_mercury(78.9);
+		assert_approx_eq!(3.106299212598, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -264,6 +1419,111 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownpascals_to_kilopascals_1() {
+		let result: f64 = pressure::pascals::to_kilopascals(7130.0);
+		assert_approx_eq!(7.13, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_kilopascals_2() {
+		let result: f64 = pressure::pascals::to_kilopascals(1100.0);
+		assert_approx_eq!(1.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_kilopascals_3() {
+		let result: f64 = pressure::pascals::to_kilopascals(1999.0);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_hectopascals_1() {
+		let result: f64 = pressure::pascals::to_hectopascals(250.0);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_hectopascals_2() {
+		let result: f64 = pressure::pascals::to_hectopascals(508.0);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_hectopascals_3() {
+		let result: f64 = pressure::pascals::to_hectopascals(812.5);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_megapascals_1() {
+		let result: f64 = pressure::pascals::to_megapascals(2.5e+6);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_megapascals_2() {
+		let result: f64 = pressure::pascals::to_megapascals(5.08e+6);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_megapascals_3() {
+		let result: f64 = pressure::pascals::to_megapascals(3.66e+6);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::pascals::to_millimetres_of_mercury(909.0);
+		assert_approx_eq!(6.818059724437, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::pascals::to_millimetres_of_mercury(366.0);
+		assert_approx_eq!(2.745225367595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::pascals::to_millimetres_of_mercury(333.0);
+		assert_approx_eq!(2.497705047566, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_inches_of_mercury_1() {
+		let result: f64 = pressure::pascals::to_inches_of_mercury(3660.0);
+		assert_approx_eq!(1.080797388817, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_inches_of_mercury_2() {
+		let result: f64 = pressure::pascals::to_inches_of_mercury(5555.0);
+		assert_approx_eq!(1.640390572371, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpascals_to_inches_of_mercury_3() {
+		let result: f64 = pressure::pascals::to_inches_of_mercury(15000.0);
+		assert_approx_eq!(4.429497495152, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownpsi_to_bars_1() {
 		let result: f64 = pressure::psi::to_bars(900.0);
 		assert_approx_eq!(62.0528, result, 0.01);
@@ -348,6 +1608,111 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownpsi_to_kilopascals_1() {
+		let result: f64 = pressure::psi::to_kilopascals(3.3);
+		assert_approx_eq!(22.75269906746, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_kilopascals_2() {
+		let result: f64 = pressure::psi::to_kilopascals(17.0);
+		assert_approx_eq!(117.2108739839, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_kilopascals_3() {
+		let result: f64 = pressure::psi::to_kilopascals(25.0);
+		assert_approx_eq!(172.3689323292, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_hectopascals_1() {
+		let result: f64 = pressure::psi::to_hectopascals(2.5);
+		assert_approx_eq!(172.3689323292, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_hectopascals_2() {
+		let result: f64 = pressure::psi::to_hectopascals(19.99);
+		assert_approx_eq!(1378.261982904, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_hectopascals_3() {
+		let result: f64 = pressure::psi::to_hectopascals(17.0);
+		assert_approx_eq!(1172.108739839, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_megapascals_1() {
+		let result: f64 = pressure::psi::to_megapascals(1234.0);
+		assert_approx_eq!(8.50813049977, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_megapascals_2() {
+		let result: f64 = pressure::psi::to_megapascals(670.0);
+		assert_approx_eq!(4.619487386423, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_megapascals_3() {
+		let result: f64 = pressure::psi::to_megapascals(555.5);
+		assert_approx_eq!(3.830037676355, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::psi::to_millimetres_of_mercury(812.5);
+		assert_approx_eq!(42018.37672815, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::psi::to_millimetres_of_mercury(36.6);
+		assert_approx_eq!(1892.766262462, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::psi::to_millimetres_of_mercury(17.0);
+		assert_approx_eq!(879.1537284658, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_inches_of_mercury_1() {
+		let result: f64 = pressure::psi::to_inches_of_mercury(55.55);
+		assert_approx_eq!(113.100948625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_inches_of_mercury_2() {
+		let result: f64 = pressure::psi::to_inches_of_mercury(98.76);
+		assert_approx_eq!(201.0774020919, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpsi_to_inches_of_mercury_3() {
+		let result: f64 = pressure::psi::to_inches_of_mercury(17.0);
+		assert_approx_eq!(34.6123515144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowntorrs_to_bars_1() {
 		let result: f64 = pressure::torrs::to_bars(100.0);
 		assert_approx_eq!(0.133322, result, 0.01);
@@ -428,6 +1793,111 @@ mod tests {
 	fn it_convert_knowntorrs_to_psi_3() {
 		let result: f64 = pressure::torrs::to_psi(900.0);
 		assert_approx_eq!(17.4031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_kilopascals_1() {
+		let result: f64 = pressure::torrs::to_kilopascals(71.3);
+		assert_approx_eq!(9.505884868421, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_kilopascals_2() {
+		let result: f64 = pressure::torrs::to_kilopascals(98.76);
+		assert_approx_eq!(13.16691710526, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_kilopascals_3() {
+		let result: f64 = pressure::torrs::to_kilopascals(50.8);
+		assert_approx_eq!(6.772776315789, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_hectopascals_1() {
+		let result: f64 = pressure::torrs::to_hectopascals(98.76);
+		assert_approx_eq!(131.6691710526, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_hectopascals_2() {
+		let result: f64 = pressure::torrs::to_hectopascals(3.3);
+		assert_approx_eq!(4.399638157895, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_hectopascals_3() {
+		let result: f64 = pressure::torrs::to_hectopascals(7.89);
+		assert_approx_eq!(10.51913486842, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_megapascals_1() {
+		let result: f64 = pressure::torrs::to_megapascals(70000.0);
+		assert_approx_eq!(9.332565789474, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_megapascals_2() {
+		let result: f64 = pressure::torrs::to_megapascals(12340.0);
+		assert_approx_eq!(1.645198026316, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_megapascals_3() {
+		let result: f64 = pressure::torrs::to_megapascals(11000.0);
+		assert_approx_eq!(1.466546052632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_millimetres_of_mercury_1() {
+		let result: f64 = pressure::torrs::to_millimetres_of_mercury(8.1);
+		assert_approx_eq!(8.099998846023, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_millimetres_of_mercury_2() {
+		let result: f64 = pressure::torrs::to_millimetres_of_mercury(7.0);
+		assert_approx_eq!(6.999999002736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_millimetres_of_mercury_3() {
+		let result: f64 = pressure::torrs::to_millimetres_of_mercury(4.5);
+		assert_approx_eq!(4.499999358902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_inches_of_mercury_1() {
+		let result: f64 = pressure::torrs::to_inches_of_mercury(250.0);
+		assert_approx_eq!(9.842518282812, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_inches_of_mercury_2() {
+		let result: f64 = pressure::torrs::to_inches_of_mercury(812.5);
+		assert_approx_eq!(31.98818441914, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntorrs_to_inches_of_mercury_3() {
+		let result: f64 = pressure::torrs::to_inches_of_mercury(45.0);
+		assert_approx_eq!(1.771653290906, result, 0.01);
 	}
 
 }

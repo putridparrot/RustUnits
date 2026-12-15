@@ -12,6 +12,279 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowncenturies_to_nanoseconds_1() {
+		let result: f64 = time::centuries::to_nanoseconds(5.555e-14);
+		assert_approx_eq!(175182.48, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_nanoseconds_2() {
+		let result: f64 = time::centuries::to_nanoseconds(3.33e-14);
+		assert_approx_eq!(105014.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_nanoseconds_3() {
+		let result: f64 = time::centuries::to_nanoseconds(5.08e-14);
+		assert_approx_eq!(160202.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_microseconds_1() {
+		let result: f64 = time::centuries::to_microseconds(6.7e-11);
+		assert_approx_eq!(211291.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_microseconds_2() {
+		let result: f64 = time::centuries::to_microseconds(1.7e-10);
+		assert_approx_eq!(536112.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_microseconds_3() {
+		let result: f64 = time::centuries::to_microseconds(6.4e-11);
+		assert_approx_eq!(201830.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_milliseconds_1() {
+		let result: f64 = time::centuries::to_milliseconds(3.66e-8);
+		assert_approx_eq!(115421.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_milliseconds_2() {
+		let result: f64 = time::centuries::to_milliseconds(1.7e-7);
+		assert_approx_eq!(536112.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_milliseconds_3() {
+		let result: f64 = time::centuries::to_milliseconds(2.5e-7);
+		assert_approx_eq!(788400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_seconds_1() {
+		let result: f64 = time::centuries::to_seconds(0.00017);
+		assert_approx_eq!(536112.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_seconds_2() {
+		let result: f64 = time::centuries::to_seconds(0.00025);
+		assert_approx_eq!(788400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_seconds_3() {
+		let result: f64 = time::centuries::to_seconds(0.0000713);
+		assert_approx_eq!(224851.68, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_minutes_1() {
+		let result: f64 = time::centuries::to_minutes(0.017);
+		assert_approx_eq!(893520.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_minutes_2() {
+		let result: f64 = time::centuries::to_minutes(0.00789);
+		assert_approx_eq!(414698.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_minutes_3() {
+		let result: f64 = time::centuries::to_minutes(0.01234);
+		assert_approx_eq!(648590.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_hours_1() {
+		let result: f64 = time::centuries::to_hours(0.9876);
+		assert_approx_eq!(865137.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_hours_2() {
+		let result: f64 = time::centuries::to_hours(0.25);
+		assert_approx_eq!(219000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_hours_3() {
+		let result: f64 = time::centuries::to_hours(0.7);
+		assert_approx_eq!(613200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_days_1() {
+		let result: f64 = time::centuries::to_days(9.876);
+		assert_approx_eq!(360474.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_days_2() {
+		let result: f64 = time::centuries::to_days(12.0);
+		assert_approx_eq!(438000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_days_3() {
+		let result: f64 = time::centuries::to_days(9.09);
+		assert_approx_eq!(331785.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_weeks_1() {
+		let result: f64 = time::centuries::to_weeks(6.7);
+		assert_approx_eq!(34935.71428571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_weeks_2() {
+		let result: f64 = time::centuries::to_weeks(71.3);
+		assert_approx_eq!(371778.5714286, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_weeks_3() {
+		let result: f64 = time::centuries::to_weeks(98.76);
+		assert_approx_eq!(514962.8571429, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_months_1() {
+		let result: f64 = time::centuries::to_months(19.99);
+		assert_approx_eq!(23988.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_months_2() {
+		let result: f64 = time::centuries::to_months(36.6);
+		assert_approx_eq!(43920.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_months_3() {
+		let result: f64 = time::centuries::to_months(7.89);
+		assert_approx_eq!(9468.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_years_1() {
+		let result: f64 = time::centuries::to_years(25.0);
+		assert_approx_eq!(2500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_years_2() {
+		let result: f64 = time::centuries::to_years(55.55);
+		assert_approx_eq!(5555.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_years_3() {
+		let result: f64 = time::centuries::to_years(36.6);
+		assert_approx_eq!(3660.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_decades_1() {
+		let result: f64 = time::centuries::to_decades(6.7);
+		assert_approx_eq!(67.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_decades_2() {
+		let result: f64 = time::centuries::to_decades(333.0);
+		assert_approx_eq!(3330.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncenturies_to_decades_3() {
+		let result: f64 = time::centuries::to_decades(2.5);
+		assert_approx_eq!(25.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_nanoseconds_1() {
+		let result: f64 = time::days::to_nanoseconds(6.4e-9);
+		assert_approx_eq!(552960.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_nanoseconds_2() {
+		let result: f64 = time::days::to_nanoseconds(4.5e-9);
+		assert_approx_eq!(388800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_nanoseconds_3() {
+		let result: f64 = time::days::to_nanoseconds(4.2195e-9);
+		assert_approx_eq!(364564.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_microseconds_1() {
+		let result: f64 = time::days::to_microseconds(0.000001999);
+		assert_approx_eq!(172713.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_microseconds_2() {
+		let result: f64 = time::days::to_microseconds(0.0000015);
+		assert_approx_eq!(129600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_microseconds_3() {
+		let result: f64 = time::days::to_microseconds(0.000005555);
+		assert_approx_eq!(479952.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowndays_to_milliseconds_1() {
 		let result: f64 = time::days::to_milliseconds(0.0009);
 		assert_approx_eq!(77760.0, result, 0.01);
@@ -155,6 +428,321 @@ mod tests {
 	fn it_convert_knowndays_to_years_3() {
 		let result: f64 = time::days::to_years(900.0);
 		assert_approx_eq!(2.46575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_decades_1() {
+		let result: f64 = time::days::to_decades(5555.0);
+		assert_approx_eq!(1.521917808219, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_decades_2() {
+		let result: f64 = time::days::to_decades(4500.0);
+		assert_approx_eq!(1.232876712329, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_decades_3() {
+		let result: f64 = time::days::to_decades(25000.0);
+		assert_approx_eq!(6.849315068493, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_centuries_1() {
+		let result: f64 = time::days::to_centuries(78900.0);
+		assert_approx_eq!(2.161643835616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_centuries_2() {
+		let result: f64 = time::days::to_centuries(333000.0);
+		assert_approx_eq!(9.123287671233, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndays_to_centuries_3() {
+		let result: f64 = time::days::to_centuries(250000.0);
+		assert_approx_eq!(6.849315068493, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_nanoseconds_1() {
+		let result: f64 = time::decades::to_nanoseconds(6.4e-13);
+		assert_approx_eq!(201830.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_nanoseconds_2() {
+		let result: f64 = time::decades::to_nanoseconds(3.3e-13);
+		assert_approx_eq!(104068.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_nanoseconds_3() {
+		let result: f64 = time::decades::to_nanoseconds(2.5e-12);
+		assert_approx_eq!(788400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_microseconds_1() {
+		let result: f64 = time::decades::to_microseconds(7.0e-10);
+		assert_approx_eq!(220752.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_microseconds_2() {
+		let result: f64 = time::decades::to_microseconds(9.876e-10);
+		assert_approx_eq!(311449.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_microseconds_3() {
+		let result: f64 = time::decades::to_microseconds(3.66e-10);
+		assert_approx_eq!(115421.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_milliseconds_1() {
+		let result: f64 = time::decades::to_milliseconds(9.876e-7);
+		assert_approx_eq!(311449.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_milliseconds_2() {
+		let result: f64 = time::decades::to_milliseconds(9.09e-7);
+		assert_approx_eq!(286662.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_milliseconds_3() {
+		let result: f64 = time::decades::to_milliseconds(0.0000012);
+		assert_approx_eq!(378432.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_seconds_1() {
+		let result: f64 = time::decades::to_seconds(0.000789);
+		assert_approx_eq!(248819.04, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_seconds_2() {
+		let result: f64 = time::decades::to_seconds(0.000366);
+		assert_approx_eq!(115421.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_seconds_3() {
+		let result: f64 = time::decades::to_seconds(0.0009876);
+		assert_approx_eq!(311449.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_minutes_1() {
+		let result: f64 = time::decades::to_minutes(0.1234);
+		assert_approx_eq!(648590.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_minutes_2() {
+		let result: f64 = time::decades::to_minutes(0.08125);
+		assert_approx_eq!(427050.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_minutes_3() {
+		let result: f64 = time::decades::to_minutes(0.064);
+		assert_approx_eq!(336384.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_hours_1() {
+		let result: f64 = time::decades::to_hours(4.5);
+		assert_approx_eq!(394200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_hours_2() {
+		let result: f64 = time::decades::to_hours(9.876);
+		assert_approx_eq!(865137.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_hours_3() {
+		let result: f64 = time::decades::to_hours(0.7);
+		assert_approx_eq!(61320.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_days_1() {
+		let result: f64 = time::decades::to_days(5.08);
+		assert_approx_eq!(18542.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_days_2() {
+		let result: f64 = time::decades::to_days(19.99);
+		assert_approx_eq!(72963.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_days_3() {
+		let result: f64 = time::decades::to_days(0.7);
+		assert_approx_eq!(2555.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_weeks_1() {
+		let result: f64 = time::decades::to_weeks(5.08);
+		assert_approx_eq!(2648.857142857, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_weeks_2() {
+		let result: f64 = time::decades::to_weeks(90.9);
+		assert_approx_eq!(47397.85714286, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_weeks_3() {
+		let result: f64 = time::decades::to_weeks(6.7);
+		assert_approx_eq!(3493.571428571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_months_1() {
+		let result: f64 = time::decades::to_months(123.4);
+		assert_approx_eq!(14808.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_months_2() {
+		let result: f64 = time::decades::to_months(12.0);
+		assert_approx_eq!(1440.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_months_3() {
+		let result: f64 = time::decades::to_months(19.99);
+		assert_approx_eq!(2398.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_years_1() {
+		let result: f64 = time::decades::to_years(2.5);
+		assert_approx_eq!(25.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_years_2() {
+		let result: f64 = time::decades::to_years(12.0);
+		assert_approx_eq!(120.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_years_3() {
+		let result: f64 = time::decades::to_years(7.89);
+		assert_approx_eq!(78.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_centuries_1() {
+		let result: f64 = time::decades::to_centuries(333.0);
+		assert_approx_eq!(33.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_centuries_2() {
+		let result: f64 = time::decades::to_centuries(12.0);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndecades_to_centuries_3() {
+		let result: f64 = time::decades::to_centuries(19.99);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_nanoseconds_1() {
+		let result: f64 = time::hours::to_nanoseconds(7.13e-8);
+		assert_approx_eq!(256680.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_nanoseconds_2() {
+		let result: f64 = time::hours::to_nanoseconds(9.876e-8);
+		assert_approx_eq!(355536.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_nanoseconds_3() {
+		let result: f64 = time::hours::to_nanoseconds(6.4e-8);
+		assert_approx_eq!(230400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_microseconds_1() {
+		let result: f64 = time::hours::to_microseconds(0.00015);
+		assert_approx_eq!(540000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_microseconds_2() {
+		let result: f64 = time::hours::to_microseconds(0.00008125);
+		assert_approx_eq!(292500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_microseconds_3() {
+		let result: f64 = time::hours::to_microseconds(0.0000713);
+		assert_approx_eq!(256680.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -306,6 +894,321 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownhours_to_decades_1() {
+		let result: f64 = time::hours::to_decades(810000.0);
+		assert_approx_eq!(9.246575342466, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_decades_2() {
+		let result: f64 = time::hours::to_decades(450000.0);
+		assert_approx_eq!(5.13698630137, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_decades_3() {
+		let result: f64 = time::hours::to_decades(640000.0);
+		assert_approx_eq!(7.305936073059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_centuries_1() {
+		let result: f64 = time::hours::to_centuries(5.555e+6);
+		assert_approx_eq!(6.341324200913, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_centuries_2() {
+		let result: f64 = time::hours::to_centuries(8.1e+6);
+		assert_approx_eq!(9.246575342466, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownhours_to_centuries_3() {
+		let result: f64 = time::hours::to_centuries(1.2e+6);
+		assert_approx_eq!(1.369863013699, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_nanoseconds_1() {
+		let result: f64 = time::microseconds::to_nanoseconds(8.1);
+		assert_approx_eq!(8100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_nanoseconds_2() {
+		let result: f64 = time::microseconds::to_nanoseconds(2.5);
+		assert_approx_eq!(2500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_nanoseconds_3() {
+		let result: f64 = time::microseconds::to_nanoseconds(6.7);
+		assert_approx_eq!(6700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_milliseconds_1() {
+		let result: f64 = time::microseconds::to_milliseconds(5555.0);
+		assert_approx_eq!(5.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_milliseconds_2() {
+		let result: f64 = time::microseconds::to_milliseconds(3330.0);
+		assert_approx_eq!(3.33, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_milliseconds_3() {
+		let result: f64 = time::microseconds::to_milliseconds(9876.0);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_seconds_1() {
+		let result: f64 = time::microseconds::to_seconds(3.66e+6);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_seconds_2() {
+		let result: f64 = time::microseconds::to_seconds(6.7e+6);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_seconds_3() {
+		let result: f64 = time::microseconds::to_seconds(1.1e+6);
+		assert_approx_eq!(1.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_minutes_1() {
+		let result: f64 = time::microseconds::to_minutes(1.7e+8);
+		assert_approx_eq!(2.833333333333, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_minutes_2() {
+		let result: f64 = time::microseconds::to_minutes(1.5e+8);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_minutes_3() {
+		let result: f64 = time::microseconds::to_minutes(1.1e+8);
+		assert_approx_eq!(1.833333333333, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_hours_1() {
+		let result: f64 = time::microseconds::to_hours(2.5e+10);
+		assert_approx_eq!(6.944444444444, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_hours_2() {
+		let result: f64 = time::microseconds::to_hours(6.4e+9);
+		assert_approx_eq!(1.777777777778, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_hours_3() {
+		let result: f64 = time::microseconds::to_hours(4.5e+9);
+		assert_approx_eq!(1.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_days_1() {
+		let result: f64 = time::microseconds::to_days(1.5e+11);
+		assert_approx_eq!(1.736111111111, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_days_2() {
+		let result: f64 = time::microseconds::to_days(7.0e+11);
+		assert_approx_eq!(8.101851851852, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_days_3() {
+		let result: f64 = time::microseconds::to_days(1.234e+11);
+		assert_approx_eq!(1.428240740741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_weeks_1() {
+		let result: f64 = time::microseconds::to_weeks(1.999e+12);
+		assert_approx_eq!(3.305224867725, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_weeks_2() {
+		let result: f64 = time::microseconds::to_weeks(8.125e+11);
+		assert_approx_eq!(1.343419312169, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_weeks_3() {
+		let result: f64 = time::microseconds::to_weeks(7.13e+11);
+		assert_approx_eq!(1.178902116402, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_months_1() {
+		let result: f64 = time::microseconds::to_months(2.5e+13);
+		assert_approx_eq!(9.512937595129, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_months_2() {
+		let result: f64 = time::microseconds::to_months(5.555e+12);
+		assert_approx_eq!(2.113774733638, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_months_3() {
+		let result: f64 = time::microseconds::to_months(3.66e+12);
+		assert_approx_eq!(1.392694063927, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_years_1() {
+		let result: f64 = time::microseconds::to_years(3.66e+13);
+		assert_approx_eq!(1.160578386606, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_years_2() {
+		let result: f64 = time::microseconds::to_years(3.33e+13);
+		assert_approx_eq!(1.055936073059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_years_3() {
+		let result: f64 = time::microseconds::to_years(4.5e+13);
+		assert_approx_eq!(1.426940639269, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_decades_1() {
+		let result: f64 = time::microseconds::to_decades(9.09e+14);
+		assert_approx_eq!(2.882420091324, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_decades_2() {
+		let result: f64 = time::microseconds::to_decades(5.555e+14);
+		assert_approx_eq!(1.761478944698, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_decades_3() {
+		let result: f64 = time::microseconds::to_decades(3.33e+14);
+		assert_approx_eq!(1.055936073059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_centuries_1() {
+		let result: f64 = time::microseconds::to_centuries(7.0e+15);
+		assert_approx_eq!(2.219685438864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_centuries_2() {
+		let result: f64 = time::microseconds::to_centuries(1.234e+16);
+		assert_approx_eq!(3.912988330797, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmicroseconds_to_centuries_3() {
+		let result: f64 = time::microseconds::to_centuries(1.5e+16);
+		assert_approx_eq!(4.756468797565, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_nanoseconds_1() {
+		let result: f64 = time::milliseconds::to_nanoseconds(0.789);
+		assert_approx_eq!(789000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_nanoseconds_2() {
+		let result: f64 = time::milliseconds::to_nanoseconds(0.45);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_nanoseconds_3() {
+		let result: f64 = time::milliseconds::to_nanoseconds(0.67);
+		assert_approx_eq!(670000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_microseconds_1() {
+		let result: f64 = time::milliseconds::to_microseconds(4.5);
+		assert_approx_eq!(4500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_microseconds_2() {
+		let result: f64 = time::milliseconds::to_microseconds(25.0);
+		assert_approx_eq!(25000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_microseconds_3() {
+		let result: f64 = time::milliseconds::to_microseconds(812.5);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmilliseconds_to_seconds_1() {
 		let result: f64 = time::milliseconds::to_seconds(8.0);
 		assert_approx_eq!(0.008, result, 0.01);
@@ -412,43 +1315,127 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmilliseconds_to_months_1() {
-		let result: f64 = time::milliseconds::to_months(100200300400.0);
-		assert_approx_eq!(38.102653412154631, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knownmilliseconds_to_months_2() {
 		let result: f64 = time::milliseconds::to_months(90001000.0);
 		assert_approx_eq!(0.034246918329, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmilliseconds_to_months_3() {
+	fn it_convert_knownmilliseconds_to_months_2() {
 		let result: f64 = time::milliseconds::to_months(8888888888.0);
 		assert_approx_eq!(3.382374104552, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmilliseconds_to_months_3() {
+		let result: f64 = time::milliseconds::to_months(5.555e+9);
+		assert_approx_eq!(2.113774733638, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmilliseconds_to_years_1() {
-		let result: f64 = time::milliseconds::to_years(8888888888.0);
-		assert_approx_eq!(0.28167767558793383, result, 0.01);
+		let result: f64 = time::milliseconds::to_years(1.1e+11);
+		assert_approx_eq!(3.488077118214, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmilliseconds_to_years_2() {
-		let result: f64 = time::milliseconds::to_years(123456789123.0);
-		assert_approx_eq!(3.9121899074093087, result, 0.01);
+		let result: f64 = time::milliseconds::to_years(3.66e+10);
+		assert_approx_eq!(1.160578386606, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmilliseconds_to_years_3() {
-		let result: f64 = time::milliseconds::to_years(900080007000.0);
-		assert_approx_eq!(28.522399977032002, result, 0.01);
+		let result: f64 = time::milliseconds::to_years(2.5e+11);
+		assert_approx_eq!(7.927447995941, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_decades_1() {
+		let result: f64 = time::milliseconds::to_decades(2.5e+12);
+		assert_approx_eq!(7.927447995941, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_decades_2() {
+		let result: f64 = time::milliseconds::to_decades(7.89e+11);
+		assert_approx_eq!(2.501902587519, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_decades_3() {
+		let result: f64 = time::milliseconds::to_decades(1.2e+12);
+		assert_approx_eq!(3.805175038052, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_centuries_1() {
+		let result: f64 = time::milliseconds::to_centuries(1.999e+13);
+		assert_approx_eq!(6.338787417555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_centuries_2() {
+		let result: f64 = time::milliseconds::to_centuries(1.2e+13);
+		assert_approx_eq!(3.805175038052, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilliseconds_to_centuries_3() {
+		let result: f64 = time::milliseconds::to_centuries(9.09e+12);
+		assert_approx_eq!(2.882420091324, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_nanoseconds_1() {
+		let result: f64 = time::minutes::to_nanoseconds(0.0000064);
+		assert_approx_eq!(384000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_nanoseconds_2() {
+		let result: f64 = time::minutes::to_nanoseconds(0.0000025);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_nanoseconds_3() {
+		let result: f64 = time::minutes::to_nanoseconds(0.000009876);
+		assert_approx_eq!(592560.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_microseconds_1() {
+		let result: f64 = time::minutes::to_microseconds(0.00333);
+		assert_approx_eq!(199800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_microseconds_2() {
+		let result: f64 = time::minutes::to_microseconds(0.00789);
+		assert_approx_eq!(473400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_microseconds_3() {
+		let result: f64 = time::minutes::to_microseconds(0.008125);
+		assert_approx_eq!(487500.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -600,23 +1587,107 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownminutes_to_decades_1() {
+		let result: f64 = time::minutes::to_decades(1.234e+7);
+		assert_approx_eq!(2.347792998478, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_decades_2() {
+		let result: f64 = time::minutes::to_decades(1.7e+7);
+		assert_approx_eq!(3.234398782344, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_decades_3() {
+		let result: f64 = time::minutes::to_decades(5.08e+7);
+		assert_approx_eq!(9.665144596651, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_centuries_1() {
+		let result: f64 = time::minutes::to_centuries(1.7e+8);
+		assert_approx_eq!(3.234398782344, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_centuries_2() {
+		let result: f64 = time::minutes::to_centuries(3.66e+8);
+		assert_approx_eq!(6.963470319635, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownminutes_to_centuries_3() {
+		let result: f64 = time::minutes::to_centuries(7.89e+7);
+		assert_approx_eq!(1.501141552511, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_nanoseconds_1() {
+		let result: f64 = time::months::to_nanoseconds(6.4e-11);
+		assert_approx_eq!(168192.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_nanoseconds_2() {
+		let result: f64 = time::months::to_nanoseconds(9.09e-11);
+		assert_approx_eq!(238885.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_nanoseconds_3() {
+		let result: f64 = time::months::to_nanoseconds(4.2195e-11);
+		assert_approx_eq!(110888.46, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_microseconds_1() {
+		let result: f64 = time::months::to_microseconds(1.234e-7);
+		assert_approx_eq!(324295.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_microseconds_2() {
+		let result: f64 = time::months::to_microseconds(7.89e-8);
+		assert_approx_eq!(207349.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_microseconds_3() {
+		let result: f64 = time::months::to_microseconds(6.4e-8);
+		assert_approx_eq!(168192.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmonths_to_milliseconds_1() {
-		let result: f64 = time::months::to_milliseconds(0.00034);
-		assert_approx_eq!(894113.64, result, 0.01);
+		let result: f64 = time::months::to_milliseconds(0.0000713);
+		assert_approx_eq!(187376.4, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmonths_to_milliseconds_2() {
-		let result: f64 = time::months::to_milliseconds(0.001);
-		assert_approx_eq!(2629746.0, result, 0.01);
+		let result: f64 = time::months::to_milliseconds(0.00017);
+		assert_approx_eq!(446760.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmonths_to_milliseconds_3() {
-		let result: f64 = time::months::to_milliseconds(0.006);
-		assert_approx_eq!(15778476.0, result, 0.01);
+		let result: f64 = time::months::to_milliseconds(0.00025);
+		assert_approx_eq!(657000.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -650,15 +1721,15 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmonths_to_minutes_2() {
-		let result: f64 = time::months::to_minutes(1.4);
-		assert_approx_eq!(61319.99, result, 0.01);
+		let result: f64 = time::months::to_minutes(5.0);
+		assert_approx_eq!(219000.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmonths_to_minutes_3() {
-		let result: f64 = time::months::to_minutes(5.0);
-		assert_approx_eq!(219000.0, result, 0.01);
+		let result: f64 = time::months::to_minutes(9.876);
+		assert_approx_eq!(432568.8, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -743,6 +1814,48 @@ mod tests {
 	fn it_convert_knownmonths_to_years_3() {
 		let result: f64 = time::months::to_years(23.0);
 		assert_approx_eq!(1.91667, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_decades_1() {
+		let result: f64 = time::months::to_decades(199.9);
+		assert_approx_eq!(1.665833333333, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_decades_2() {
+		let result: f64 = time::months::to_decades(1100.0);
+		assert_approx_eq!(9.166666666667, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_decades_3() {
+		let result: f64 = time::months::to_decades(713.0);
+		assert_approx_eq!(5.941666666667, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_centuries_1() {
+		let result: f64 = time::months::to_centuries(2500.0);
+		assert_approx_eq!(2.083333333333, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_centuries_2() {
+		let result: f64 = time::months::to_centuries(1200.0);
+		assert_approx_eq!(1.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmonths_to_centuries_3() {
+		let result: f64 = time::months::to_centuries(3660.0);
+		assert_approx_eq!(3.05, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -848,6 +1961,174 @@ mod tests {
 	fn it_convert_knownnanoseconds_to_hours_3() {
 		let result: f64 = time::nanoseconds::to_hours(66677788999.0);
 		assert_approx_eq!(0.018521608055278, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_days_1() {
+		let result: f64 = time::nanoseconds::to_days(1.234e+14);
+		assert_approx_eq!(1.428240740741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_days_2() {
+		let result: f64 = time::nanoseconds::to_days(3.66e+14);
+		assert_approx_eq!(4.236111111111, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_days_3() {
+		let result: f64 = time::nanoseconds::to_days(5.08e+14);
+		assert_approx_eq!(5.87962962963, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_weeks_1() {
+		let result: f64 = time::nanoseconds::to_weeks(4.5e+15);
+		assert_approx_eq!(7.440476190476, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_weeks_2() {
+		let result: f64 = time::nanoseconds::to_weeks(2.5e+15);
+		assert_approx_eq!(4.133597883598, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_weeks_3() {
+		let result: f64 = time::nanoseconds::to_weeks(9.09e+14);
+		assert_approx_eq!(1.502976190476, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_months_1() {
+		let result: f64 = time::nanoseconds::to_months(3.66e+15);
+		assert_approx_eq!(1.392694063927, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_months_2() {
+		let result: f64 = time::nanoseconds::to_months(2.5e+16);
+		assert_approx_eq!(9.512937595129, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_months_3() {
+		let result: f64 = time::nanoseconds::to_months(9.876e+15);
+		assert_approx_eq!(3.75799086758, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_years_1() {
+		let result: f64 = time::nanoseconds::to_years(1.7e+17);
+		assert_approx_eq!(5.39066463724, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_years_2() {
+		let result: f64 = time::nanoseconds::to_years(5.555e+16);
+		assert_approx_eq!(1.761478944698, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_years_3() {
+		let result: f64 = time::nanoseconds::to_years(9.876e+16);
+		assert_approx_eq!(3.131659056317, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_decades_1() {
+		let result: f64 = time::nanoseconds::to_decades(1.7e+18);
+		assert_approx_eq!(5.39066463724, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_decades_2() {
+		let result: f64 = time::nanoseconds::to_decades(5.555e+17);
+		assert_approx_eq!(1.761478944698, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_decades_3() {
+		let result: f64 = time::nanoseconds::to_decades(421950000000000000.0);
+		assert_approx_eq!(1.337994672755, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_centuries_1() {
+		let result: f64 = time::nanoseconds::to_centuries(3.33e+18);
+		assert_approx_eq!(1.055936073059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_centuries_2() {
+		let result: f64 = time::nanoseconds::to_centuries(4.5e+18);
+		assert_approx_eq!(1.426940639269, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnanoseconds_to_centuries_3() {
+		let result: f64 = time::nanoseconds::to_centuries(3.3e+18);
+		assert_approx_eq!(1.046423135464, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_nanoseconds_1() {
+		let result: f64 = time::seconds::to_nanoseconds(0.0009876);
+		assert_approx_eq!(987600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_nanoseconds_2() {
+		let result: f64 = time::seconds::to_nanoseconds(0.000366);
+		assert_approx_eq!(366000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_nanoseconds_3() {
+		let result: f64 = time::seconds::to_nanoseconds(0.0001999);
+		assert_approx_eq!(199900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_microseconds_1() {
+		let result: f64 = time::seconds::to_microseconds(0.45);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_microseconds_2() {
+		let result: f64 = time::seconds::to_microseconds(0.67);
+		assert_approx_eq!(670000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_microseconds_3() {
+		let result: f64 = time::seconds::to_microseconds(0.333);
+		assert_approx_eq!(333000.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -999,6 +2280,90 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownseconds_to_decades_1() {
+		let result: f64 = time::seconds::to_decades(1.999e+9);
+		assert_approx_eq!(6.338787417555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_decades_2() {
+		let result: f64 = time::seconds::to_decades(4.5e+8);
+		assert_approx_eq!(1.426940639269, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_decades_3() {
+		let result: f64 = time::seconds::to_decades(1.234e+9);
+		assert_approx_eq!(3.912988330797, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_centuries_1() {
+		let result: f64 = time::seconds::to_centuries(3.33e+9);
+		assert_approx_eq!(1.055936073059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_centuries_2() {
+		let result: f64 = time::seconds::to_centuries(1.7e+10);
+		assert_approx_eq!(5.39066463724, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownseconds_to_centuries_3() {
+		let result: f64 = time::seconds::to_centuries(7.89e+9);
+		assert_approx_eq!(2.501902587519, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_nanoseconds_1() {
+		let result: f64 = time::weeks::to_nanoseconds(6.4e-10);
+		assert_approx_eq!(387072.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_nanoseconds_2() {
+		let result: f64 = time::weeks::to_nanoseconds(8.1e-10);
+		assert_approx_eq!(489888.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_nanoseconds_3() {
+		let result: f64 = time::weeks::to_nanoseconds(1.2e-9);
+		assert_approx_eq!(725760.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_microseconds_1() {
+		let result: f64 = time::weeks::to_microseconds(1.7e-7);
+		assert_approx_eq!(102816.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_microseconds_2() {
+		let result: f64 = time::weeks::to_microseconds(5.08e-7);
+		assert_approx_eq!(307238.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_microseconds_3() {
+		let result: f64 = time::weeks::to_microseconds(1.999e-7);
+		assert_approx_eq!(120899.52, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownweeks_to_milliseconds_1() {
 		let result: f64 = time::weeks::to_milliseconds(0.001);
 		assert_approx_eq!(604800.0, result, 0.01);
@@ -1146,23 +2511,107 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownweeks_to_decades_1() {
+		let result: f64 = time::weeks::to_decades(1700.0);
+		assert_approx_eq!(3.260273972603, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_decades_2() {
+		let result: f64 = time::weeks::to_decades(1234.0);
+		assert_approx_eq!(2.366575342466, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_decades_3() {
+		let result: f64 = time::weeks::to_decades(4219.5);
+		assert_approx_eq!(8.092191780822, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_centuries_1() {
+		let result: f64 = time::weeks::to_centuries(15000.0);
+		assert_approx_eq!(2.876712328767, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_centuries_2() {
+		let result: f64 = time::weeks::to_centuries(36600.0);
+		assert_approx_eq!(7.019178082192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownweeks_to_centuries_3() {
+		let result: f64 = time::weeks::to_centuries(25000.0);
+		assert_approx_eq!(4.794520547945, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_nanoseconds_1() {
+		let result: f64 = time::years::to_nanoseconds(3.3e-12);
+		assert_approx_eq!(104068.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_nanoseconds_2() {
+		let result: f64 = time::years::to_nanoseconds(4.2195e-12);
+		assert_approx_eq!(133066.152, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_nanoseconds_3() {
+		let result: f64 = time::years::to_nanoseconds(2.5e-11);
+		assert_approx_eq!(788400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_microseconds_1() {
+		let result: f64 = time::years::to_microseconds(3.3e-9);
+		assert_approx_eq!(104068.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_microseconds_2() {
+		let result: f64 = time::years::to_microseconds(5.555e-9);
+		assert_approx_eq!(175182.48, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_microseconds_3() {
+		let result: f64 = time::years::to_microseconds(9.09e-9);
+		assert_approx_eq!(286662.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownyears_to_milliseconds_1() {
-		let result: f64 = time::years::to_milliseconds(0.001);
-		assert_approx_eq!(31556952.0, result, 0.01);
+		let result: f64 = time::years::to_milliseconds(0.00001234);
+		assert_approx_eq!(389154.24, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownyears_to_milliseconds_2() {
-		let result: f64 = time::years::to_milliseconds(0.0009);
-		assert_approx_eq!(28401256.8, result, 0.01);
+		let result: f64 = time::years::to_milliseconds(0.0000033);
+		assert_approx_eq!(104068.8, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownyears_to_milliseconds_3() {
-		let result: f64 = time::years::to_milliseconds(0.00034);
-		assert_approx_eq!(10729363.680000002, result, 0.01);
+		let result: f64 = time::years::to_milliseconds(0.000025);
+		assert_approx_eq!(788400.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1266,8 +2715,8 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownyears_to_weeks_3() {
-		let result: f64 = time::years::to_weeks(88.0);
-		assert_approx_eq!(4588.5839, result, 0.01);
+		let result: f64 = time::years::to_weeks(8.1);
+		assert_approx_eq!(422.3571428571, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1289,6 +2738,48 @@ mod tests {
 	fn it_convert_knownyears_to_months_3() {
 		let result: f64 = time::years::to_months(0.3);
 		assert_approx_eq!(3.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_decades_1() {
+		let result: f64 = time::years::to_decades(25.0);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_decades_2() {
+		let result: f64 = time::years::to_decades(42.195);
+		assert_approx_eq!(4.2195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_decades_3() {
+		let result: f64 = time::years::to_decades(90.9);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_centuries_1() {
+		let result: f64 = time::years::to_centuries(987.6);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_centuries_2() {
+		let result: f64 = time::years::to_centuries(700.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownyears_to_centuries_3() {
+		let result: f64 = time::years::to_centuries(812.5);
+		assert_approx_eq!(8.125, result, 0.01);
 	}
 
 }

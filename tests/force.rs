@@ -75,6 +75,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowndynes_to_pounds_force_1() {
+		let result: f64 = force::dynes::to_pounds_force(812500.0);
+		assert_approx_eq!(1.826572662685, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndynes_to_pounds_force_2() {
+		let result: f64 = force::dynes::to_pounds_force(4219500.0);
+		assert_approx_eq!(9.485813354092, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndynes_to_pounds_force_3() {
+		let result: f64 = force::dynes::to_pounds_force(1.1e+6);
+		assert_approx_eq!(2.472898374097, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndynes_to_kilonewtons_1() {
+		let result: f64 = force::dynes::to_kilonewtons(6.7e+8);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndynes_to_kilonewtons_2() {
+		let result: f64 = force::dynes::to_kilonewtons(1.234e+8);
+		assert_approx_eq!(1.234, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowndynes_to_kilonewtons_3() {
+		let result: f64 = force::dynes::to_kilonewtons(3.66e+8);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilogramforce_to_newtons_1() {
 		let result: f64 = force::kilogramforce::to_newtons(16.0);
 		assert_approx_eq!(156.906, result, 0.01);
@@ -134,6 +176,153 @@ mod tests {
 	fn it_convert_knownkilogramforce_to_poundals_3() {
 		let result: f64 = force::kilogramforce::to_poundals(0.9);
 		assert_approx_eq!(63.8385, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_pounds_force_1() {
+		let result: f64 = force::kilogramforce::to_pounds_force(150.0);
+		assert_approx_eq!(330.6933932773, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_pounds_force_2() {
+		let result: f64 = force::kilogramforce::to_pounds_force(3.3);
+		assert_approx_eq!(7.275254652101, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_pounds_force_3() {
+		let result: f64 = force::kilogramforce::to_pounds_force(71.3);
+		assert_approx_eq!(157.1895929378, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_kilonewtons_1() {
+		let result: f64 = force::kilogramforce::to_kilonewtons(366.0);
+		assert_approx_eq!(3.5892339, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_kilonewtons_2() {
+		let result: f64 = force::kilogramforce::to_kilonewtons(987.6);
+		assert_approx_eq!(9.68504754, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilogramforce_to_kilonewtons_3() {
+		let result: f64 = force::kilogramforce::to_kilonewtons(713.0);
+		assert_approx_eq!(6.99214145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_newtons_1() {
+		let result: f64 = force::kilonewtons::to_newtons(25.0);
+		assert_approx_eq!(25000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_newtons_2() {
+		let result: f64 = force::kilonewtons::to_newtons(12.0);
+		assert_approx_eq!(12000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_newtons_3() {
+		let result: f64 = force::kilonewtons::to_newtons(150.0);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_dynes_1() {
+		let result: f64 = force::kilonewtons::to_dynes(0.001234);
+		assert_approx_eq!(123400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_dynes_2() {
+		let result: f64 = force::kilonewtons::to_dynes(0.00713);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_dynes_3() {
+		let result: f64 = force::kilonewtons::to_dynes(0.0025);
+		assert_approx_eq!(250000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_poundals_1() {
+		let result: f64 = force::kilonewtons::to_poundals(1.1);
+		assert_approx_eq!(7956.315236331, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_poundals_2() {
+		let result: f64 = force::kilonewtons::to_poundals(123.4);
+		assert_approx_eq!(892553.9092393, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_poundals_3() {
+		let result: f64 = force::kilonewtons::to_poundals(7.89);
+		assert_approx_eq!(57068.47928605, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_kilogramforce_1() {
+		let result: f64 = force::kilonewtons::to_kilogramforce(6.7);
+		assert_approx_eq!(683.2098626952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_kilogramforce_2() {
+		let result: f64 = force::kilonewtons::to_kilogramforce(64.0);
+		assert_approx_eq!(6526.183763059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_kilogramforce_3() {
+		let result: f64 = force::kilonewtons::to_kilogramforce(4.5);
+		assert_approx_eq!(458.8722958401, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_pounds_force_1() {
+		let result: f64 = force::kilonewtons::to_pounds_force(55.55);
+		assert_approx_eq!(12488.13678919, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_pounds_force_2() {
+		let result: f64 = force::kilonewtons::to_pounds_force(2.5);
+		assert_approx_eq!(562.0223577493, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilonewtons_to_pounds_force_3() {
+		let result: f64 = force::kilonewtons::to_pounds_force(123.4);
+		assert_approx_eq!(27741.4235785, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -201,6 +390,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownnewtons_to_pounds_force_1() {
+		let result: f64 = force::newtons::to_pounds_force(17.0);
+		assert_approx_eq!(3.821752032695, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnewtons_to_pounds_force_2() {
+		let result: f64 = force::newtons::to_pounds_force(8.1);
+		assert_approx_eq!(1.820952439108, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnewtons_to_pounds_force_3() {
+		let result: f64 = force::newtons::to_pounds_force(33.0);
+		assert_approx_eq!(7.41869512229, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnewtons_to_kilonewtons_1() {
+		let result: f64 = force::newtons::to_kilonewtons(1200.0);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnewtons_to_kilonewtons_2() {
+		let result: f64 = force::newtons::to_kilonewtons(4219.5);
+		assert_approx_eq!(4.2195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownnewtons_to_kilonewtons_3() {
+		let result: f64 = force::newtons::to_kilonewtons(5080.0);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownpoundals_to_newtons_1() {
 		let result: f64 = force::poundals::to_newtons(800.0);
 		assert_approx_eq!(110.604, result, 0.01);
@@ -260,6 +491,153 @@ mod tests {
 	fn it_convert_knownpoundals_to_kilogramforce_3() {
 		let result: f64 = force::poundals::to_kilogramforce(9.5);
 		assert_approx_eq!(0.133932, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_pounds_force_1() {
+		let result: f64 = force::poundals::to_pounds_force(36.6);
+		assert_approx_eq!(1.137562776279, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_pounds_force_2() {
+		let result: f64 = force::poundals::to_pounds_force(110.0);
+		assert_approx_eq!(3.418904518872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_pounds_force_3() {
+		let result: f64 = force::poundals::to_pounds_force(45.0);
+		assert_approx_eq!(1.398642757721, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_kilonewtons_1() {
+		let result: f64 = force::poundals::to_kilonewtons(11000.0);
+		assert_approx_eq!(1.520804498136, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_kilonewtons_2() {
+		let result: f64 = force::poundals::to_kilonewtons(50800.0);
+		assert_approx_eq!(7.023351682301, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpoundals_to_kilonewtons_3() {
+		let result: f64 = force::poundals::to_kilonewtons(64000.0);
+		assert_approx_eq!(8.848317080064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_newtons_1() {
+		let result: f64 = force::pounds_force::to_newtons(42.195);
+		assert_approx_eq!(187.6927110559, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_newtons_2() {
+		let result: f64 = force::pounds_force::to_newtons(6.7);
+		assert_approx_eq!(29.80308482225, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_newtons_3() {
+		let result: f64 = force::pounds_force::to_newtons(90.9);
+		assert_approx_eq!(404.3433448272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_dynes_1() {
+		let result: f64 = force::pounds_force::to_dynes(0.45);
+		assert_approx_eq!(200169.9726867, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_dynes_2() {
+		let result: f64 = force::pounds_force::to_dynes(0.9876);
+		assert_approx_eq!(439306.3667231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_dynes_3() {
+		let result: f64 = force::pounds_force::to_dynes(1.7);
+		assert_approx_eq!(756197.6745943, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_poundals_1() {
+		let result: f64 = force::pounds_force::to_poundals(333.0);
+		assert_approx_eq!(10713.95816929, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_poundals_2() {
+		let result: f64 = force::pounds_force::to_poundals(42.195);
+		assert_approx_eq!(1357.583978839, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_poundals_3() {
+		let result: f64 = force::pounds_force::to_poundals(36.6);
+		assert_approx_eq!(1177.570177165, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilogramforce_1() {
+		let result: f64 = force::pounds_force::to_kilogramforce(3.3);
+		assert_approx_eq!(1.496854821, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilogramforce_2() {
+		let result: f64 = force::pounds_force::to_kilogramforce(36.6);
+		assert_approx_eq!(16.601480742, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilogramforce_3() {
+		let result: f64 = force::pounds_force::to_kilogramforce(7.89);
+		assert_approx_eq!(3.5788437993, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilonewtons_1() {
+		let result: f64 = force::pounds_force::to_kilonewtons(713.0);
+		assert_approx_eq!(3.171582011681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilonewtons_2() {
+		let result: f64 = force::pounds_force::to_kilonewtons(1200.0);
+		assert_approx_eq!(5.337865938313, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_force_to_kilonewtons_3() {
+		let result: f64 = force::pounds_force::to_kilonewtons(812.5);
+		assert_approx_eq!(3.614180062399, result, 0.01);
 	}
 
 }

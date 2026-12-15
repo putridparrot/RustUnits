@@ -6,6 +6,69 @@
 
 //! # Mass based converters
 
+/// Atomic Mass Units conversion functions
+pub mod atomic_mass_units {
+	/// Converts the supplied Atomic Mass Units value to Milligrams
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_milligrams(value: f64) -> f64 {
+		return value * 1.66053906892e-21;
+	}
+	/// Converts the supplied Atomic Mass Units value to Grams
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_grams(value: f64) -> f64 {
+		return value * 1.66053906892e-24;
+	}
+	/// Converts the supplied Atomic Mass Units value to Kilograms
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_kilograms(value: f64) -> f64 {
+		return value * 1.66053906892e-27;
+	}
+	/// Converts the supplied Atomic Mass Units value to Tonnes
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_tonnes(value: f64) -> f64 {
+		return value * 1.66053906892e-30;
+	}
+	/// Converts the supplied Atomic Mass Units value to Ounces
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_ounces(value: f64) -> f64 {
+		return value / 1.7072481855809801e+25;
+	}
+	/// Converts the supplied Atomic Mass Units value to Pounds
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_pounds(value: f64) -> f64 {
+		return value / 2.7315970969295681e+26;
+	}
+	/// Converts the supplied Atomic Mass Units value to Stones
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_stones(value: f64) -> f64 {
+		return value * 2.614901425574811e-28;
+	}
+	/// Converts the supplied Atomic Mass Units value to Carats
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_carats(value: f64) -> f64 {
+		return value * 8.3026953446e-24;
+	}
+	/// Converts the supplied Atomic Mass Units value to US Tons
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 5.4631941938591362e+29;
+	}
+	/// Converts the supplied Atomic Mass Units value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Atomic Mass Units input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 6.1187774971222325e+29;
+	}
+}
 /// Carats conversion functions
 pub mod carats {
 	/// Converts the supplied Carats value to Milligrams
@@ -30,7 +93,7 @@ pub mod carats {
 	/// # Arguments
 	/// * `value` - The Carats input value
 	pub fn to_tonnes(value: f64) -> f64 {
-		return value / 5e+6;
+		return value / 5.0e+6;
 	}
 	/// Converts the supplied Carats value to Ounces
 	/// # Arguments
@@ -49,6 +112,24 @@ pub mod carats {
 	/// * `value` - The Carats input value
 	pub fn to_stones(value: f64) -> f64 {
 		return value * 3.1495e-5;
+	}
+	/// Converts the supplied Carats value to US Tons
+	/// # Arguments
+	/// * `value` - The Carats input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 4535923.7;
+	}
+	/// Converts the supplied Carats value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Carats input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 5080234.544;
+	}
+	/// Converts the supplied Carats value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Carats input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 8.3026953446e-24;
 	}
 }
 /// Grams conversion functions
@@ -69,7 +150,7 @@ pub mod grams {
 	/// # Arguments
 	/// * `value` - The Grams input value
 	pub fn to_tonnes(value: f64) -> f64 {
-		return value * 1e-6;
+		return value * 1.0e-6;
 	}
 	/// Converts the supplied Grams value to Ounces
 	/// # Arguments
@@ -95,6 +176,87 @@ pub mod grams {
 	pub fn to_carats(value: f64) -> f64 {
 		return value * 5.0;
 	}
+	/// Converts the supplied Grams value to US Tons
+	/// # Arguments
+	/// * `value` - The Grams input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 907184.74;
+	}
+	/// Converts the supplied Grams value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Grams input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 1016046.9088;
+	}
+	/// Converts the supplied Grams value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Grams input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 1.66053906892e-24;
+	}
+}
+/// Imperial Tons conversion functions
+pub mod imperial_tons {
+	/// Converts the supplied Imperial Tons value to Milligrams
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_milligrams(value: f64) -> f64 {
+		return value * 1016046908.8;
+	}
+	/// Converts the supplied Imperial Tons value to Grams
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_grams(value: f64) -> f64 {
+		return value * 1016046.9088;
+	}
+	/// Converts the supplied Imperial Tons value to Kilograms
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_kilograms(value: f64) -> f64 {
+		return value * 1016.0469088;
+	}
+	/// Converts the supplied Imperial Tons value to Tonnes
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_tonnes(value: f64) -> f64 {
+		return value * 1.0160469088;
+	}
+	/// Converts the supplied Imperial Tons value to Ounces
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_ounces(value: f64) -> f64 {
+		return value * 35840.0;
+	}
+	/// Converts the supplied Imperial Tons value to Pounds
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_pounds(value: f64) -> f64 {
+		return value * 2240.0;
+	}
+	/// Converts the supplied Imperial Tons value to Stones
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_stones(value: f64) -> f64 {
+		return value * 160.0;
+	}
+	/// Converts the supplied Imperial Tons value to Carats
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_carats(value: f64) -> f64 {
+		return value * 5080234.544;
+	}
+	/// Converts the supplied Imperial Tons value to US Tons
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value * 1.12;
+	}
+	/// Converts the supplied Imperial Tons value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Imperial Tons input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value * 6.1187774971222325e+29;
+	}
 }
 /// Kilograms conversion functions
 pub mod kilograms {
@@ -102,7 +264,7 @@ pub mod kilograms {
 	/// # Arguments
 	/// * `value` - The Kilograms input value
 	pub fn to_milligrams(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Kilograms value to Grams
 	/// # Arguments
@@ -140,6 +302,24 @@ pub mod kilograms {
 	pub fn to_carats(value: f64) -> f64 {
 		return value * 5000.0;
 	}
+	/// Converts the supplied Kilograms value to US Tons
+	/// # Arguments
+	/// * `value` - The Kilograms input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 907.18474;
+	}
+	/// Converts the supplied Kilograms value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Kilograms input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 1016.0469088;
+	}
+	/// Converts the supplied Kilograms value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Kilograms input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 1.66053906892e-27;
+	}
 }
 /// Milligrams conversion functions
 pub mod milligrams {
@@ -153,13 +333,13 @@ pub mod milligrams {
 	/// # Arguments
 	/// * `value` - The Milligrams input value
 	pub fn to_kilograms(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 	/// Converts the supplied Milligrams value to Tonnes
 	/// # Arguments
 	/// * `value` - The Milligrams input value
 	pub fn to_tonnes(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
 	}
 	/// Converts the supplied Milligrams value to Ounces
 	/// # Arguments
@@ -184,6 +364,24 @@ pub mod milligrams {
 	/// * `value` - The Milligrams input value
 	pub fn to_carats(value: f64) -> f64 {
 		return value / 200.0;
+	}
+	/// Converts the supplied Milligrams value to US Tons
+	/// # Arguments
+	/// * `value` - The Milligrams input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 907184740.0;
+	}
+	/// Converts the supplied Milligrams value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Milligrams input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 1016046908.8;
+	}
+	/// Converts the supplied Milligrams value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Milligrams input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 1.66053906892e-21;
 	}
 }
 /// Ounces conversion functions
@@ -230,6 +428,24 @@ pub mod ounces {
 	pub fn to_carats(value: f64) -> f64 {
 		return value / 0.00705479;
 	}
+	/// Converts the supplied Ounces value to US Tons
+	/// # Arguments
+	/// * `value` - The Ounces input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 32000.0;
+	}
+	/// Converts the supplied Ounces value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Ounces input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 35840.0;
+	}
+	/// Converts the supplied Ounces value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Ounces input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value * 1.7072481855809801e+25;
+	}
 }
 /// Pounds conversion functions
 pub mod pounds {
@@ -274,6 +490,24 @@ pub mod pounds {
 	/// * `value` - The Pounds input value
 	pub fn to_carats(value: f64) -> f64 {
 		return value / 0.000440925;
+	}
+	/// Converts the supplied Pounds value to US Tons
+	/// # Arguments
+	/// * `value` - The Pounds input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 2000.0;
+	}
+	/// Converts the supplied Pounds value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Pounds input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 2240.0;
+	}
+	/// Converts the supplied Pounds value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Pounds input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value * 2.7315970969295681e+26;
 	}
 }
 /// Stones conversion functions
@@ -320,6 +554,24 @@ pub mod stones {
 	pub fn to_carats(value: f64) -> f64 {
 		return value / 3.1495e-5;
 	}
+	/// Converts the supplied Stones value to US Tons
+	/// # Arguments
+	/// * `value` - The Stones input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value * 0.007;
+	}
+	/// Converts the supplied Stones value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Stones input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 160.0;
+	}
+	/// Converts the supplied Stones value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Stones input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 2.614901425574811e-28;
+	}
 }
 /// Tonnes conversion functions
 pub mod tonnes {
@@ -327,13 +579,13 @@ pub mod tonnes {
 	/// # Arguments
 	/// * `value` - The Tonnes input value
 	pub fn to_milligrams(value: f64) -> f64 {
-		return value * 1e+9;
+		return value * 1.0e+9;
 	}
 	/// Converts the supplied Tonnes value to Grams
 	/// # Arguments
 	/// * `value` - The Tonnes input value
 	pub fn to_grams(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Tonnes value to Kilograms
 	/// # Arguments
@@ -363,6 +615,87 @@ pub mod tonnes {
 	/// # Arguments
 	/// * `value` - The Tonnes input value
 	pub fn to_carats(value: f64) -> f64 {
-		return value * 5e+6;
+		return value * 5.0e+6;
+	}
+	/// Converts the supplied Tonnes value to US Tons
+	/// # Arguments
+	/// * `value` - The Tonnes input value
+	pub fn to_u_s_tons(value: f64) -> f64 {
+		return value / 0.90718474;
+	}
+	/// Converts the supplied Tonnes value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The Tonnes input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 1.0160469088;
+	}
+	/// Converts the supplied Tonnes value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The Tonnes input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value / 1.66053906892e-30;
+	}
+}
+/// US Tons conversion functions
+pub mod u_s_tons {
+	/// Converts the supplied US Tons value to Milligrams
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_milligrams(value: f64) -> f64 {
+		return value * 907184740.0;
+	}
+	/// Converts the supplied US Tons value to Grams
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_grams(value: f64) -> f64 {
+		return value * 907184.74;
+	}
+	/// Converts the supplied US Tons value to Kilograms
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_kilograms(value: f64) -> f64 {
+		return value * 907.18474;
+	}
+	/// Converts the supplied US Tons value to Tonnes
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_tonnes(value: f64) -> f64 {
+		return value * 0.90718474;
+	}
+	/// Converts the supplied US Tons value to Ounces
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_ounces(value: f64) -> f64 {
+		return value * 32000.0;
+	}
+	/// Converts the supplied US Tons value to Pounds
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_pounds(value: f64) -> f64 {
+		return value * 2000.0;
+	}
+	/// Converts the supplied US Tons value to Stones
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_stones(value: f64) -> f64 {
+		return value / 0.007;
+	}
+	/// Converts the supplied US Tons value to Carats
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_carats(value: f64) -> f64 {
+		return value * 4535923.7;
+	}
+	/// Converts the supplied US Tons value to Imperial Tons
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_imperial_tons(value: f64) -> f64 {
+		return value / 1.12;
+	}
+	/// Converts the supplied US Tons value to Atomic Mass Units
+	/// # Arguments
+	/// * `value` - The US Tons input value
+	pub fn to_atomic_mass_units(value: f64) -> f64 {
+		return value * 5.4631941938591362e+29;
 	}
 }

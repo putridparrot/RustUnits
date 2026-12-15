@@ -117,7 +117,7 @@ pub mod calories {
 	/// # Arguments
 	/// * `value` - The Calories input value
 	pub fn to_electronvolts(value: f64) -> f64 {
-		return value * 2.6131936951817e+19;
+		return value * 2.6114473967543831e+19;
 	}
 }
 /// Electronvolts conversion functions
@@ -132,7 +132,7 @@ pub mod electronvolts {
 	/// # Arguments
 	/// * `value` - The Electronvolts input value
 	pub fn to_kilocalories(value: f64) -> f64 {
-		return value / 26131952998320305078272.00;
+		return value / 2.6114473967543831e+22;
 	}
 	/// Converts the supplied Electronvolts value to Joules
 	/// # Arguments
@@ -150,13 +150,13 @@ pub mod electronvolts {
 	/// # Arguments
 	/// * `value` - The Electronvolts input value
 	pub fn to_calories(value: f64) -> f64 {
-		return value / 2.6131936951817e+19;
+		return value / 2.6114473967543831e+19;
 	}
 	/// Converts the supplied Electronvolts value to US Therms
 	/// # Arguments
 	/// * `value` - The Electronvolts input value
 	pub fn to_u_s_therms(value: f64) -> f64 {
-		return value / 6.5835660010911e+26;
+		return value / 6.5835687377775102e+26;
 	}
 	/// Converts the supplied Electronvolts value to Watt Hours
 	/// # Arguments
@@ -213,7 +213,7 @@ pub mod foot_pounds {
 	/// # Arguments
 	/// * `value` - The Foot Pounds input value
 	pub fn to_u_s_therms(value: f64) -> f64 {
-		return value / 77816937.099186;
+		return value / 77798350.530625661;
 	}
 	/// Converts the supplied Foot Pounds value to Watt Hours
 	/// # Arguments
@@ -345,7 +345,7 @@ pub mod kilocalories {
 	/// # Arguments
 	/// * `value` - The Kilocalories input value
 	pub fn to_electronvolts(value: f64) -> f64 {
-		return value * 26131952998320305078272.00;
+		return value * 2.6114473967543831e+22;
 	}
 }
 /// Kilojoules conversion functions
@@ -378,7 +378,7 @@ pub mod kilojoules {
 	/// # Arguments
 	/// * `value` - The Kilojoules input value
 	pub fn to_u_s_therms(value: f64) -> f64 {
-		return value / 105480.04;
+		return value / 105480.4;
 	}
 	/// Converts the supplied Kilojoules value to Watt Hours
 	/// # Arguments
@@ -468,7 +468,7 @@ pub mod u_s_therms {
 	/// # Arguments
 	/// * `value` - The US Therms input value
 	pub fn to_kilojoules(value: f64) -> f64 {
-		return value * 105480.04;
+		return value * 105480.4;
 	}
 	/// Converts the supplied US Therms value to Kilocalories
 	/// # Arguments
@@ -510,13 +510,13 @@ pub mod u_s_therms {
 	/// # Arguments
 	/// * `value` - The US Therms input value
 	pub fn to_foot_pounds(value: f64) -> f64 {
-		return value * 77816937.099186;
+		return value * 77798350.530625661;
 	}
 	/// Converts the supplied US Therms value to Electronvolts
 	/// # Arguments
 	/// * `value` - The US Therms input value
 	pub fn to_electronvolts(value: f64) -> f64 {
-		return value * 6.5835660010911e+26;
+		return value * 6.5835687377775102e+26;
 	}
 }
 /// Watt Hours conversion functions

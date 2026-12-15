@@ -32,6 +32,36 @@ pub mod atmospheres {
 	pub fn to_psi(value: f64) -> f64 {
 		return value * 14.69596432068;
 	}
+	/// Converts the supplied Atmospheres value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Atmospheres input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 101.325;
+	}
+	/// Converts the supplied Atmospheres value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Atmospheres input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 1013.25;
+	}
+	/// Converts the supplied Atmospheres value to Megapascals
+	/// # Arguments
+	/// * `value` - The Atmospheres input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value * 0.101325;
+	}
+	/// Converts the supplied Atmospheres value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Atmospheres input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value * 759.99989172561128;
+	}
+	/// Converts the supplied Atmospheres value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Atmospheres input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value * 29.921255579748476;
+	}
 }
 /// Bars conversion functions
 pub mod bars {
@@ -58,6 +88,321 @@ pub mod bars {
 	/// * `value` - The Bars input value
 	pub fn to_psi(value: f64) -> f64 {
 		return value * 14.50378911491;
+	}
+	/// Converts the supplied Bars value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Bars input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 100.0;
+	}
+	/// Converts the supplied Bars value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Bars input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Bars value to Megapascals
+	/// # Arguments
+	/// * `value` - The Bars input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 10.0;
+	}
+	/// Converts the supplied Bars value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Bars input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 0.00133322387415;
+	}
+	/// Converts the supplied Bars value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Bars input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 0.03386388640341;
+	}
+}
+/// Hectopascals conversion functions
+pub mod hectopascals {
+	/// Converts the supplied Hectopascals value to Pascals
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_pascals(value: f64) -> f64 {
+		return value * 100.0;
+	}
+	/// Converts the supplied Hectopascals value to Bars
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_bars(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Hectopascals value to Atmospheres
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_atmospheres(value: f64) -> f64 {
+		return value / 1013.25;
+	}
+	/// Converts the supplied Hectopascals value to Torrs
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_torrs(value: f64) -> f64 {
+		return value / 1.3332236842105263;
+	}
+	/// Converts the supplied Hectopascals value to Psi
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_psi(value: f64) -> f64 {
+		return value / 68.947572931683613;
+	}
+	/// Converts the supplied Hectopascals value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value / 10.0;
+	}
+	/// Converts the supplied Hectopascals value to Megapascals
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 10000.0;
+	}
+	/// Converts the supplied Hectopascals value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 1.33322387415;
+	}
+	/// Converts the supplied Hectopascals value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Hectopascals input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 33.86388640341;
+	}
+}
+/// Inches Of Mercury conversion functions
+pub mod inches_of_mercury {
+	/// Converts the supplied Inches Of Mercury value to Pascals
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_pascals(value: f64) -> f64 {
+		return value * 3386.388640341;
+	}
+	/// Converts the supplied Inches Of Mercury value to Bars
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_bars(value: f64) -> f64 {
+		return value * 0.03386388640341;
+	}
+	/// Converts the supplied Inches Of Mercury value to Atmospheres
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_atmospheres(value: f64) -> f64 {
+		return value / 29.921255579748476;
+	}
+	/// Converts the supplied Inches Of Mercury value to Torrs
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_torrs(value: f64) -> f64 {
+		return value * 25.40000361864456;
+	}
+	/// Converts the supplied Inches Of Mercury value to Psi
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_psi(value: f64) -> f64 {
+		return value / 2.0360206773177925;
+	}
+	/// Converts the supplied Inches Of Mercury value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 3.386388640341;
+	}
+	/// Converts the supplied Inches Of Mercury value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 33.86388640341;
+	}
+	/// Converts the supplied Inches Of Mercury value to Megapascals
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value * 0.003386388640341;
+	}
+	/// Converts the supplied Inches Of Mercury value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Inches Of Mercury input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value * 25.4;
+	}
+}
+/// Kilopascals conversion functions
+pub mod kilopascals {
+	/// Converts the supplied Kilopascals value to Pascals
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_pascals(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Kilopascals value to Bars
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_bars(value: f64) -> f64 {
+		return value / 100.0;
+	}
+	/// Converts the supplied Kilopascals value to Atmospheres
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_atmospheres(value: f64) -> f64 {
+		return value / 101.325;
+	}
+	/// Converts the supplied Kilopascals value to Torrs
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_torrs(value: f64) -> f64 {
+		return value * 7.5006168270416975;
+	}
+	/// Converts the supplied Kilopascals value to Psi
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_psi(value: f64) -> f64 {
+		return value / 6.8947572931683613;
+	}
+	/// Converts the supplied Kilopascals value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 10.0;
+	}
+	/// Converts the supplied Kilopascals value to Megapascals
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Kilopascals value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 0.133322387415;
+	}
+	/// Converts the supplied Kilopascals value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Kilopascals input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 3.386388640341;
+	}
+}
+/// Megapascals conversion functions
+pub mod megapascals {
+	/// Converts the supplied Megapascals value to Pascals
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_pascals(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Megapascals value to Bars
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_bars(value: f64) -> f64 {
+		return value * 10.0;
+	}
+	/// Converts the supplied Megapascals value to Atmospheres
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_atmospheres(value: f64) -> f64 {
+		return value / 0.101325;
+	}
+	/// Converts the supplied Megapascals value to Torrs
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_torrs(value: f64) -> f64 {
+		return value * 7500.6168270416975;
+	}
+	/// Converts the supplied Megapascals value to Psi
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_psi(value: f64) -> f64 {
+		return value * 145.03773773020922;
+	}
+	/// Converts the supplied Megapascals value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Megapascals value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 10000.0;
+	}
+	/// Converts the supplied Megapascals value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 0.000133322387415;
+	}
+	/// Converts the supplied Megapascals value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Megapascals input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 0.003386388640341;
+	}
+}
+/// Millimetres Of Mercury conversion functions
+pub mod millimetres_of_mercury {
+	/// Converts the supplied Millimetres Of Mercury value to Pascals
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_pascals(value: f64) -> f64 {
+		return value * 133.322387415;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Bars
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_bars(value: f64) -> f64 {
+		return value * 0.00133322387415;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Atmospheres
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_atmospheres(value: f64) -> f64 {
+		return value / 759.99989172561128;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Torrs
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_torrs(value: f64) -> f64 {
+		return value * 1.0000001424663212;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Psi
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_psi(value: f64) -> f64 {
+		return value / 51.71492520387193;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 0.133322387415;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 1.33322387415;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Megapascals
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value * 0.000133322387415;
+	}
+	/// Converts the supplied Millimetres Of Mercury value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Millimetres Of Mercury input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 25.4;
 	}
 }
 /// Pascals conversion functions
@@ -86,6 +431,36 @@ pub mod pascals {
 	pub fn to_psi(value: f64) -> f64 {
 		return value * 0.0001450378911491;
 	}
+	/// Converts the supplied Pascals value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Pascals input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Pascals value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Pascals input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value / 100.0;
+	}
+	/// Converts the supplied Pascals value to Megapascals
+	/// # Arguments
+	/// * `value` - The Pascals input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Pascals value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Pascals input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 133.322387415;
+	}
+	/// Converts the supplied Pascals value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Pascals input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 3386.388640341;
+	}
 }
 /// Psi conversion functions
 pub mod psi {
@@ -113,6 +488,36 @@ pub mod psi {
 	pub fn to_torrs(value: f64) -> f64 {
 		return value / 0.01933679515879;
 	}
+	/// Converts the supplied Psi value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Psi input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value * 6.8947572931683613;
+	}
+	/// Converts the supplied Psi value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Psi input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 68.947572931683613;
+	}
+	/// Converts the supplied Psi value to Megapascals
+	/// # Arguments
+	/// * `value` - The Psi input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 145.03773773020922;
+	}
+	/// Converts the supplied Psi value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Psi input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value * 51.71492520387193;
+	}
+	/// Converts the supplied Psi value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Psi input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value * 2.0360206773177925;
+	}
 }
 /// Torrs conversion functions
 pub mod torrs {
@@ -139,5 +544,35 @@ pub mod torrs {
 	/// * `value` - The Torrs input value
 	pub fn to_psi(value: f64) -> f64 {
 		return value * 0.01933679515879;
+	}
+	/// Converts the supplied Torrs value to Kilopascals
+	/// # Arguments
+	/// * `value` - The Torrs input value
+	pub fn to_kilopascals(value: f64) -> f64 {
+		return value / 7.5006168270416975;
+	}
+	/// Converts the supplied Torrs value to Hectopascals
+	/// # Arguments
+	/// * `value` - The Torrs input value
+	pub fn to_hectopascals(value: f64) -> f64 {
+		return value * 1.3332236842105263;
+	}
+	/// Converts the supplied Torrs value to Megapascals
+	/// # Arguments
+	/// * `value` - The Torrs input value
+	pub fn to_megapascals(value: f64) -> f64 {
+		return value / 7500.6168270416975;
+	}
+	/// Converts the supplied Torrs value to Millimetres Of Mercury
+	/// # Arguments
+	/// * `value` - The Torrs input value
+	pub fn to_millimetres_of_mercury(value: f64) -> f64 {
+		return value / 1.0000001424663212;
+	}
+	/// Converts the supplied Torrs value to Inches Of Mercury
+	/// # Arguments
+	/// * `value` - The Torrs input value
+	pub fn to_inches_of_mercury(value: f64) -> f64 {
+		return value / 25.40000361864456;
 	}
 }

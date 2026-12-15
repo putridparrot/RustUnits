@@ -41,7 +41,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowngigahertz_to_kilohertz_2() {
-		let result: f64 = frequency::gigahertz::to_kilohertz(1e-5);
+		let result: f64 = frequency::gigahertz::to_kilohertz(1.0e-5);
 		assert_approx_eq!(10.0, result, 0.01);
 	}
 
@@ -126,7 +126,7 @@ mod tests {
 	#[test]
 	fn it_convert_knownhertz_to_gigahertz_2() {
 		let result: f64 = frequency::hertz::to_gigahertz(9.0);
-		assert_approx_eq!(9e-9, result, 0.01);
+		assert_approx_eq!(9.0e-9, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests

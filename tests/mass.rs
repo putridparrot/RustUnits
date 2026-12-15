@@ -12,6 +12,216 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownatomic_mass_units_to_milligrams_1() {
+		let result: f64 = mass::atomic_mass_units::to_milligrams(8.125e+20);
+		assert_approx_eq!(1.349187993498, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_milligrams_2() {
+		let result: f64 = mass::atomic_mass_units::to_milligrams(7.13e+20);
+		assert_approx_eq!(1.18396435614, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_milligrams_3() {
+		let result: f64 = mass::atomic_mass_units::to_milligrams(2.5e+21);
+		assert_approx_eq!(4.1513476723, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_grams_1() {
+		let result: f64 = mass::atomic_mass_units::to_grams(9.09e+23);
+		assert_approx_eq!(1.509430013648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_grams_2() {
+		let result: f64 = mass::atomic_mass_units::to_grams(2.5e+24);
+		assert_approx_eq!(4.1513476723, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_grams_3() {
+		let result: f64 = mass::atomic_mass_units::to_grams(4.5e+24);
+		assert_approx_eq!(7.47242581014, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_kilograms_1() {
+		let result: f64 = mass::atomic_mass_units::to_kilograms(7.0e+26);
+		assert_approx_eq!(1.162377348244, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_kilograms_2() {
+		let result: f64 = mass::atomic_mass_units::to_kilograms(5.08e+27);
+		assert_approx_eq!(8.435538470114, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_kilograms_3() {
+		let result: f64 = mass::atomic_mass_units::to_kilograms(1.1e+27);
+		assert_approx_eq!(1.826592975812, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_tonnes_1() {
+		let result: f64 = mass::atomic_mass_units::to_tonnes(3.3e+30);
+		assert_approx_eq!(5.479778927436, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_tonnes_2() {
+		let result: f64 = mass::atomic_mass_units::to_tonnes(7.0e+29);
+		assert_approx_eq!(1.162377348244, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_tonnes_3() {
+		let result: f64 = mass::atomic_mass_units::to_tonnes(3.66e+30);
+		assert_approx_eq!(6.077572992247, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_ounces_1() {
+		let result: f64 = mass::atomic_mass_units::to_ounces(4.2195e+25);
+		assert_approx_eq!(2.471521150608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_ounces_2() {
+		let result: f64 = mass::atomic_mass_units::to_ounces(5.555e+25);
+		assert_approx_eq!(3.253774141871, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_ounces_3() {
+		let result: f64 = mass::atomic_mass_units::to_ounces(5.08e+25);
+		assert_approx_eq!(2.97554863019, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_pounds_1() {
+		let result: f64 = mass::atomic_mass_units::to_pounds(8.1e+26);
+		assert_approx_eq!(2.965298216602, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_pounds_2() {
+		let result: f64 = mass::atomic_mass_units::to_pounds(3.66e+26);
+		assert_approx_eq!(1.339875490465, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_pounds_3() {
+		let result: f64 = mass::atomic_mass_units::to_pounds(4.5e+26);
+		assert_approx_eq!(1.647387898112, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_stones_1() {
+		let result: f64 = mass::atomic_mass_units::to_stones(1.999e+28);
+		assert_approx_eq!(5.227187949724, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_stones_2() {
+		let result: f64 = mass::atomic_mass_units::to_stones(5.08e+27);
+		assert_approx_eq!(1.328369924192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_stones_3() {
+		let result: f64 = mass::atomic_mass_units::to_stones(2.5e+28);
+		assert_approx_eq!(6.537253563937, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_carats_1() {
+		let result: f64 = mass::atomic_mass_units::to_carats(2.5e+23);
+		assert_approx_eq!(2.07567383615, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_carats_2() {
+		let result: f64 = mass::atomic_mass_units::to_carats(9.876e+23);
+		assert_approx_eq!(8.199741922327, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_carats_3() {
+		let result: f64 = mass::atomic_mass_units::to_carats(1.2e+24);
+		assert_approx_eq!(9.96323441352, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_u_s_tons_1() {
+		let result: f64 = mass::atomic_mass_units::to_u_s_tons(7.13e+29);
+		assert_approx_eq!(1.305097301504, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_u_s_tons_2() {
+		let result: f64 = mass::atomic_mass_units::to_u_s_tons(2.5e+30);
+		assert_approx_eq!(4.576077494756, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_u_s_tons_3() {
+		let result: f64 = mass::atomic_mass_units::to_u_s_tons(3.33e+30);
+		assert_approx_eq!(6.095335223015, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_imperial_tons_1() {
+		let result: f64 = mass::atomic_mass_units::to_imperial_tons(9.876e+29);
+		assert_approx_eq!(1.614047904936, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_imperial_tons_2() {
+		let result: f64 = mass::atomic_mass_units::to_imperial_tons(9.09e+29);
+		assert_approx_eq!(1.485590872405, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownatomic_mass_units_to_imperial_tons_3() {
+		let result: f64 = mass::atomic_mass_units::to_imperial_tons(5.555e+30);
+		assert_approx_eq!(9.078610886918, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowncarats_to_milligrams_1() {
 		let result: f64 = mass::carats::to_milligrams(2.1);
 		assert_approx_eq!(420.0, result, 0.01);
@@ -155,6 +365,69 @@ mod tests {
 	fn it_convert_knowncarats_to_stones_3() {
 		let result: f64 = mass::carats::to_stones(80000.8);
 		assert_approx_eq!(2.519593906, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_u_s_tons_1() {
+		let result: f64 = mass::carats::to_u_s_tons(9.876e+6);
+		assert_approx_eq!(2.177285301338, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_u_s_tons_2() {
+		let result: f64 = mass::carats::to_u_s_tons(3.3e+7);
+		assert_approx_eq!(7.275254652101, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_u_s_tons_3() {
+		let result: f64 = mass::carats::to_u_s_tons(5.08e+6);
+		assert_approx_eq!(1.119948291899, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_imperial_tons_1() {
+		let result: f64 = mass::carats::to_imperial_tons(1.2e+7);
+		assert_approx_eq!(2.362095666267, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_imperial_tons_2() {
+		let result: f64 = mass::carats::to_imperial_tons(5.08e+7);
+		assert_approx_eq!(9.999538320528, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_imperial_tons_3() {
+		let result: f64 = mass::carats::to_imperial_tons(8.1e+6);
+		assert_approx_eq!(1.59441457473, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_atomic_mass_units_1() {
+		let result: f64 = mass::carats::to_atomic_mass_units(4.2195e-18);
+		assert_approx_eq!(508208.458202, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_atomic_mass_units_2() {
+		let result: f64 = mass::carats::to_atomic_mass_units(1.5e-18);
+		assert_approx_eq!(180664.22261, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowncarats_to_atomic_mass_units_3() {
+		let result: f64 = mass::carats::to_atomic_mass_units(8.1e-18);
+		assert_approx_eq!(975586.8020941, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -306,6 +579,279 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngrams_to_u_s_tons_1() {
+		let result: f64 = mass::grams::to_u_s_tons(7.89e+6);
+		assert_approx_eq!(8.697236243193, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_u_s_tons_2() {
+		let result: f64 = mass::grams::to_u_s_tons(1.5e+6);
+		assert_approx_eq!(1.653466966387, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_u_s_tons_3() {
+		let result: f64 = mass::grams::to_u_s_tons(4219500.0);
+		assert_approx_eq!(4.651202576445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_imperial_tons_1() {
+		let result: f64 = mass::grams::to_imperial_tons(7.13e+6);
+		assert_approx_eq!(7.017392541867, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_imperial_tons_2() {
+		let result: f64 = mass::grams::to_imperial_tons(1.234e+6);
+		assert_approx_eq!(1.214510855072, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_imperial_tons_3() {
+		let result: f64 = mass::grams::to_imperial_tons(1.999e+6);
+		assert_approx_eq!(1.967428848695, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_atomic_mass_units_1() {
+		let result: f64 = mass::grams::to_atomic_mass_units(6.4e-19);
+		assert_approx_eq!(385417.0082347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_atomic_mass_units_2() {
+		let result: f64 = mass::grams::to_atomic_mass_units(3.33e-19);
+		assert_approx_eq!(200537.2870971, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngrams_to_atomic_mass_units_3() {
+		let result: f64 = mass::grams::to_atomic_mass_units(5.555e-19);
+		assert_approx_eq!(334529.9188662, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_milligrams_1() {
+		let result: f64 = mass::imperial_tons::to_milligrams(0.00017);
+		assert_approx_eq!(172727.974496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_milligrams_2() {
+		let result: f64 = mass::imperial_tons::to_milligrams(0.00025);
+		assert_approx_eq!(254011.7272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_milligrams_3() {
+		let result: f64 = mass::imperial_tons::to_milligrams(0.000333);
+		assert_approx_eq!(338343.6206304, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_grams_1() {
+		let result: f64 = mass::imperial_tons::to_grams(0.64);
+		assert_approx_eq!(650270.021632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_grams_2() {
+		let result: f64 = mass::imperial_tons::to_grams(0.713);
+		assert_approx_eq!(724441.4459744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_grams_3() {
+		let result: f64 = mass::imperial_tons::to_grams(0.333);
+		assert_approx_eq!(338343.6206304, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_kilograms_1() {
+		let result: f64 = mass::imperial_tons::to_kilograms(42.195);
+		assert_approx_eq!(42872.09931682, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_kilograms_2() {
+		let result: f64 = mass::imperial_tons::to_kilograms(12.0);
+		assert_approx_eq!(12192.5629056, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_kilograms_3() {
+		let result: f64 = mass::imperial_tons::to_kilograms(25.0);
+		assert_approx_eq!(25401.17272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_tonnes_1() {
+		let result: f64 = mass::imperial_tons::to_tonnes(90.9);
+		assert_approx_eq!(92.35866400992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_tonnes_2() {
+		let result: f64 = mass::imperial_tons::to_tonnes(36.6);
+		assert_approx_eq!(37.18731686208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_tonnes_3() {
+		let result: f64 = mass::imperial_tons::to_tonnes(2.5);
+		assert_approx_eq!(2.540117272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_ounces_1() {
+		let result: f64 = mass::imperial_tons::to_ounces(5.555);
+		assert_approx_eq!(199091.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_ounces_2() {
+		let result: f64 = mass::imperial_tons::to_ounces(9.09);
+		assert_approx_eq!(325785.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_ounces_3() {
+		let result: f64 = mass::imperial_tons::to_ounces(2.5);
+		assert_approx_eq!(89600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_pounds_1() {
+		let result: f64 = mass::imperial_tons::to_pounds(6.7);
+		assert_approx_eq!(15008.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_pounds_2() {
+		let result: f64 = mass::imperial_tons::to_pounds(36.6);
+		assert_approx_eq!(81984.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_pounds_3() {
+		let result: f64 = mass::imperial_tons::to_pounds(123.4);
+		assert_approx_eq!(276416.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_stones_1() {
+		let result: f64 = mass::imperial_tons::to_stones(333.0);
+		assert_approx_eq!(53280.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_stones_2() {
+		let result: f64 = mass::imperial_tons::to_stones(98.76);
+		assert_approx_eq!(15801.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_stones_3() {
+		let result: f64 = mass::imperial_tons::to_stones(2.5);
+		assert_approx_eq!(400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_carats_1() {
+		let result: f64 = mass::imperial_tons::to_carats(0.045);
+		assert_approx_eq!(228610.55448, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_carats_2() {
+		let result: f64 = mass::imperial_tons::to_carats(0.033);
+		assert_approx_eq!(167647.739952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_carats_3() {
+		let result: f64 = mass::imperial_tons::to_carats(0.0713);
+		assert_approx_eq!(362220.7229872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_u_s_tons_1() {
+		let result: f64 = mass::imperial_tons::to_u_s_tons(123.4);
+		assert_approx_eq!(138.208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_u_s_tons_2() {
+		let result: f64 = mass::imperial_tons::to_u_s_tons(2.5);
+		assert_approx_eq!(2.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_u_s_tons_3() {
+		let result: f64 = mass::imperial_tons::to_u_s_tons(1.1);
+		assert_approx_eq!(1.232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_atomic_mass_units_1() {
+		let result: f64 = mass::imperial_tons::to_atomic_mass_units(8.1e-25);
+		assert_approx_eq!(495620.9772669, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_atomic_mass_units_2() {
+		let result: f64 = mass::imperial_tons::to_atomic_mass_units(6.7e-25);
+		assert_approx_eq!(409958.0923072, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownimperial_tons_to_atomic_mass_units_3() {
+		let result: f64 = mass::imperial_tons::to_atomic_mass_units(3.33e-25);
+		assert_approx_eq!(203755.2906542, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilograms_to_milligrams_1() {
 		let result: f64 = mass::kilograms::to_milligrams(0.9);
 		assert_approx_eq!(900000.0, result, 0.01);
@@ -449,6 +995,69 @@ mod tests {
 	fn it_convert_knownkilograms_to_carats_3() {
 		let result: f64 = mass::kilograms::to_carats(2.0);
 		assert_approx_eq!(10000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_u_s_tons_1() {
+		let result: f64 = mass::kilograms::to_u_s_tons(1700.0);
+		assert_approx_eq!(1.873929228571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_u_s_tons_2() {
+		let result: f64 = mass::kilograms::to_u_s_tons(6700.0);
+		assert_approx_eq!(7.385485783193, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_u_s_tons_3() {
+		let result: f64 = mass::kilograms::to_u_s_tons(8125.0);
+		assert_approx_eq!(8.956279401261, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_imperial_tons_1() {
+		let result: f64 = mass::kilograms::to_imperial_tons(4219.5);
+		assert_approx_eq!(4.152859443255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_imperial_tons_2() {
+		let result: f64 = mass::kilograms::to_imperial_tons(1700.0);
+		assert_approx_eq!(1.673151096939, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_imperial_tons_3() {
+		let result: f64 = mass::kilograms::to_imperial_tons(1999.0);
+		assert_approx_eq!(1.967428848695, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_atomic_mass_units_1() {
+		let result: f64 = mass::kilograms::to_atomic_mass_units(6.7e-22);
+		assert_approx_eq!(403483.4304957, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_atomic_mass_units_2() {
+		let result: f64 = mass::kilograms::to_atomic_mass_units(1.5e-21);
+		assert_approx_eq!(903321.1130501, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilograms_to_atomic_mass_units_3() {
+		let result: f64 = mass::kilograms::to_atomic_mass_units(9.876e-22);
+		assert_approx_eq!(594746.6208322, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -600,6 +1209,69 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmilligrams_to_u_s_tons_1() {
+		let result: f64 = mass::milligrams::to_u_s_tons(1.2e+9);
+		assert_approx_eq!(1.322773573109, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_u_s_tons_2() {
+		let result: f64 = mass::milligrams::to_u_s_tons(7.0e+9);
+		assert_approx_eq!(7.716179176471, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_u_s_tons_3() {
+		let result: f64 = mass::milligrams::to_u_s_tons(5.555e+9);
+		assert_approx_eq!(6.123339332185, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_imperial_tons_1() {
+		let result: f64 = mass::milligrams::to_imperial_tons(6.7e+9);
+		assert_approx_eq!(6.594183734994, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_imperial_tons_2() {
+		let result: f64 = mass::milligrams::to_imperial_tons(5.08e+9);
+		assert_approx_eq!(4.999769160264, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_imperial_tons_3() {
+		let result: f64 = mass::milligrams::to_imperial_tons(1.5e+9);
+		assert_approx_eq!(1.476309791417, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_atomic_mass_units_1() {
+		let result: f64 = mass::milligrams::to_atomic_mass_units(1.999e-16);
+		assert_approx_eq!(120382.5936658, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_atomic_mass_units_2() {
+		let result: f64 = mass::milligrams::to_atomic_mass_units(3.33e-16);
+		assert_approx_eq!(200537.2870971, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmilligrams_to_atomic_mass_units_3() {
+		let result: f64 = mass::milligrams::to_atomic_mass_units(9.09e-16);
+		assert_approx_eq!(547412.5945084, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownounces_to_milligrams_1() {
 		let result: f64 = mass::ounces::to_milligrams(0.2);
 		assert_approx_eq!(5669.9, result, 0.01);
@@ -743,6 +1415,69 @@ mod tests {
 	fn it_convert_knownounces_to_carats_3() {
 		let result: f64 = mass::ounces::to_carats(1.4);
 		assert_approx_eq!(198.447, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_u_s_tons_1() {
+		let result: f64 = mass::ounces::to_u_s_tons(67000.0);
+		assert_approx_eq!(2.09375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_u_s_tons_2() {
+		let result: f64 = mass::ounces::to_u_s_tons(78900.0);
+		assert_approx_eq!(2.465625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_u_s_tons_3() {
+		let result: f64 = mass::ounces::to_u_s_tons(123400.0);
+		assert_approx_eq!(3.85625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_imperial_tons_1() {
+		let result: f64 = mass::ounces::to_imperial_tons(98760.0);
+		assert_approx_eq!(2.755580357143, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_imperial_tons_2() {
+		let result: f64 = mass::ounces::to_imperial_tons(67000.0);
+		assert_approx_eq!(1.869419642857, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_imperial_tons_3() {
+		let result: f64 = mass::ounces::to_imperial_tons(81250.0);
+		assert_approx_eq!(2.267020089286, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_atomic_mass_units_1() {
+		let result: f64 = mass::ounces::to_atomic_mass_units(8.125e-21);
+		assert_approx_eq!(138713.9150785, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_atomic_mass_units_2() {
+		let result: f64 = mass::ounces::to_atomic_mass_units(7.89e-21);
+		assert_approx_eq!(134701.8818423, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownounces_to_atomic_mass_units_3() {
+		let result: f64 = mass::ounces::to_atomic_mass_units(4.5e-20);
+		assert_approx_eq!(768261.6835114, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -894,6 +1629,69 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownpounds_to_u_s_tons_1() {
+		let result: f64 = mass::pounds::to_u_s_tons(7130.0);
+		assert_approx_eq!(3.565, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_u_s_tons_2() {
+		let result: f64 = mass::pounds::to_u_s_tons(4219.5);
+		assert_approx_eq!(2.10975, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_u_s_tons_3() {
+		let result: f64 = mass::pounds::to_u_s_tons(3300.0);
+		assert_approx_eq!(1.65, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_imperial_tons_1() {
+		let result: f64 = mass::pounds::to_imperial_tons(2500.0);
+		assert_approx_eq!(1.116071428571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_imperial_tons_2() {
+		let result: f64 = mass::pounds::to_imperial_tons(19990.0);
+		assert_approx_eq!(8.924107142857, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_imperial_tons_3() {
+		let result: f64 = mass::pounds::to_imperial_tons(9876.0);
+		assert_approx_eq!(4.408928571429, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_atomic_mass_units_1() {
+		let result: f64 = mass::pounds::to_atomic_mass_units(2.5e-21);
+		assert_approx_eq!(682899.2742324, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_atomic_mass_units_2() {
+		let result: f64 = mass::pounds::to_atomic_mass_units(4.2195e-22);
+		assert_approx_eq!(115259.7395049, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpounds_to_atomic_mass_units_3() {
+		let result: f64 = mass::pounds::to_atomic_mass_units(1.5e-21);
+		assert_approx_eq!(409739.5645394, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownstones_to_milligrams_1() {
 		let result: f64 = mass::stones::to_milligrams(0.009);
 		assert_approx_eq!(57152.63861, result, 0.01);
@@ -1041,6 +1839,69 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownstones_to_u_s_tons_1() {
+		let result: f64 = mass::stones::to_u_s_tons(1200.0);
+		assert_approx_eq!(8.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_u_s_tons_2() {
+		let result: f64 = mass::stones::to_u_s_tons(330.0);
+		assert_approx_eq!(2.31, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_u_s_tons_3() {
+		let result: f64 = mass::stones::to_u_s_tons(150.0);
+		assert_approx_eq!(1.05, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_imperial_tons_1() {
+		let result: f64 = mass::stones::to_imperial_tons(1500.0);
+		assert_approx_eq!(9.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_imperial_tons_2() {
+		let result: f64 = mass::stones::to_imperial_tons(250.0);
+		assert_approx_eq!(1.5625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_imperial_tons_3() {
+		let result: f64 = mass::stones::to_imperial_tons(713.0);
+		assert_approx_eq!(4.45625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_atomic_mass_units_1() {
+		let result: f64 = mass::stones::to_atomic_mass_units(1.7e-22);
+		assert_approx_eq!(650120.1090692, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_atomic_mass_units_2() {
+		let result: f64 = mass::stones::to_atomic_mass_units(6.7e-23);
+		assert_approx_eq!(256223.807692, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownstones_to_atomic_mass_units_3() {
+		let result: f64 = mass::stones::to_atomic_mass_units(5.555e-23);
+		assert_approx_eq!(212436.3062282, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowntonnes_to_milligrams_1() {
 		let result: f64 = mass::tonnes::to_milligrams(0.009);
 		assert_approx_eq!(9000000.0, result, 0.01);
@@ -1184,6 +2045,279 @@ mod tests {
 	fn it_convert_knowntonnes_to_carats_3() {
 		let result: f64 = mass::tonnes::to_carats(0.0012);
 		assert_approx_eq!(6000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_u_s_tons_1() {
+		let result: f64 = mass::tonnes::to_u_s_tons(71.3);
+		assert_approx_eq!(78.59479646891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_u_s_tons_2() {
+		let result: f64 = mass::tonnes::to_u_s_tons(19.99);
+		assert_approx_eq!(22.03520310538, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_u_s_tons_3() {
+		let result: f64 = mass::tonnes::to_u_s_tons(123.4);
+		assert_approx_eq!(136.0252157681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_imperial_tons_1() {
+		let result: f64 = mass::tonnes::to_imperial_tons(42.195);
+		assert_approx_eq!(41.52859443255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_imperial_tons_2() {
+		let result: f64 = mass::tonnes::to_imperial_tons(55.55);
+		assert_approx_eq!(54.67267260879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_imperial_tons_3() {
+		let result: f64 = mass::tonnes::to_imperial_tons(12.0);
+		assert_approx_eq!(11.81047833133, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_atomic_mass_units_1() {
+		let result: f64 = mass::tonnes::to_atomic_mass_units(5.08e-25);
+		assert_approx_eq!(305924.7502863, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_atomic_mass_units_2() {
+		let result: f64 = mass::tonnes::to_atomic_mass_units(3.3e-25);
+		assert_approx_eq!(198730.644871, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntonnes_to_atomic_mass_units_3() {
+		let result: f64 = mass::tonnes::to_atomic_mass_units(7.0e-25);
+		assert_approx_eq!(421549.8527567, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_milligrams_1() {
+		let result: f64 = mass::u_s_tons::to_milligrams(0.0008125);
+		assert_approx_eq!(737087.60125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_milligrams_2() {
+		let result: f64 = mass::u_s_tons::to_milligrams(0.0007);
+		assert_approx_eq!(635029.318, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_milligrams_3() {
+		let result: f64 = mass::u_s_tons::to_milligrams(0.00012);
+		assert_approx_eq!(108862.1688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_grams_1() {
+		let result: f64 = mass::u_s_tons::to_grams(0.7);
+		assert_approx_eq!(635029.318, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_grams_2() {
+		let result: f64 = mass::u_s_tons::to_grams(0.42195);
+		assert_approx_eq!(382786.601043, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_grams_3() {
+		let result: f64 = mass::u_s_tons::to_grams(0.366);
+		assert_approx_eq!(332029.61484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_kilograms_1() {
+		let result: f64 = mass::u_s_tons::to_kilograms(2.5);
+		assert_approx_eq!(2267.96185, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_kilograms_2() {
+		let result: f64 = mass::u_s_tons::to_kilograms(25.0);
+		assert_approx_eq!(22679.6185, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_kilograms_3() {
+		let result: f64 = mass::u_s_tons::to_kilograms(7.89);
+		assert_approx_eq!(7157.6875986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_tonnes_1() {
+		let result: f64 = mass::u_s_tons::to_tonnes(6.7);
+		assert_approx_eq!(6.078137758, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_tonnes_2() {
+		let result: f64 = mass::u_s_tons::to_tonnes(36.6);
+		assert_approx_eq!(33.202961484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_tonnes_3() {
+		let result: f64 = mass::u_s_tons::to_tonnes(19.99);
+		assert_approx_eq!(18.1346229526, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_ounces_1() {
+		let result: f64 = mass::u_s_tons::to_ounces(12.0);
+		assert_approx_eq!(384000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_ounces_2() {
+		let result: f64 = mass::u_s_tons::to_ounces(15.0);
+		assert_approx_eq!(480000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_ounces_3() {
+		let result: f64 = mass::u_s_tons::to_ounces(8.1);
+		assert_approx_eq!(259200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_pounds_1() {
+		let result: f64 = mass::u_s_tons::to_pounds(6.7);
+		assert_approx_eq!(13400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_pounds_2() {
+		let result: f64 = mass::u_s_tons::to_pounds(36.6);
+		assert_approx_eq!(73200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_pounds_3() {
+		let result: f64 = mass::u_s_tons::to_pounds(71.3);
+		assert_approx_eq!(142600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_stones_1() {
+		let result: f64 = mass::u_s_tons::to_stones(8.1);
+		assert_approx_eq!(1157.142857143, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_stones_2() {
+		let result: f64 = mass::u_s_tons::to_stones(0.7);
+		assert_approx_eq!(100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_stones_3() {
+		let result: f64 = mass::u_s_tons::to_stones(19.99);
+		assert_approx_eq!(2855.714285714, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_carats_1() {
+		let result: f64 = mass::u_s_tons::to_carats(0.15);
+		assert_approx_eq!(680388.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_carats_2() {
+		let result: f64 = mass::u_s_tons::to_carats(0.1999);
+		assert_approx_eq!(906731.14763, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_carats_3() {
+		let result: f64 = mass::u_s_tons::to_carats(0.0508);
+		assert_approx_eq!(230424.92396, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_imperial_tons_1() {
+		let result: f64 = mass::u_s_tons::to_imperial_tons(6.7);
+		assert_approx_eq!(5.982142857143, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_imperial_tons_2() {
+		let result: f64 = mass::u_s_tons::to_imperial_tons(812.5);
+		assert_approx_eq!(725.4464285714, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_imperial_tons_3() {
+		let result: f64 = mass::u_s_tons::to_imperial_tons(55.55);
+		assert_approx_eq!(49.59821428571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_atomic_mass_units_1() {
+		let result: f64 = mass::u_s_tons::to_atomic_mass_units(1.1e-24);
+		assert_approx_eq!(600951.3613245, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_atomic_mass_units_2() {
+		let result: f64 = mass::u_s_tons::to_atomic_mass_units(4.5e-25);
+		assert_approx_eq!(245843.7387237, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownu_s_tons_to_atomic_mass_units_3() {
+		let result: f64 = mass::u_s_tons::to_atomic_mass_units(2.5e-25);
+		assert_approx_eq!(136579.8548465, result, 0.01);
 	}
 
 }

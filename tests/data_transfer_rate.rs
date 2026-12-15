@@ -96,6 +96,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bits_per_second(1.2e+15);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bits_per_second(7.13e+15);
+		assert_approx_eq!(7.13, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bits_per_second(1.999e+15);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::bits_per_second::to_kilo_bytes_per_second(900.0);
 		assert_approx_eq!(0.1125, result, 0.01);
@@ -180,6 +201,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bytes_per_second(3.66e+16);
+		assert_approx_eq!(4.575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bytes_per_second(9.09e+15);
+		assert_approx_eq!(1.13625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_peta_bytes_per_second(1.5e+16);
+		assert_approx_eq!(1.875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::bits_per_second::to_kibibits_per_second(1800.0);
 		assert_approx_eq!(1.757813, result, 0.01);
@@ -218,6 +260,1014 @@ mod tests {
 	fn it_convert_knownbits_per_second_to_mebibits_per_second_3() {
 		let result: f64 = data_transfer_rate::bits_per_second::to_mebibits_per_second(900800.0);
 		assert_approx_eq!(0.859069824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibits_per_second(7.13e+9);
+		assert_approx_eq!(6.640329957008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibits_per_second(3.66e+9);
+		assert_approx_eq!(3.408640623093, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibits_per_second(3.33e+9);
+		assert_approx_eq!(3.10130417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibits_per_second(2.5e+12);
+		assert_approx_eq!(2.273736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibits_per_second(3.66e+12);
+		assert_approx_eq!(3.328750608489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibits_per_second(1.1e+12);
+		assert_approx_eq!(1.00044417195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibits_per_second(7.0e+15);
+		assert_approx_eq!(6.217248937901, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibits_per_second(2.5e+15);
+		assert_approx_eq!(2.22044604925, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibits_per_second(8.125e+15);
+		assert_approx_eq!(7.216449660064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_kibibytes_per_second(19990.0);
+		assert_approx_eq!(2.440185546875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_kibibytes_per_second(70000.0);
+		assert_approx_eq!(8.544921875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_kibibytes_per_second(67000.0);
+		assert_approx_eq!(8.1787109375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_mebibytes_per_second(4.5e+7);
+		assert_approx_eq!(5.364418029785, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_mebibytes_per_second(8.1e+7);
+		assert_approx_eq!(9.655952453613, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_mebibytes_per_second(7.0e+7);
+		assert_approx_eq!(8.344650268555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibytes_per_second(1.2e+10);
+		assert_approx_eq!(1.396983861923, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibytes_per_second(2.5e+10);
+		assert_approx_eq!(2.910383045673, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_gibibytes_per_second(8.125e+10);
+		assert_approx_eq!(9.458744898438, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibytes_per_second(42195000000000.0);
+		assert_approx_eq!(4.797016117664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibytes_per_second(5.08e+13);
+		assert_approx_eq!(5.775291356258, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_tebibytes_per_second(3.33e+13);
+		assert_approx_eq!(3.78577169613, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibytes_per_second(1.5e+16);
+		assert_approx_eq!(1.665334536938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibytes_per_second(2.5e+16);
+		assert_approx_eq!(2.775557561563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::bits_per_second::to_pebibytes_per_second(7.13e+16);
+		assert_approx_eq!(7.915890165577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_bits_per_second(0.00012);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_bits_per_second(0.000366);
+		assert_approx_eq!(392989.507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_bits_per_second(0.000508);
+		assert_approx_eq!(545460.846592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bits_per_second(0.42195);
+		assert_approx_eq!(453065.3626368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bits_per_second(0.8125);
+		assert_approx_eq!(872415.232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bits_per_second(0.25);
+		assert_approx_eq!(268435.456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bits_per_second(3.3);
+		assert_approx_eq!(3543.3480192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bits_per_second(36.6);
+		assert_approx_eq!(39298.9507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bits_per_second(12.0);
+		assert_approx_eq!(12884.901888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bits_per_second(25.0);
+		assert_approx_eq!(26.8435456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bits_per_second(8.1);
+		assert_approx_eq!(8.6973087744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bits_per_second(7.89);
+		assert_approx_eq!(8.47182299136, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bits_per_second(3660.0);
+		assert_approx_eq!(3.92989507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bits_per_second(5555.0);
+		assert_approx_eq!(5.96463583232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bits_per_second(3300.0);
+		assert_approx_eq!(3.5433480192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bits_per_second(6.7e+6);
+		assert_approx_eq!(7.1940702208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bits_per_second(7.13e+6);
+		assert_approx_eq!(7.65577920512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bits_per_second(6.4e+6);
+		assert_approx_eq!(6.8719476736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bytes_per_second(2.5);
+		assert_approx_eq!(335544.32, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bytes_per_second(3.33);
+		assert_approx_eq!(446945.03424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kilo_bytes_per_second(6.4);
+		assert_approx_eq!(858993.4592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bytes_per_second(0.7);
+		assert_approx_eq!(93.9524096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bytes_per_second(6.7);
+		assert_approx_eq!(899.2587776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mega_bytes_per_second(8.1);
+		assert_approx_eq!(1087.1635968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bytes_per_second(71.3);
+		assert_approx_eq!(9.5697240064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bytes_per_second(50.8);
+		assert_approx_eq!(6.8182605824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_giga_bytes_per_second(55.55);
+		assert_approx_eq!(7.4557947904, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bytes_per_second(9876.0);
+		assert_approx_eq!(1.325534281728, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bytes_per_second(17000.0);
+		assert_approx_eq!(2.281701376, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tera_bytes_per_second(67000.0);
+		assert_approx_eq!(8.992587776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bytes_per_second(5.08e+7);
+		assert_approx_eq!(6.8182605824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bytes_per_second(1.5e+7);
+		assert_approx_eq!(2.01326592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_peta_bytes_per_second(6.4e+7);
+		assert_approx_eq!(8.589934592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibits_per_second(0.11);
+		assert_approx_eq!(115343.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibits_per_second(0.09876);
+		assert_approx_eq!(103557.36576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibits_per_second(0.909);
+		assert_approx_eq!(953155.584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibits_per_second(64.0);
+		assert_approx_eq!(65536.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibits_per_second(7.89);
+		assert_approx_eq!(8079.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibits_per_second(90.9);
+		assert_approx_eq!(93081.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibits_per_second(5080.0);
+		assert_approx_eq!(4.9609375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibits_per_second(7130.0);
+		assert_approx_eq!(6.962890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibits_per_second(1200.0);
+		assert_approx_eq!(1.171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibits_per_second(1.999e+6);
+		assert_approx_eq!(1.906394958496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibits_per_second(3.33e+6);
+		assert_approx_eq!(3.175735473633, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibits_per_second(3.3e+6);
+		assert_approx_eq!(3.147125244141, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibytes_per_second(6.7);
+		assert_approx_eq!(878182.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibytes_per_second(3.33);
+		assert_approx_eq!(436469.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_kibibytes_per_second(0.789);
+		assert_approx_eq!(103415.808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibytes_per_second(5.08);
+		assert_approx_eq!(650.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibytes_per_second(0.7);
+		assert_approx_eq!(89.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_mebibytes_per_second(812.5);
+		assert_approx_eq!(104000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_gibibytes_per_second(36.6);
+		assert_approx_eq!(4.575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_gibibytes_per_second(42.195);
+		assert_approx_eq!(5.274375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_gibibytes_per_second(25.0);
+		assert_approx_eq!(3.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibytes_per_second(71300.0);
+		assert_approx_eq!(8.70361328125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibytes_per_second(25000.0);
+		assert_approx_eq!(3.0517578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_tebibytes_per_second(67000.0);
+		assert_approx_eq!(8.1787109375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibytes_per_second(7.0e+7);
+		assert_approx_eq!(8.344650268555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibytes_per_second(8.125e+7);
+		assert_approx_eq!(9.685754776001, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibits_per_second::to_pebibytes_per_second(2.5e+7);
+		assert_approx_eq!(2.98023223877, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_bits_per_second(0.0000789);
+		assert_approx_eq!(677745.8393088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_bits_per_second(0.000067);
+		assert_approx_eq!(575525.617664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_bits_per_second(0.0000508);
+		assert_approx_eq!(436368.6772736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bits_per_second(0.064);
+		assert_approx_eq!(549755.813888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bits_per_second(0.025);
+		assert_approx_eq!(214748.3648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bits_per_second(0.05555);
+		assert_approx_eq!(477170.8665856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bits_per_second(71.3);
+		assert_approx_eq!(612462.3364096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bits_per_second(25.0);
+		assert_approx_eq!(214748.3648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bits_per_second(36.6);
+		assert_approx_eq!(314391.6060672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bits_per_second(17.0);
+		assert_approx_eq!(146.028888064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bits_per_second(7.89);
+		assert_approx_eq!(67.77458393088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bits_per_second(64.0);
+		assert_approx_eq!(549.755813888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bits_per_second(700.0);
+		assert_approx_eq!(6.0129542144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bits_per_second(450.0);
+		assert_approx_eq!(3.8654705664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bits_per_second(120.0);
+		assert_approx_eq!(1.03079215104, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bits_per_second(1.1e+6);
+		assert_approx_eq!(9.4489280512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bits_per_second(555500.0);
+		assert_approx_eq!(4.771708665856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bits_per_second(812500.0);
+		assert_approx_eq!(6.979321856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bytes_per_second(0.1234);
+		assert_approx_eq!(132499.7410816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bytes_per_second(0.12);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kilo_bytes_per_second(0.508);
+		assert_approx_eq!(545460.846592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bytes_per_second(71.3);
+		assert_approx_eq!(76557.7920512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bytes_per_second(1.1);
+		assert_approx_eq!(1181.1160064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mega_bytes_per_second(17.0);
+		assert_approx_eq!(18253.611008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bytes_per_second(812.5);
+		assert_approx_eq!(872.415232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bytes_per_second(4.5);
+		assert_approx_eq!(4.831838208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_giga_bytes_per_second(36.6);
+		assert_approx_eq!(39.2989507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bytes_per_second(4500.0);
+		assert_approx_eq!(4.831838208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bytes_per_second(7130.0);
+		assert_approx_eq!(7.65577920512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tera_bytes_per_second(6700.0);
+		assert_approx_eq!(7.1940702208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bytes_per_second(4219500.0);
+		assert_approx_eq!(4.530653626368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bytes_per_second(6.7e+6);
+		assert_approx_eq!(7.1940702208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_peta_bytes_per_second(1.7e+6);
+		assert_approx_eq!(1.8253611008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibits_per_second(0.0366);
+		assert_approx_eq!(307023.0528, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibits_per_second(0.033);
+		assert_approx_eq!(276824.064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibits_per_second(0.015);
+		assert_approx_eq!(125829.12, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibits_per_second(19.99);
+		assert_approx_eq!(163758.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibits_per_second(12.34);
+		assert_approx_eq!(101089.28, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibits_per_second(1.1);
+		assert_approx_eq!(9011.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_gibibits_per_second(333.0);
+		assert_approx_eq!(2664.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_gibibits_per_second(1.1);
+		assert_approx_eq!(8.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_gibibits_per_second(42.195);
+		assert_approx_eq!(337.56, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibits_per_second(508.0);
+		assert_approx_eq!(3.96875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibits_per_second(700.0);
+		assert_approx_eq!(5.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibits_per_second(640.0);
+		assert_approx_eq!(5.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibits_per_second(170000.0);
+		assert_approx_eq!(1.296997070313, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibits_per_second(150000.0);
+		assert_approx_eq!(1.144409179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibits_per_second(421950.0);
+		assert_approx_eq!(3.219223022461, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibytes_per_second(0.17);
+		assert_approx_eq!(178257.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibytes_per_second(0.333);
+		assert_approx_eq!(349175.808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_kibibytes_per_second(0.09876);
+		assert_approx_eq!(103557.36576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibytes_per_second(812.5);
+		assert_approx_eq!(832000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibytes_per_second(123.4);
+		assert_approx_eq!(126361.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_mebibytes_per_second(5.08);
+		assert_approx_eq!(5201.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibytes_per_second(5555.0);
+		assert_approx_eq!(5.4248046875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibytes_per_second(8125.0);
+		assert_approx_eq!(7.9345703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_tebibytes_per_second(1234.0);
+		assert_approx_eq!(1.205078125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibytes_per_second(4.5e+6);
+		assert_approx_eq!(4.291534423828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibytes_per_second(7.89e+6);
+		assert_approx_eq!(7.524490356445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::gibibytes_per_second::to_pebibytes_per_second(1.234e+6);
+		assert_approx_eq!(1.176834106445, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -306,6 +1356,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bits_per_second(4.5e+6);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bits_per_second(6.7e+6);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bits_per_second(4219500.0);
+		assert_approx_eq!(4.2195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngiga_bits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::giga_bits_per_second::to_kilo_bytes_per_second(1.2);
 		assert_approx_eq!(150000.0, result, 0.01);
@@ -390,6 +1461,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bytes_per_second(6.4e+7);
+		assert_approx_eq!(8.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bytes_per_second(1.2e+7);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_peta_bytes_per_second(8.125e+6);
+		assert_approx_eq!(1.015625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngiga_bits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::giga_bits_per_second::to_kibibits_per_second(0.8);
 		assert_approx_eq!(781250.0, result, 0.01);
@@ -432,6 +1524,174 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibits_per_second(2.5);
+		assert_approx_eq!(2.328306436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibits_per_second(6.7);
+		assert_approx_eq!(6.239861249924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibits_per_second(12.0);
+		assert_approx_eq!(11.17587089539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibits_per_second(1500.0);
+		assert_approx_eq!(1.364242052659, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibits_per_second(9876.0);
+		assert_approx_eq!(8.982169674709, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibits_per_second(5555.0);
+		assert_approx_eq!(5.052243068349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibits_per_second(2.5e+6);
+		assert_approx_eq!(2.22044604925, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibits_per_second(4.5e+6);
+		assert_approx_eq!(3.996802888651, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibits_per_second(9.09e+6);
+		assert_approx_eq!(8.073541835074, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_kibibytes_per_second(2.5);
+		assert_approx_eq!(305175.78125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_kibibytes_per_second(1.5);
+		assert_approx_eq!(183105.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_kibibytes_per_second(5.08);
+		assert_approx_eq!(620117.1875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_mebibytes_per_second(90.9);
+		assert_approx_eq!(10836.12442017, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_mebibytes_per_second(25.0);
+		assert_approx_eq!(2980.23223877, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_mebibytes_per_second(12.0);
+		assert_approx_eq!(1430.511474609, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibytes_per_second(64.0);
+		assert_approx_eq!(7.450580596924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibytes_per_second(33.0);
+		assert_approx_eq!(3.841705620289, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_gibibytes_per_second(78.9);
+		assert_approx_eq!(9.185168892145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibytes_per_second(17000.0);
+		assert_approx_eq!(1.932676241267, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibytes_per_second(15000.0);
+		assert_approx_eq!(1.705302565824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_tebibytes_per_second(9876.0);
+		assert_approx_eq!(1.122771209339, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibytes_per_second(7.13e+7);
+		assert_approx_eq!(7.915890165577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibytes_per_second(7.89e+7);
+		assert_approx_eq!(8.759659664292, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bits_per_second::to_pebibytes_per_second(6.4e+7);
+		assert_approx_eq!(7.105427357601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_bits_per_second_1() {
 		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_bits_per_second(0.004);
 		assert_approx_eq!(32000000.0, result, 0.01);
@@ -447,7 +1707,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_bits_per_second_3() {
-		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_bits_per_second(3e-9);
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_bits_per_second(3.0e-9);
 		assert_approx_eq!(24.0, result, 0.01);
 	}
 
@@ -537,6 +1797,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bits_per_second(700000.0);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bits_per_second(330000.0);
+		assert_approx_eq!(2.64, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bits_per_second(199900.0);
+		assert_approx_eq!(1.5992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_kilo_bytes_per_second(0.2);
 		assert_approx_eq!(200000.0, result, 0.01);
@@ -600,6 +1881,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bytes_per_second(9.09e+6);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bytes_per_second(3.33e+6);
+		assert_approx_eq!(3.33, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_peta_bytes_per_second(1.999e+6);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_kibibits_per_second(0.05);
 		assert_approx_eq!(390625.0, result, 0.01);
@@ -629,15 +1931,183 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_mebibits_per_second_2() {
-		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibits_per_second(1.2);
-		assert_approx_eq!(9155.268, result, 0.01);
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibits_per_second(17.0);
+		assert_approx_eq!(129699.7070313, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowngiga_bytes_per_second_to_mebibits_per_second_3() {
-		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibits_per_second(19.2);
-		assert_approx_eq!(146484.288, result, 0.01);
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibits_per_second(15.0);
+		assert_approx_eq!(114440.9179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibits_per_second(64.0);
+		assert_approx_eq!(476.8371582031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibits_per_second(25.0);
+		assert_approx_eq!(186.2645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibits_per_second(123.4);
+		assert_approx_eq!(919.4016456604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibits_per_second(670.0);
+		assert_approx_eq!(4.874891601503, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibits_per_second(640.0);
+		assert_approx_eq!(4.656612873077, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibits_per_second(1234.0);
+		assert_approx_eq!(8.978531695902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibits_per_second(508000.0);
+		assert_approx_eq!(3.609557097661, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibits_per_second(250000.0);
+		assert_approx_eq!(1.7763568394, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibits_per_second(1.1e+6);
+		assert_approx_eq!(7.815970093361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_kibibytes_per_second(0.67);
+		assert_approx_eq!(654296.875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_kibibytes_per_second(0.9876);
+		assert_approx_eq!(964453.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_kibibytes_per_second(0.25);
+		assert_approx_eq!(244140.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibytes_per_second(71.3);
+		assert_approx_eq!(67996.97875977, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibytes_per_second(150.0);
+		assert_approx_eq!(143051.1474609, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_mebibytes_per_second(4.5);
+		assert_approx_eq!(4291.534423828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibytes_per_second(150.0);
+		assert_approx_eq!(139.6983861923, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibytes_per_second(2.5);
+		assert_approx_eq!(2.328306436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_gibibytes_per_second(4.5);
+		assert_approx_eq!(4.19095158577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibytes_per_second(4219.5);
+		assert_approx_eq!(3.837612894131, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibytes_per_second(2500.0);
+		assert_approx_eq!(2.273736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_tebibytes_per_second(1500.0);
+		assert_approx_eq!(1.364242052659, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibytes_per_second(3.33e+6);
+		assert_approx_eq!(2.957634137601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibytes_per_second(1.234e+6);
+		assert_approx_eq!(1.09601216991, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngiga_bytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::giga_bytes_per_second::to_pebibytes_per_second(1.7e+6);
+		assert_approx_eq!(1.50990331349, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -747,6 +2217,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bits_per_second(3.33e+12);
+		assert_approx_eq!(3.40992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bits_per_second(1.5e+12);
+		assert_approx_eq!(1.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bits_per_second(4219500000000.0);
+		assert_approx_eq!(4.320768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkibibits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::kibibits_per_second::to_kilo_bytes_per_second(919.0);
 		assert_approx_eq!(117.632, result, 0.01);
@@ -797,7 +2288,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkibibits_per_second_to_giga_bytes_per_second_2() {
-		let result: f64 = data_transfer_rate::kibibits_per_second::to_giga_bytes_per_second(8e12);
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_giga_bytes_per_second(8.0e12);
 		assert_approx_eq!(1024000.00, result, 0.01);
 	}
 
@@ -818,7 +2309,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkibibits_per_second_to_tera_bytes_per_second_2() {
-		let result: f64 = data_transfer_rate::kibibits_per_second::to_tera_bytes_per_second(88e12);
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tera_bytes_per_second(88.0e12);
 		assert_approx_eq!(11264.0, result, 0.01);
 	}
 
@@ -827,6 +2318,27 @@ mod tests {
 	fn it_convert_knownkibibits_per_second_to_tera_bytes_per_second_3() {
 		let result: f64 = data_transfer_rate::kibibits_per_second::to_tera_bytes_per_second(9000000.0);
 		assert_approx_eq!(0.001152, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bytes_per_second(7.0e+13);
+		assert_approx_eq!(8.96, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bytes_per_second(1.234e+13);
+		assert_approx_eq!(1.57952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_peta_bytes_per_second(3.33e+13);
+		assert_approx_eq!(4.2624, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -848,6 +2360,594 @@ mod tests {
 	fn it_convert_knownkibibits_per_second_to_mebibits_per_second_3() {
 		let result: f64 = data_transfer_rate::kibibits_per_second::to_mebibits_per_second(101.0);
 		assert_approx_eq!(0.0986328, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibits_per_second(7.13e+6);
+		assert_approx_eq!(6.799697875977, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibits_per_second(1.999e+6);
+		assert_approx_eq!(1.906394958496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibits_per_second(7.89e+6);
+		assert_approx_eq!(7.524490356445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibits_per_second(2.5e+9);
+		assert_approx_eq!(2.328306436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibits_per_second(7.13e+9);
+		assert_approx_eq!(6.640329957008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibits_per_second(5.08e+9);
+		assert_approx_eq!(4.731118679047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibits_per_second(1.2e+12);
+		assert_approx_eq!(1.091393642128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibits_per_second(3.3e+12);
+		assert_approx_eq!(3.001332515851, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibits_per_second(3.66e+12);
+		assert_approx_eq!(3.328750608489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_kibibytes_per_second(17.0);
+		assert_approx_eq!(2.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_kibibytes_per_second(98.76);
+		assert_approx_eq!(12.345, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_kibibytes_per_second(55.55);
+		assert_approx_eq!(6.94375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_mebibytes_per_second(50800.0);
+		assert_approx_eq!(6.201171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_mebibytes_per_second(25000.0);
+		assert_approx_eq!(3.0517578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_mebibytes_per_second(12000.0);
+		assert_approx_eq!(1.46484375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibytes_per_second(7.13e+7);
+		assert_approx_eq!(8.499622344971, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibytes_per_second(2.5e+7);
+		assert_approx_eq!(2.98023223877, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_gibibytes_per_second(8.1e+7);
+		assert_approx_eq!(9.655952453613, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibytes_per_second(1.999e+10);
+		assert_approx_eq!(2.32714228332, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibytes_per_second(7.89e+10);
+		assert_approx_eq!(9.185168892145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_tebibytes_per_second(42195000000.0);
+		assert_approx_eq!(4.912144504488, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibytes_per_second(7.0e+13);
+		assert_approx_eq!(7.958078640513, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibytes_per_second(6.4e+13);
+		assert_approx_eq!(7.275957614183, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibits_per_second::to_pebibytes_per_second(9.876e+12);
+		assert_approx_eq!(1.122771209339, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_bits_per_second(7.89);
+		assert_approx_eq!(64634.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_bits_per_second(64.0);
+		assert_approx_eq!(524288.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_bits_per_second(12.0);
+		assert_approx_eq!(98304.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bits_per_second(812.5);
+		assert_approx_eq!(6656.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bits_per_second(150.0);
+		assert_approx_eq!(1228.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bits_per_second(90.9);
+		assert_approx_eq!(744.6528, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bits_per_second(555.5);
+		assert_approx_eq!(4.550656, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bits_per_second(150.0);
+		assert_approx_eq!(1.2288, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bits_per_second(987.6);
+		assert_approx_eq!(8.0904192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bits_per_second(199900.0);
+		assert_approx_eq!(1.6375808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bits_per_second(333000.0);
+		assert_approx_eq!(2.727936, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bits_per_second(640000.0);
+		assert_approx_eq!(5.24288, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bits_per_second(1.234e+8);
+		assert_approx_eq!(1.0108928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bits_per_second(3.66e+8);
+		assert_approx_eq!(2.998272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bits_per_second(6.7e+8);
+		assert_approx_eq!(5.48864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bits_per_second(3.3e+11);
+		assert_approx_eq!(2.70336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bits_per_second(1.5e+11);
+		assert_approx_eq!(1.2288, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bits_per_second(421950000000.0);
+		assert_approx_eq!(3.4566144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bytes_per_second(123.4);
+		assert_approx_eq!(126.3616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bytes_per_second(98.76);
+		assert_approx_eq!(101.13024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kilo_bytes_per_second(55.55);
+		assert_approx_eq!(56.8832, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bytes_per_second(2500.0);
+		assert_approx_eq!(2.56, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bytes_per_second(8125.0);
+		assert_approx_eq!(8.32, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mega_bytes_per_second(4219.5);
+		assert_approx_eq!(4.320768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bytes_per_second(5.555e+6);
+		assert_approx_eq!(5.68832, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bytes_per_second(6.7e+6);
+		assert_approx_eq!(6.8608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_giga_bytes_per_second(1.7e+6);
+		assert_approx_eq!(1.7408, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bytes_per_second(7.13e+9);
+		assert_approx_eq!(7.30112, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bytes_per_second(1.5e+9);
+		assert_approx_eq!(1.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tera_bytes_per_second(9.876e+8);
+		assert_approx_eq!(1.0113024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bytes_per_second(7.0e+12);
+		assert_approx_eq!(7.168, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bytes_per_second(1.5e+12);
+		assert_approx_eq!(1.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_peta_bytes_per_second(5.08e+12);
+		assert_approx_eq!(5.20192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kibibits_per_second(25.0);
+		assert_approx_eq!(200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kibibits_per_second(150.0);
+		assert_approx_eq!(1200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_kibibits_per_second(90.9);
+		assert_approx_eq!(727.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibits_per_second(330.0);
+		assert_approx_eq!(2.578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibits_per_second(450.0);
+		assert_approx_eq!(3.515625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibits_per_second(713.0);
+		assert_approx_eq!(5.5703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibits_per_second(670000.0);
+		assert_approx_eq!(5.111694335938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibits_per_second(450000.0);
+		assert_approx_eq!(3.433227539063, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibits_per_second(366000.0);
+		assert_approx_eq!(2.792358398438, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibits_per_second(7.13e+8);
+		assert_approx_eq!(5.312263965607, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibits_per_second(3.33e+8);
+		assert_approx_eq!(2.481043338776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibits_per_second(1.2e+9);
+		assert_approx_eq!(8.940696716309, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibits_per_second(3.33e+11);
+		assert_approx_eq!(2.422893885523, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibits_per_second(3.3e+11);
+		assert_approx_eq!(2.401066012681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibits_per_second(7.0e+11);
+		assert_approx_eq!(5.093170329928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibytes_per_second(3660.0);
+		assert_approx_eq!(3.57421875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibytes_per_second(7890.0);
+		assert_approx_eq!(7.705078125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_mebibytes_per_second(6700.0);
+		assert_approx_eq!(6.54296875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibytes_per_second(8.1e+6);
+		assert_approx_eq!(7.724761962891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibytes_per_second(6.7e+6);
+		assert_approx_eq!(6.389617919922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_gibibytes_per_second(3.33e+6);
+		assert_approx_eq!(3.175735473633, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibytes_per_second(3.66e+9);
+		assert_approx_eq!(3.408640623093, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibytes_per_second(1.7e+9);
+		assert_approx_eq!(1.583248376846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_tebibytes_per_second(1.234e+9);
+		assert_approx_eq!(1.149252057076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibytes_per_second(3.66e+12);
+		assert_approx_eq!(3.328750608489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibytes_per_second(6.4e+12);
+		assert_approx_eq!(5.820766091347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kibibytes_per_second::to_pebibytes_per_second(4.5e+12);
+		assert_approx_eq!(4.092726157978, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -936,6 +3036,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bits_per_second(1.2e+12);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bits_per_second(6.7e+12);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bits_per_second(8.125e+12);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilo_bits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_kilo_bytes_per_second(80.0);
 		assert_approx_eq!(10.0, result, 0.01);
@@ -1020,6 +3141,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bytes_per_second(3.33e+13);
+		assert_approx_eq!(4.1625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bytes_per_second(6.7e+13);
+		assert_approx_eq!(8.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_peta_bytes_per_second(6.4e+13);
+		assert_approx_eq!(8.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilo_bits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_kibibits_per_second(89.1);
 		assert_approx_eq!(87.01172, result, 0.01);
@@ -1058,6 +3200,174 @@ mod tests {
 	fn it_convert_knownkilo_bits_per_second_to_mebibits_per_second_3() {
 		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_mebibits_per_second(23972.0);
 		assert_approx_eq!(22.861481, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibits_per_second(4219500.0);
+		assert_approx_eq!(3.92971560359, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibits_per_second(6.7e+6);
+		assert_approx_eq!(6.239861249924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibits_per_second(7.89e+6);
+		assert_approx_eq!(7.348135113716, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibits_per_second(1.1e+9);
+		assert_approx_eq!(1.00044417195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibits_per_second(3.3e+9);
+		assert_approx_eq!(3.001332515851, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibits_per_second(7.89e+9);
+		assert_approx_eq!(7.175913196988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibits_per_second(2.5e+12);
+		assert_approx_eq!(2.22044604925, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibits_per_second(1.7e+12);
+		assert_approx_eq!(1.50990331349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibits_per_second(1.2e+12);
+		assert_approx_eq!(1.06581410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_kibibytes_per_second(12.0);
+		assert_approx_eq!(1.46484375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_kibibytes_per_second(55.55);
+		assert_approx_eq!(6.781005859375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_kibibytes_per_second(33.0);
+		assert_approx_eq!(4.0283203125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_mebibytes_per_second(25000.0);
+		assert_approx_eq!(2.98023223877, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_mebibytes_per_second(78900.0);
+		assert_approx_eq!(9.405612945557, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_mebibytes_per_second(42195.0);
+		assert_approx_eq!(5.030035972595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibytes_per_second(6.4e+7);
+		assert_approx_eq!(7.450580596924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibytes_per_second(7.89e+7);
+		assert_approx_eq!(9.185168892145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_gibibytes_per_second(8.1e+7);
+		assert_approx_eq!(9.429641067982, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibytes_per_second(8.1e+10);
+		assert_approx_eq!(9.208633855451, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibytes_per_second(9.09e+9);
+		assert_approx_eq!(1.033413354889, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_tebibytes_per_second(1.5e+10);
+		assert_approx_eq!(1.705302565824, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibytes_per_second(7.13e+13);
+		assert_approx_eq!(7.915890165577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibytes_per_second(3.3e+13);
+		assert_approx_eq!(3.663735981263, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bits_per_second::to_pebibytes_per_second(7.89e+13);
+		assert_approx_eq!(8.759659664292, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1167,6 +3477,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bits_per_second(1.1e+12);
+		assert_approx_eq!(8.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bits_per_second(9.876e+11);
+		assert_approx_eq!(7.9008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bits_per_second(5.08e+11);
+		assert_approx_eq!(4.064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilo_bytes_per_second_to_mega_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_mega_bytes_per_second(1009.0);
 		assert_approx_eq!(1.009, result, 0.01);
@@ -1211,7 +3542,7 @@ mod tests {
 	#[test]
 	fn it_convert_knownkilo_bytes_per_second_to_tera_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tera_bytes_per_second(0.9);
-		assert_approx_eq!(9e-10, result, 0.01);
+		assert_approx_eq!(9.0e-10, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1225,7 +3556,28 @@ mod tests {
 	#[test]
 	fn it_convert_knownkilo_bytes_per_second_to_tera_bytes_per_second_3() {
 		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tera_bytes_per_second(7.0);
-		assert_approx_eq!(7e-9, result, 0.01);
+		assert_approx_eq!(7.0e-9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bytes_per_second(6.7e+12);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bytes_per_second(3.3e+12);
+		assert_approx_eq!(3.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_peta_bytes_per_second(7.89e+12);
+		assert_approx_eq!(7.89, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1238,7 +3590,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkilo_bytes_per_second_to_kibibits_per_second_2() {
-		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_kibibits_per_second(6e+3);
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_kibibits_per_second(6.0e+3);
 		assert_approx_eq!(46875.0, result, 0.01);
 	}
 
@@ -1268,6 +3620,174 @@ mod tests {
 	fn it_convert_knownkilo_bytes_per_second_to_mebibits_per_second_3() {
 		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_mebibits_per_second(10022.0);
 		assert_approx_eq!(76.461792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibits_per_second(987600.0);
+		assert_approx_eq!(7.358193397522, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibits_per_second(250000.0);
+		assert_approx_eq!(1.862645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibits_per_second(810000.0);
+		assert_approx_eq!(6.034970283508, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibits_per_second(9.876e+8);
+		assert_approx_eq!(7.185735739768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibits_per_second(1.7e+8);
+		assert_approx_eq!(1.236912794411, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibits_per_second(3.3e+8);
+		assert_approx_eq!(2.401066012681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibits_per_second(3.33e+11);
+		assert_approx_eq!(2.366107310081, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibits_per_second(9.876e+11);
+		assert_approx_eq!(7.017320058367, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibits_per_second(7.89e+11);
+		assert_approx_eq!(5.606182185147, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_kibibytes_per_second(7.89);
+		assert_approx_eq!(7.705078125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_kibibytes_per_second(17.0);
+		assert_approx_eq!(16.6015625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_kibibytes_per_second(98.76);
+		assert_approx_eq!(96.4453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_mebibytes_per_second(9876.0);
+		assert_approx_eq!(9.418487548828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_mebibytes_per_second(7000.0);
+		assert_approx_eq!(6.675720214844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_mebibytes_per_second(9090.0);
+		assert_approx_eq!(8.668899536133, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibytes_per_second(8.125e+6);
+		assert_approx_eq!(7.566995918751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibytes_per_second(5.555e+6);
+		assert_approx_eq!(5.173496901989, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_gibibytes_per_second(8.1e+6);
+		assert_approx_eq!(7.543712854385, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibytes_per_second(9.876e+9);
+		assert_approx_eq!(8.982169674709, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibytes_per_second(2.5e+9);
+		assert_approx_eq!(2.273736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_tebibytes_per_second(1.2e+9);
+		assert_approx_eq!(1.091393642128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibytes_per_second(5.555e+12);
+		assert_approx_eq!(4.933831121434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibytes_per_second(1.7e+12);
+		assert_approx_eq!(1.50990331349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilo_bytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::kilo_bytes_per_second::to_pebibytes_per_second(1.1e+13);
+		assert_approx_eq!(9.769962616701, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1377,6 +3897,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bits_per_second(1.2e+9);
+		assert_approx_eq!(1.2582912, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bits_per_second(3.66e+9);
+		assert_approx_eq!(3.83778816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bits_per_second(1.5e+9);
+		assert_approx_eq!(1.572864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::mebibits_per_second::to_kilo_bytes_per_second(4.0);
 		assert_approx_eq!(524.288, result, 0.01);
@@ -1461,6 +4002,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bytes_per_second(2.5e+10);
+		assert_approx_eq!(3.2768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bytes_per_second(9.09e+9);
+		assert_approx_eq!(1.19144448, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_peta_bytes_per_second(9.876e+9);
+		assert_approx_eq!(1.294467072, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::mebibits_per_second::to_kibibits_per_second(5.0);
 		assert_approx_eq!(5120.0, result, 0.01);
@@ -1478,6 +4040,594 @@ mod tests {
 	fn it_convert_knownmebibits_per_second_to_kibibits_per_second_3() {
 		let result: f64 = data_transfer_rate::mebibits_per_second::to_kibibits_per_second(505.0);
 		assert_approx_eq!(517120.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibits_per_second(3300.0);
+		assert_approx_eq!(3.22265625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibits_per_second(7000.0);
+		assert_approx_eq!(6.8359375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibits_per_second(1200.0);
+		assert_approx_eq!(1.171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibits_per_second(1.2e+6);
+		assert_approx_eq!(1.144409179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibits_per_second(2.5e+6);
+		assert_approx_eq!(2.384185791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibits_per_second(1.999e+6);
+		assert_approx_eq!(1.906394958496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibits_per_second(2.5e+9);
+		assert_approx_eq!(2.328306436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibits_per_second(9.09e+9);
+		assert_approx_eq!(8.465722203255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibits_per_second(1.7e+9);
+		assert_approx_eq!(1.583248376846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_kibibytes_per_second(3.3);
+		assert_approx_eq!(422.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_kibibytes_per_second(333.0);
+		assert_approx_eq!(42624.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_kibibytes_per_second(55.55);
+		assert_approx_eq!(7110.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_mebibytes_per_second(90.9);
+		assert_approx_eq!(11.3625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_mebibytes_per_second(123.4);
+		assert_approx_eq!(15.425, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_mebibytes_per_second(42.195);
+		assert_approx_eq!(5.274375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibytes_per_second(25000.0);
+		assert_approx_eq!(3.0517578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibytes_per_second(42195.0);
+		assert_approx_eq!(5.150756835938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_gibibytes_per_second(78900.0);
+		assert_approx_eq!(9.63134765625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibytes_per_second(42195000.0);
+		assert_approx_eq!(5.030035972595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibytes_per_second(6.7e+7);
+		assert_approx_eq!(7.987022399902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_tebibytes_per_second(5.08e+7);
+		assert_approx_eq!(6.05583190918, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibytes_per_second(1.5e+10);
+		assert_approx_eq!(1.746229827404, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibytes_per_second(2.5e+10);
+		assert_approx_eq!(2.910383045673, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibits_per_second::to_pebibytes_per_second(4.5e+10);
+		assert_approx_eq!(5.238689482212, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_bits_per_second(0.081);
+		assert_approx_eq!(679477.248, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_bits_per_second(0.0713);
+		assert_approx_eq!(598107.7504, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_bits_per_second(0.025);
+		assert_approx_eq!(209715.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bits_per_second(12.34);
+		assert_approx_eq!(103515.42272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bits_per_second(55.55);
+		assert_approx_eq!(465987.1744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bits_per_second(8.1);
+		assert_approx_eq!(67947.7248, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bits_per_second(25.0);
+		assert_approx_eq!(209.7152, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bits_per_second(5.08);
+		assert_approx_eq!(42.61412864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bits_per_second(36.6);
+		assert_approx_eq!(307.0230528, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bits_per_second(333.0);
+		assert_approx_eq!(2.793406464, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bits_per_second(987.6);
+		assert_approx_eq!(8.2845892608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bits_per_second(150.0);
+		assert_approx_eq!(1.2582912, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bits_per_second(713000.0);
+		assert_approx_eq!(5.981077504, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bits_per_second(199900.0);
+		assert_approx_eq!(1.6768827392, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bits_per_second(450000.0);
+		assert_approx_eq!(3.7748736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bits_per_second(8.125e+8);
+		assert_approx_eq!(6.815744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bits_per_second(9.876e+8);
+		assert_approx_eq!(8.2845892608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bits_per_second(7.13e+8);
+		assert_approx_eq!(5.981077504, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bytes_per_second(98.76);
+		assert_approx_eq!(103557.36576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bytes_per_second(3.3);
+		assert_approx_eq!(3460.3008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kilo_bytes_per_second(42.195);
+		assert_approx_eq!(44244.66432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bytes_per_second(90.9);
+		assert_approx_eq!(95.3155584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bytes_per_second(36.6);
+		assert_approx_eq!(38.3778816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mega_bytes_per_second(3.3);
+		assert_approx_eq!(3.4603008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bytes_per_second(3660.0);
+		assert_approx_eq!(3.83778816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bytes_per_second(3330.0);
+		assert_approx_eq!(3.49175808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_giga_bytes_per_second(1999.0);
+		assert_approx_eq!(2.096103424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bytes_per_second(6.4e+6);
+		assert_approx_eq!(6.7108864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bytes_per_second(7.0e+6);
+		assert_approx_eq!(7.340032, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tera_bytes_per_second(2.5e+6);
+		assert_approx_eq!(2.62144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bytes_per_second(1.999e+9);
+		assert_approx_eq!(2.096103424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bytes_per_second(4219500000.0);
+		assert_approx_eq!(4.424466432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_peta_bytes_per_second(2.5e+9);
+		assert_approx_eq!(2.62144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibits_per_second(7.89);
+		assert_approx_eq!(64634.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibits_per_second(15.0);
+		assert_approx_eq!(122880.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibits_per_second(4.5);
+		assert_approx_eq!(36864.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mebibits_per_second(123.4);
+		assert_approx_eq!(987.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mebibits_per_second(17.0);
+		assert_approx_eq!(136.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_mebibits_per_second(42.195);
+		assert_approx_eq!(337.56, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibits_per_second(810.0);
+		assert_approx_eq!(6.328125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibits_per_second(330.0);
+		assert_approx_eq!(2.578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibits_per_second(789.0);
+		assert_approx_eq!(6.1640625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibits_per_second(508000.0);
+		assert_approx_eq!(3.875732421875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibits_per_second(789000.0);
+		assert_approx_eq!(6.019592285156, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibits_per_second(1.234e+6);
+		assert_approx_eq!(9.414672851563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibits_per_second(1.2e+9);
+		assert_approx_eq!(8.940696716309, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibits_per_second(2.5e+8);
+		assert_approx_eq!(1.862645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibits_per_second(4.5e+8);
+		assert_approx_eq!(3.352761268616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibytes_per_second(5.08);
+		assert_approx_eq!(5201.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibytes_per_second(98.76);
+		assert_approx_eq!(101130.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_kibibytes_per_second(6.7);
+		assert_approx_eq!(6860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibytes_per_second(1700.0);
+		assert_approx_eq!(1.66015625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibytes_per_second(4500.0);
+		assert_approx_eq!(4.39453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_gibibytes_per_second(4219.5);
+		assert_approx_eq!(4.12060546875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibytes_per_second(1.999e+6);
+		assert_approx_eq!(1.906394958496, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibytes_per_second(7.13e+6);
+		assert_approx_eq!(6.799697875977, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_tebibytes_per_second(6.7e+6);
+		assert_approx_eq!(6.389617919922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibytes_per_second(1.234e+9);
+		assert_approx_eq!(1.149252057076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibytes_per_second(7.0e+9);
+		assert_approx_eq!(6.519258022308, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mebibytes_per_second::to_pebibytes_per_second(6.7e+9);
+		assert_approx_eq!(6.239861249924, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1566,6 +4716,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmega_bits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bits_per_second(1.999e+9);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bits_per_second(3.66e+9);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bits_per_second(8.125e+9);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmega_bits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kilo_bytes_per_second(9.0);
 		assert_approx_eq!(1125.0, result, 0.01);
@@ -1650,23 +4821,44 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_1() {
-		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibits_per_second(12.0);
-		assert_approx_eq!(11718.756, result, 0.01);
+	fn it_convert_knownmega_bits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bytes_per_second(7.0e+10);
+		assert_approx_eq!(8.75, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_2() {
+	fn it_convert_knownmega_bits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bytes_per_second(1.1e+10);
+		assert_approx_eq!(1.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_peta_bytes_per_second(9.09e+9);
+		assert_approx_eq!(1.13625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibits_per_second(0.9);
 		assert_approx_eq!(878.906, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_3() {
+	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_2() {
 		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibits_per_second(1.23);
 		assert_approx_eq!(1201.172, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibits_per_second(25.0);
+		assert_approx_eq!(24414.0625, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1692,6 +4884,174 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibits_per_second(7000.0);
+		assert_approx_eq!(6.519258022308, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibits_per_second(1999.0);
+		assert_approx_eq!(1.861713826656, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibits_per_second(2500.0);
+		assert_approx_eq!(2.328306436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibits_per_second(3.3e+6);
+		assert_approx_eq!(3.001332515851, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibits_per_second(9.876e+6);
+		assert_approx_eq!(8.982169674709, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibits_per_second(2.5e+6);
+		assert_approx_eq!(2.273736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibits_per_second(2.5e+9);
+		assert_approx_eq!(2.22044604925, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibits_per_second(5.555e+9);
+		assert_approx_eq!(4.933831121434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibits_per_second(1.7e+9);
+		assert_approx_eq!(1.50990331349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibytes_per_second(812.5);
+		assert_approx_eq!(99182.12890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibytes_per_second(5.08);
+		assert_approx_eq!(620.1171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_kibibytes_per_second(7.89);
+		assert_approx_eq!(963.134765625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_mebibytes_per_second(64.0);
+		assert_approx_eq!(7.62939453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_mebibytes_per_second(42.195);
+		assert_approx_eq!(5.030035972595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_mebibytes_per_second(25.0);
+		assert_approx_eq!(2.98023223877, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibytes_per_second(67000.0);
+		assert_approx_eq!(7.799826562405, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibytes_per_second(9090.0);
+		assert_approx_eq!(1.058215275407, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_gibibytes_per_second(81250.0);
+		assert_approx_eq!(9.458744898438, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibytes_per_second(6.7e+7);
+		assert_approx_eq!(7.617018127348, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibytes_per_second(9.09e+6);
+		assert_approx_eq!(1.033413354889, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_tebibytes_per_second(3.66e+7);
+		assert_approx_eq!(4.160938260611, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibytes_per_second(1.1e+10);
+		assert_approx_eq!(1.221245327088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibytes_per_second(4.5e+10);
+		assert_approx_eq!(4.996003610813, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bits_per_second::to_pebibytes_per_second(2.5e+10);
+		assert_approx_eq!(2.775557561563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmega_bytes_per_second_to_bits_per_second_1() {
 		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_bits_per_second(0.04);
 		assert_approx_eq!(320000.0, result, 0.01);
@@ -1707,7 +5067,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmega_bytes_per_second_to_bits_per_second_3() {
-		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_bits_per_second(3e-5);
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_bits_per_second(3.0e-5);
 		assert_approx_eq!(240.0, result, 0.01);
 	}
 
@@ -1791,8 +5151,29 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmega_bytes_per_second_to_tera_bits_per_second_3() {
-		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tera_bits_per_second(9e12);
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tera_bits_per_second(9.0e12);
 		assert_approx_eq!(72000000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bits_per_second(6.7e+8);
+		assert_approx_eq!(5.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bits_per_second(1.1e+9);
+		assert_approx_eq!(8.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bits_per_second(3.3e+8);
+		assert_approx_eq!(2.64, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1833,7 +5214,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmega_bytes_per_second_to_giga_bytes_per_second_3() {
-		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_giga_bytes_per_second(8e6);
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_giga_bytes_per_second(8.0e6);
 		assert_approx_eq!(8000.0, result, 0.01);
 	}
 
@@ -1856,6 +5237,27 @@ mod tests {
 	fn it_convert_knownmega_bytes_per_second_to_tera_bytes_per_second_3() {
 		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tera_bytes_per_second(900800.0);
 		assert_approx_eq!(0.9008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bytes_per_second(3.3e+9);
+		assert_approx_eq!(3.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bytes_per_second(7.0e+9);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_peta_bytes_per_second(1.1e+9);
+		assert_approx_eq!(1.1, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1898,6 +5300,2694 @@ mod tests {
 	fn it_convert_knownmega_bytes_per_second_to_mebibits_per_second_3() {
 		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_mebibits_per_second(80.1);
 		assert_approx_eq!(611.1145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibits_per_second(508.0);
+		assert_approx_eq!(3.784894943237, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibits_per_second(150.0);
+		assert_approx_eq!(1.117587089539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibits_per_second(713.0);
+		assert_approx_eq!(5.312263965607, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibits_per_second(508000.0);
+		assert_approx_eq!(3.696186468005, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibits_per_second(1.1e+6);
+		assert_approx_eq!(8.003553375602, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibits_per_second(713000.0);
+		assert_approx_eq!(5.187757778913, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibits_per_second(4.5e+8);
+		assert_approx_eq!(3.19744231092, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibits_per_second(6.4e+8);
+		assert_approx_eq!(4.547473508865, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibits_per_second(2.5e+8);
+		assert_approx_eq!(1.7763568394, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_kibibytes_per_second(5.08);
+		assert_approx_eq!(4960.9375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_kibibytes_per_second(150.0);
+		assert_approx_eq!(146484.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_kibibytes_per_second(36.6);
+		assert_approx_eq!(35742.1875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_mebibytes_per_second(1.1);
+		assert_approx_eq!(1.049041748047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_mebibytes_per_second(7.0);
+		assert_approx_eq!(6.675720214844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_mebibytes_per_second(98.76);
+		assert_approx_eq!(94.18487548828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibytes_per_second(1999.0);
+		assert_approx_eq!(1.861713826656, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibytes_per_second(3330.0);
+		assert_approx_eq!(3.10130417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_gibibytes_per_second(3300.0);
+		assert_approx_eq!(3.073364496231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibytes_per_second(7.13e+6);
+		assert_approx_eq!(6.484697223641, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibytes_per_second(5.555e+6);
+		assert_approx_eq!(5.052243068349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_tebibytes_per_second(5.08e+6);
+		assert_approx_eq!(4.620233085006, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibytes_per_second(1.2e+9);
+		assert_approx_eq!(1.06581410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibytes_per_second(1.999e+9);
+		assert_approx_eq!(1.775468660981, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmega_bytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::mega_bytes_per_second::to_pebibytes_per_second(8.1e+9);
+		assert_approx_eq!(7.194245199571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_bits_per_second(8.125e-10);
+		assert_approx_eq!(914793.6743096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_bits_per_second(2.5e-10);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_bits_per_second(1.1e-10);
+		assert_approx_eq!(123848.9897527, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bits_per_second(8.1e-7);
+		assert_approx_eq!(911978.9245425, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bits_per_second(1.1e-7);
+		assert_approx_eq!(123848.9897527, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bits_per_second(7.0e-7);
+		assert_approx_eq!(788129.9347898, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bits_per_second(0.00042195);
+		assert_approx_eq!(475073.4656922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bits_per_second(0.000366);
+		assert_approx_eq!(412079.3659044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bits_per_second(0.00025);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bits_per_second(0.25);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bits_per_second(0.42195);
+		assert_approx_eq!(475073.4656922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bits_per_second(0.5555);
+		assert_approx_eq!(625437.3982511, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bits_per_second(333.0);
+		assert_approx_eq!(374924.6689786, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bits_per_second(64.0);
+		assert_approx_eq!(72057.59403793, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bits_per_second(812.5);
+		assert_approx_eq!(914793.6743096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bits_per_second(3.3);
+		assert_approx_eq!(3.715469692581, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bits_per_second(6.7);
+		assert_approx_eq!(7.543529375846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bits_per_second(36.6);
+		assert_approx_eq!(41.20793659044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bytes_per_second(0.0000064);
+		assert_approx_eq!(900719.9254741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bytes_per_second(0.0000017);
+		assert_approx_eq!(239253.7302041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kilo_bytes_per_second(8.125e-7);
+		assert_approx_eq!(114349.2092887, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bytes_per_second(0.00366);
+		assert_approx_eq!(515099.2073805, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bytes_per_second(0.001234);
+		assert_approx_eq!(173670.0606305, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mega_bytes_per_second(0.007);
+		assert_approx_eq!(985162.4184873, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bytes_per_second(0.9876);
+		assert_approx_eq!(138992.3434997, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bytes_per_second(6.4);
+		assert_approx_eq!(900719.9254741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_giga_bytes_per_second(4.5);
+		assert_approx_eq!(633318.697599, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bytes_per_second(3.3);
+		assert_approx_eq!(464.4337115726, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bytes_per_second(333.0);
+		assert_approx_eq!(46865.58362232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tera_bytes_per_second(812.5);
+		assert_approx_eq!(114349.2092887, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bytes_per_second(333.0);
+		assert_approx_eq!(46.86558362232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bytes_per_second(17.0);
+		assert_approx_eq!(2.392537302041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_peta_bytes_per_second(11.0);
+		assert_approx_eq!(1.548112371909, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibits_per_second(8.1e-7);
+		assert_approx_eq!(890604.4184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibits_per_second(7.0e-7);
+		assert_approx_eq!(769658.1394432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibits_per_second(3.66e-7);
+		assert_approx_eq!(402421.255766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibits_per_second(0.00012);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibits_per_second(0.00009876);
+		assert_approx_eq!(106042.7425382, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibits_per_second(0.000333);
+		assert_approx_eq!(357556.027392, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibits_per_second(0.366);
+		assert_approx_eq!(383778.816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibits_per_second(0.508);
+		assert_approx_eq!(532676.608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibits_per_second(0.64);
+		assert_approx_eq!(671088.64, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibits_per_second(6.7);
+		assert_approx_eq!(6860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibits_per_second(8.1);
+		assert_approx_eq!(8294.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibits_per_second(98.76);
+		assert_approx_eq!(101130.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibytes_per_second(0.0000015);
+		assert_approx_eq!(206158.430208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibytes_per_second(0.000005555);
+		assert_approx_eq!(763473.386537, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_kibibytes_per_second(0.00000508);
+		assert_approx_eq!(698189.8836378, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibytes_per_second(0.0045);
+		assert_approx_eq!(603979.776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibytes_per_second(0.0067);
+		assert_approx_eq!(899258.7776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_mebibytes_per_second(0.0015);
+		assert_approx_eq!(201326.592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibytes_per_second(3.66);
+		assert_approx_eq!(479723.52, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibytes_per_second(2.5);
+		assert_approx_eq!(327680.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_gibibytes_per_second(6.4);
+		assert_approx_eq!(838860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibytes_per_second(25.0);
+		assert_approx_eq!(3200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibytes_per_second(1.1);
+		assert_approx_eq!(140.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_tebibytes_per_second(42.195);
+		assert_approx_eq!(5400.96, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_pebibytes_per_second(42.195);
+		assert_approx_eq!(5.274375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_pebibytes_per_second(67.0);
+		assert_approx_eq!(8.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibits_per_second::to_pebibytes_per_second(812.5);
+		assert_approx_eq!(101.5625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_bits_per_second(1.5e-11);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_bits_per_second(1.1e-10);
+		assert_approx_eq!(990791.9180215, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_bits_per_second(1.999e-11);
+		assert_approx_eq!(180053.9131023, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bits_per_second(6.7e-8);
+		assert_approx_eq!(603482.3500676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bits_per_second(1.1e-7);
+		assert_approx_eq!(990791.9180215, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bits_per_second(5.555e-8);
+		assert_approx_eq!(500349.9186009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bits_per_second(0.00001999);
+		assert_approx_eq!(180053.9131023, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bits_per_second(0.0000333);
+		assert_approx_eq!(299939.7351829, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bits_per_second(0.000067);
+		assert_approx_eq!(603482.3500676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bits_per_second(0.015);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bits_per_second(0.025);
+		assert_approx_eq!(225179.9813685, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bits_per_second(0.08125);
+		assert_approx_eq!(731834.9394477, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bits_per_second(12.0);
+		assert_approx_eq!(108086.3910569, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bits_per_second(36.6);
+		assert_approx_eq!(329663.4927235, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bits_per_second(15.0);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bits_per_second(123.4);
+		assert_approx_eq!(1111.488388035, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bits_per_second(0.7);
+		assert_approx_eq!(6.305039478319, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bits_per_second(90.9);
+		assert_approx_eq!(818.754412256, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bytes_per_second(4.2195e-7);
+		assert_approx_eq!(475073.4656922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bytes_per_second(8.1e-7);
+		assert_approx_eq!(911978.9245425, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kilo_bytes_per_second(2.5e-7);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bytes_per_second(0.00045);
+		assert_approx_eq!(506654.9580792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bytes_per_second(0.000789);
+		assert_approx_eq!(888335.0264988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mega_bytes_per_second(0.00025);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bytes_per_second(0.5555);
+		assert_approx_eq!(625437.3982511, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bytes_per_second(0.12);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_giga_bytes_per_second(0.81);
+		assert_approx_eq!(911978.9245425, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bytes_per_second(25.0);
+		assert_approx_eq!(28147.49767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bytes_per_second(2.5);
+		assert_approx_eq!(2814.749767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tera_bytes_per_second(150.0);
+		assert_approx_eq!(168884.9860264, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bytes_per_second(7.0);
+		assert_approx_eq!(7.881299347898, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bytes_per_second(5.08);
+		assert_approx_eq!(5.719571526761, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_peta_bytes_per_second(7.89);
+		assert_approx_eq!(8.883350264988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibits_per_second(8.1e-8);
+		assert_approx_eq!(712483.5347988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibits_per_second(1.999e-8);
+		assert_approx_eq!(175833.8995139, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibits_per_second(1.7e-8);
+		assert_approx_eq!(149533.5813775, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibits_per_second(0.000025);
+		assert_approx_eq!(214748.3648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibits_per_second(0.00011);
+		assert_approx_eq!(944892.80512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibits_per_second(0.000081);
+		assert_approx_eq!(695784.701952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibits_per_second(0.11);
+		assert_approx_eq!(922746.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibits_per_second(0.08125);
+		assert_approx_eq!(681574.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibits_per_second(0.07);
+		assert_approx_eq!(587202.56, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibits_per_second(3.3);
+		assert_approx_eq!(27033.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibits_per_second(2.5);
+		assert_approx_eq!(20480.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibits_per_second(25.0);
+		assert_approx_eq!(204800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_pebibits_per_second(55.55);
+		assert_approx_eq!(444.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_pebibits_per_second(90.9);
+		assert_approx_eq!(727.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_pebibits_per_second(7.89);
+		assert_approx_eq!(63.12, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibytes_per_second(1.2e-7);
+		assert_approx_eq!(131941.3953331, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibytes_per_second(5.08e-7);
+		assert_approx_eq!(558551.9069102, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_kibibytes_per_second(1.999e-7);
+		assert_approx_eq!(219792.3743924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibytes_per_second(0.00067);
+		assert_approx_eq!(719407.02208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibytes_per_second(0.00009876);
+		assert_approx_eq!(106042.7425382, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_mebibytes_per_second(0.0001999);
+		assert_approx_eq!(214640.9906176, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibytes_per_second(0.909);
+		assert_approx_eq!(953155.584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibytes_per_second(0.67);
+		assert_approx_eq!(702545.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_gibibytes_per_second(0.11);
+		assert_approx_eq!(115343.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibytes_per_second(2.5);
+		assert_approx_eq!(2560.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibytes_per_second(150.0);
+		assert_approx_eq!(153600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::pebibytes_per_second::to_tebibytes_per_second(6.7);
+		assert_approx_eq!(6860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_bits_per_second(7.89e-10);
+		assert_approx_eq!(789000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_bits_per_second(4.2195e-10);
+		assert_approx_eq!(421950.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_bits_per_second(3.66e-10);
+		assert_approx_eq!(366000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bits_per_second(1.234e-7);
+		assert_approx_eq!(123400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bits_per_second(2.5e-7);
+		assert_approx_eq!(250000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bits_per_second(8.1e-7);
+		assert_approx_eq!(810000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bits_per_second(0.00045);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bits_per_second(0.000713);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bits_per_second(0.0009876);
+		assert_approx_eq!(987600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bits_per_second(0.12);
+		assert_approx_eq!(120000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bits_per_second(0.25);
+		assert_approx_eq!(250000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bits_per_second(0.8125);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bits_per_second(4.5);
+		assert_approx_eq!(4500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bits_per_second(98.76);
+		assert_approx_eq!(98760.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bits_per_second(25.0);
+		assert_approx_eq!(25000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bytes_per_second(0.0000017);
+		assert_approx_eq!(212500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bytes_per_second(0.0000067);
+		assert_approx_eq!(837500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kilo_bytes_per_second(0.0000012);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bytes_per_second(0.0017);
+		assert_approx_eq!(212500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bytes_per_second(0.00081);
+		assert_approx_eq!(101250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mega_bytes_per_second(0.001234);
+		assert_approx_eq!(154250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bytes_per_second(7.89);
+		assert_approx_eq!(986250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bytes_per_second(0.909);
+		assert_approx_eq!(113625.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_giga_bytes_per_second(0.7);
+		assert_approx_eq!(87500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bytes_per_second(6.7);
+		assert_approx_eq!(837.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bytes_per_second(812.5);
+		assert_approx_eq!(101562.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tera_bytes_per_second(150.0);
+		assert_approx_eq!(18750.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_peta_bytes_per_second(36.6);
+		assert_approx_eq!(4.575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_peta_bytes_per_second(45.0);
+		assert_approx_eq!(5.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_peta_bytes_per_second(70.0);
+		assert_approx_eq!(8.75, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibits_per_second(1.999e-7);
+		assert_approx_eq!(195214.84375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibits_per_second(3.3e-7);
+		assert_approx_eq!(322265.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibits_per_second(5.555e-7);
+		assert_approx_eq!(542480.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibits_per_second(0.00025);
+		assert_approx_eq!(238418.5791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibits_per_second(0.000789);
+		assert_approx_eq!(752449.0356445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibits_per_second(0.0008125);
+		assert_approx_eq!(774860.3820801, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibits_per_second(0.1999);
+		assert_approx_eq!(186171.3826656, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibits_per_second(0.333);
+		assert_approx_eq!(310130.417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibits_per_second(0.713);
+		assert_approx_eq!(664032.9957008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibits_per_second(8.1);
+		assert_approx_eq!(7366.907084361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibits_per_second(5.08);
+		assert_approx_eq!(4620.233085006, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibits_per_second(0.7);
+		assert_approx_eq!(636.646291241, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibits_per_second(5.08);
+		assert_approx_eq!(4.511946372077, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibits_per_second(150.0);
+		assert_approx_eq!(133.226762955, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibits_per_second(7.89);
+		assert_approx_eq!(7.007727731434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibytes_per_second(9.876e-7);
+		assert_approx_eq!(120556.640625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibytes_per_second(0.000008125);
+		assert_approx_eq!(991821.2890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_kibibytes_per_second(0.0000015);
+		assert_approx_eq!(183105.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibytes_per_second(0.0009876);
+		assert_approx_eq!(117731.0943604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibytes_per_second(0.0045);
+		assert_approx_eq!(536441.8029785, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_mebibytes_per_second(0.0042195);
+		assert_approx_eq!(503003.5972595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibytes_per_second(6.7);
+		assert_approx_eq!(779982.6562405, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibytes_per_second(4.2195);
+		assert_approx_eq!(491214.4504488, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_gibibytes_per_second(3.33);
+		assert_approx_eq!(387663.0216837, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibytes_per_second(5.08);
+		assert_approx_eq!(577.5291356258, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibytes_per_second(1.1);
+		assert_approx_eq!(125.0555214938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_tebibytes_per_second(812.5);
+		assert_approx_eq!(92370.55564881, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibytes_per_second(90.9);
+		assert_approx_eq!(10.09192729384, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibytes_per_second(81.0);
+		assert_approx_eq!(8.992806499464, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bits_per_second::to_pebibytes_per_second(11.0);
+		assert_approx_eq!(1.221245327088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_bits_per_second(3.33e-11);
+		assert_approx_eq!(266400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_bits_per_second(4.2195e-11);
+		assert_approx_eq!(337560.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_bits_per_second(2.5e-11);
+		assert_approx_eq!(200000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bits_per_second(3.33e-8);
+		assert_approx_eq!(266400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bits_per_second(7.0e-8);
+		assert_approx_eq!(560000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bits_per_second(1.234e-7);
+		assert_approx_eq!(987200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bits_per_second(0.0000333);
+		assert_approx_eq!(266400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bits_per_second(0.00008125);
+		assert_approx_eq!(650000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bits_per_second(0.000025);
+		assert_approx_eq!(200000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bits_per_second(0.067);
+		assert_approx_eq!(536000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bits_per_second(0.01999);
+		assert_approx_eq!(159920.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bits_per_second(0.025);
+		assert_approx_eq!(200000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bits_per_second(64.0);
+		assert_approx_eq!(512000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bits_per_second(5.08);
+		assert_approx_eq!(40640.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bits_per_second(6.7);
+		assert_approx_eq!(53600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_peta_bits_per_second(150.0);
+		assert_approx_eq!(1200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_peta_bits_per_second(333.0);
+		assert_approx_eq!(2664.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_peta_bits_per_second(0.7);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bytes_per_second(7.13e-7);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bytes_per_second(5.08e-7);
+		assert_approx_eq!(508000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kilo_bytes_per_second(7.89e-7);
+		assert_approx_eq!(789000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bytes_per_second(0.00064);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bytes_per_second(0.00067);
+		assert_approx_eq!(670000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mega_bytes_per_second(0.000713);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bytes_per_second(0.333);
+		assert_approx_eq!(333000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bytes_per_second(0.9876);
+		assert_approx_eq!(987600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_giga_bytes_per_second(0.45);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bytes_per_second(2.5);
+		assert_approx_eq!(2500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bytes_per_second(25.0);
+		assert_approx_eq!(25000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tera_bytes_per_second(4.5);
+		assert_approx_eq!(4500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibits_per_second(6.4e-8);
+		assert_approx_eq!(500000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibits_per_second(8.1e-8);
+		assert_approx_eq!(632812.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibits_per_second(2.5e-8);
+		assert_approx_eq!(195312.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibits_per_second(0.0001234);
+		assert_approx_eq!(941467.2851563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibits_per_second(0.000017);
+		assert_approx_eq!(129699.7070313, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibits_per_second(0.000015);
+		assert_approx_eq!(114440.9179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibits_per_second(0.064);
+		assert_approx_eq!(476837.1582031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibits_per_second(0.01999);
+		assert_approx_eq!(148937.1061325, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibits_per_second(0.1234);
+		assert_approx_eq!(919401.6456604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibits_per_second(4.5);
+		assert_approx_eq!(32741.80926383, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibits_per_second(25.0);
+		assert_approx_eq!(181898.9403546, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibits_per_second(1.1);
+		assert_approx_eq!(8003.553375602, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibits_per_second(812.5);
+		assert_approx_eq!(5773.159728051, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibits_per_second(2.5);
+		assert_approx_eq!(17.763568394, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibits_per_second(150.0);
+		assert_approx_eq!(1065.81410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibytes_per_second(1.5e-7);
+		assert_approx_eq!(146484.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibytes_per_second(6.7e-7);
+		assert_approx_eq!(654296.875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_kibibytes_per_second(2.5e-7);
+		assert_approx_eq!(244140.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibytes_per_second(0.00064);
+		assert_approx_eq!(610351.5625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibytes_per_second(0.000909);
+		assert_approx_eq!(866889.9536133, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_mebibytes_per_second(0.00011);
+		assert_approx_eq!(104904.1748047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibytes_per_second(0.81);
+		assert_approx_eq!(754371.2854385, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibytes_per_second(0.5555);
+		assert_approx_eq!(517349.6901989, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_gibibytes_per_second(0.17);
+		assert_approx_eq!(158324.8376846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibytes_per_second(6.7);
+		assert_approx_eq!(6093.614501879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibytes_per_second(8.1);
+		assert_approx_eq!(7366.907084361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_tebibytes_per_second(2.5);
+		assert_approx_eq!(2273.736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibytes_per_second(12.0);
+		assert_approx_eq!(10.6581410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibytes_per_second(90.9);
+		assert_approx_eq!(80.73541835074, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpeta_bytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::peta_bytes_per_second::to_pebibytes_per_second(8.1);
+		assert_approx_eq!(7.194245199571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_bits_per_second(5.555e-7);
+		assert_approx_eq!(610778.7092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_bits_per_second(2.5e-7);
+		assert_approx_eq!(274877.906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_bits_per_second(3.66e-7);
+		assert_approx_eq!(402421.255766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bits_per_second(0.0008125);
+		assert_approx_eq!(893353.197568, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bits_per_second(0.00067);
+		assert_approx_eq!(736672.7906099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bits_per_second(0.0007);
+		assert_approx_eq!(769658.1394432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bits_per_second(0.909);
+		assert_approx_eq!(999456.0696484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bits_per_second(0.42195);
+		assert_approx_eq!(463938.9313401, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bits_per_second(0.1234);
+		assert_approx_eq!(135679.7348676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bits_per_second(8.1);
+		assert_approx_eq!(8906.044184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bits_per_second(55.55);
+		assert_approx_eq!(61077.87092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bits_per_second(64.0);
+		assert_approx_eq!(70368.74417766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bits_per_second(4.5);
+		assert_approx_eq!(4.947802324992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bits_per_second(3.3);
+		assert_approx_eq!(3.628388371661, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bits_per_second(123.4);
+		assert_approx_eq!(135.6797348676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bits_per_second(8100.0);
+		assert_approx_eq!(8.906044184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bits_per_second(9090.0);
+		assert_approx_eq!(9.994560696484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bits_per_second(5555.0);
+		assert_approx_eq!(6.107787092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bytes_per_second(0.0064);
+		assert_approx_eq!(879609.3022208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bytes_per_second(0.0011);
+		assert_approx_eq!(151182.8488192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kilo_bytes_per_second(0.0025);
+		assert_approx_eq!(343597.38368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bytes_per_second(3.33);
+		assert_approx_eq!(457671.7150618, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bytes_per_second(0.9876);
+		assert_approx_eq!(135734.7104489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mega_bytes_per_second(1.5);
+		assert_approx_eq!(206158.430208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bytes_per_second(19.99);
+		assert_approx_eq!(2747.404679905, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bytes_per_second(42.195);
+		assert_approx_eq!(5799.236641751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_giga_bytes_per_second(2.5);
+		assert_approx_eq!(343.59738368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bytes_per_second(8.1);
+		assert_approx_eq!(1.113255523123, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bytes_per_second(12.0);
+		assert_approx_eq!(1.649267441664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tera_bytes_per_second(812.5);
+		assert_approx_eq!(111.669149696, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bytes_per_second(55550.0);
+		assert_approx_eq!(7.63473386537, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bytes_per_second(33000.0);
+		assert_approx_eq!(4.535485464576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_peta_bytes_per_second(42195.0);
+		assert_approx_eq!(5.799236641751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibits_per_second(0.0001234);
+		assert_approx_eq!(132499.7410816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibits_per_second(0.00015);
+		assert_approx_eq!(161061.2736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibits_per_second(0.00025);
+		assert_approx_eq!(268435.456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibits_per_second(0.11);
+		assert_approx_eq!(115343.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibits_per_second(0.45);
+		assert_approx_eq!(471859.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibits_per_second(0.67);
+		assert_approx_eq!(702545.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibits_per_second(6.7);
+		assert_approx_eq!(6860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibits_per_second(333.0);
+		assert_approx_eq!(340992.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibits_per_second(0.7);
+		assert_approx_eq!(716.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibits_per_second(2500.0);
+		assert_approx_eq!(2.44140625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibits_per_second(8125.0);
+		assert_approx_eq!(7.9345703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibits_per_second(7000.0);
+		assert_approx_eq!(6.8359375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibytes_per_second(0.0033);
+		assert_approx_eq!(442918.5024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibytes_per_second(0.007);
+		assert_approx_eq!(939524.096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_kibibytes_per_second(0.0067);
+		assert_approx_eq!(899258.7776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibytes_per_second(1.234);
+		assert_approx_eq!(161742.848, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibytes_per_second(1.999);
+		assert_approx_eq!(262012.928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_mebibytes_per_second(1.2);
+		assert_approx_eq!(157286.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibytes_per_second(1.1);
+		assert_approx_eq!(140.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibytes_per_second(90.9);
+		assert_approx_eq!(11635.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_gibibytes_per_second(71.3);
+		assert_approx_eq!(9126.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tebibytes_per_second(17.0);
+		assert_approx_eq!(2.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tebibytes_per_second(36.6);
+		assert_approx_eq!(4.575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_tebibytes_per_second(90.9);
+		assert_approx_eq!(11.3625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibytes_per_second(55550.0);
+		assert_approx_eq!(6.781005859375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibytes_per_second(67000.0);
+		assert_approx_eq!(8.1787109375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibits_per_second::to_pebibytes_per_second(81000.0);
+		assert_approx_eq!(9.8876953125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_bits_per_second(6.7e-8);
+		assert_approx_eq!(589338.2324879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_bits_per_second(1.7e-8);
+		assert_approx_eq!(149533.5813775, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_bits_per_second(5.555e-8);
+		assert_approx_eq!(488622.9673837, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bits_per_second(0.000033);
+		assert_approx_eq!(290271.0697329, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bits_per_second(0.000081);
+		assert_approx_eq!(712483.5347988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bits_per_second(0.000012);
+		assert_approx_eq!(105553.1162665, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bits_per_second(0.025);
+		assert_approx_eq!(219902.3255552, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bits_per_second(0.067);
+		assert_approx_eq!(589338.2324879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bits_per_second(0.09876);
+		assert_approx_eq!(868702.1468733, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bits_per_second(15.0);
+		assert_approx_eq!(131941.3953331, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bits_per_second(19.99);
+		assert_approx_eq!(175833.8995139, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bits_per_second(4.5);
+		assert_approx_eq!(39582.41859994, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bits_per_second(5.08);
+		assert_approx_eq!(44.68415255282, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bits_per_second(25.0);
+		assert_approx_eq!(219.9023255552, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bits_per_second(7.89);
+		assert_approx_eq!(69.40117394522, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bits_per_second(987.6);
+		assert_approx_eq!(8.687021468733, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bits_per_second(670.0);
+		assert_approx_eq!(5.893382324879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bits_per_second(120.0);
+		assert_approx_eq!(1.055531162665, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bytes_per_second(0.00045);
+		assert_approx_eq!(494780.2324992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bytes_per_second(0.00011);
+		assert_approx_eq!(120946.2790554, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kilo_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kilo_bytes_per_second(0.00081);
+		assert_approx_eq!(890604.4184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bytes_per_second(0.366);
+		assert_approx_eq!(402421.255766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bytes_per_second(0.81);
+		assert_approx_eq!(890604.4184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mega_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mega_bytes_per_second(0.45);
+		assert_approx_eq!(494780.2324992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bytes_per_second(90.9);
+		assert_approx_eq!(99945.60696484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bytes_per_second(8.1);
+		assert_approx_eq!(8906.044184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_giga_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_giga_bytes_per_second(150.0);
+		assert_approx_eq!(164926.7441664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bytes_per_second(2.5);
+		assert_approx_eq!(2.74877906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bytes_per_second(71.3);
+		assert_approx_eq!(78.39517906043, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tera_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tera_bytes_per_second(7.0);
+		assert_approx_eq!(7.696581394432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bytes_per_second(1500.0);
+		assert_approx_eq!(1.649267441664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bytes_per_second(8100.0);
+		assert_approx_eq!(8.906044184986, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_peta_bytes_per_second(2500.0);
+		assert_approx_eq!(2.74877906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibits_per_second(0.0000713);
+		assert_approx_eq!(612462.3364096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibits_per_second(0.000045);
+		assert_approx_eq!(386547.05664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibits_per_second(0.000025);
+		assert_approx_eq!(214748.3648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibits_per_second(0.0333);
+		assert_approx_eq!(279340.6464, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibits_per_second(0.042195);
+		assert_approx_eq!(353957.31456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibits_per_second(0.05555);
+		assert_approx_eq!(465987.1744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibits_per_second(71.3);
+		assert_approx_eq!(584089.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibits_per_second(12.34);
+		assert_approx_eq!(101089.28, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibits_per_second(6.7);
+		assert_approx_eq!(54886.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tebibits_per_second(333.0);
+		assert_approx_eq!(2664.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tebibits_per_second(7.89);
+		assert_approx_eq!(63.12, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_tebibits_per_second(0.7);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibits_per_second(250.0);
+		assert_approx_eq!(1.953125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibits_per_second(330.0);
+		assert_approx_eq!(2.578125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibits_per_second(199.9);
+		assert_approx_eq!(1.56171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibytes_per_second(0.00067);
+		assert_approx_eq!(719407.02208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibytes_per_second(0.00015);
+		assert_approx_eq!(161061.2736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_kibibytes_per_second(0.0007);
+		assert_approx_eq!(751619.2768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibytes_per_second(0.45);
+		assert_approx_eq!(471859.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibytes_per_second(0.1999);
+		assert_approx_eq!(209610.3424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_mebibytes_per_second(0.42195);
+		assert_approx_eq!(442446.6432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibytes_per_second(17.0);
+		assert_approx_eq!(17408.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibytes_per_second(64.0);
+		assert_approx_eq!(65536.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_gibibytes_per_second(2.5);
+		assert_approx_eq!(2560.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibytes_per_second(1999.0);
+		assert_approx_eq!(1.9521484375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibytes_per_second(1100.0);
+		assert_approx_eq!(1.07421875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tebibytes_per_second::to_pebibytes_per_second(3660.0);
+		assert_approx_eq!(3.57421875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1986,6 +8076,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bits_per_second(1999.0);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bits_per_second(7890.0);
+		assert_approx_eq!(7.89, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bits_per_second(9876.0);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowntera_bits_per_second_to_kilo_bytes_per_second_1() {
 		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kilo_bytes_per_second(0.0009);
 		assert_approx_eq!(112500.0, result, 0.01);
@@ -2070,6 +8181,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bytes_per_second(15000.0);
+		assert_approx_eq!(1.875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bytes_per_second(17000.0);
+		assert_approx_eq!(2.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_peta_bytes_per_second(64000.0);
+		assert_approx_eq!(8.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowntera_bits_per_second_to_kibibits_per_second_1() {
 		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibits_per_second(0.0009);
 		assert_approx_eq!(878906.25, result, 0.01);
@@ -2085,29 +8217,197 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowntera_bits_per_second_to_kibibits_per_second_3() {
-		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibits_per_second(12e-9);
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibits_per_second(12.0e-9);
 		assert_approx_eq!(11.71875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowntera_bits_per_second_to_mebibits_per_second_1() {
-		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibits_per_second(0.9);
-		assert_approx_eq!(858306.59999, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowntera_bits_per_second_to_mebibits_per_second_2() {
 		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibits_per_second(4.6e-3);
 		assert_approx_eq!(4386.9, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowntera_bits_per_second_to_mebibits_per_second_3() {
+	fn it_convert_knowntera_bits_per_second_to_mebibits_per_second_2() {
 		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibits_per_second(0.00123);
 		assert_approx_eq!(1173.0194092, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibits_per_second(0.7);
+		assert_approx_eq!(667572.0214844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibits_per_second(71.3);
+		assert_approx_eq!(66403.29957008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibits_per_second(55.55);
+		assert_approx_eq!(51734.96901989, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibits_per_second(333.0);
+		assert_approx_eq!(310130.417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibits_per_second(7.89);
+		assert_approx_eq!(7.175913196988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibits_per_second(25.0);
+		assert_approx_eq!(22.73736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibits_per_second(333.0);
+		assert_approx_eq!(302.8617356904, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibits_per_second(5080.0);
+		assert_approx_eq!(4.511946372077, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibits_per_second(9876.0);
+		assert_approx_eq!(8.771650072958, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibits_per_second(1200.0);
+		assert_approx_eq!(1.06581410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibytes_per_second(0.0081);
+		assert_approx_eq!(988769.53125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibytes_per_second(0.007);
+		assert_approx_eq!(854492.1875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_kibibytes_per_second(0.0017);
+		assert_approx_eq!(207519.53125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibytes_per_second(0.9876);
+		assert_approx_eq!(117731.0943604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibytes_per_second(1.999);
+		assert_approx_eq!(238299.369812, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_mebibytes_per_second(0.7);
+		assert_approx_eq!(83446.50268555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibytes_per_second(90.9);
+		assert_approx_eq!(10582.15275407, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibytes_per_second(150.0);
+		assert_approx_eq!(17462.29827404, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_gibibytes_per_second(7.89);
+		assert_approx_eq!(918.5168892145, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibytes_per_second(33.0);
+		assert_approx_eq!(3.751665644813, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibytes_per_second(98.76);
+		assert_approx_eq!(11.22771209339, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_tebibytes_per_second(17.0);
+		assert_approx_eq!(1.932676241267, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibytes_per_second(81250.0);
+		assert_approx_eq!(9.020562075079, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibytes_per_second(33000.0);
+		assert_approx_eq!(3.663735981263, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bits_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bits_per_second::to_pebibytes_per_second(17000.0);
+		assert_approx_eq!(1.887379141863, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2183,7 +8483,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowntera_bytes_per_second_to_giga_bits_per_second_2() {
-		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_giga_bits_per_second(3e-7);
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_giga_bits_per_second(3.0e-7);
 		assert_approx_eq!(0.0024, result, 0.01);
 	}
 
@@ -2213,6 +8513,27 @@ mod tests {
 	fn it_convert_knowntera_bytes_per_second_to_tera_bits_per_second_3() {
 		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tera_bits_per_second(800.0);
 		assert_approx_eq!(6400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bits_per_second(700.0);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bits_per_second(1234.0);
+		assert_approx_eq!(9.872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bits_per_second(199.9);
+		assert_approx_eq!(1.5992, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2254,7 +8575,7 @@ mod tests {
 	#[test]
 	fn it_convert_knowntera_bytes_per_second_to_mega_bytes_per_second_3() {
 		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mega_bytes_per_second(2.0);
-		assert_approx_eq!(2e+6, result, 0.01);
+		assert_approx_eq!(2.0e+6, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2276,6 +8597,27 @@ mod tests {
 	fn it_convert_knowntera_bytes_per_second_to_giga_bytes_per_second_3() {
 		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_giga_bytes_per_second(0.0123);
 		assert_approx_eq!(12.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bytes_per_second(4500.0);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bytes_per_second(1700.0);
+		assert_approx_eq!(1.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_peta_bytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_peta_bytes_per_second(8125.0);
+		assert_approx_eq!(8.125, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2302,22 +8644,190 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowntera_bytes_per_second_to_mebibits_per_second_1() {
-		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibits_per_second(0.01);
-		assert_approx_eq!(76293.95, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowntera_bytes_per_second_to_mebibits_per_second_2() {
 		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibits_per_second(0.008);
 		assert_approx_eq!(61035.156, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowntera_bytes_per_second_to_mebibits_per_second_3() {
+	fn it_convert_knowntera_bytes_per_second_to_mebibits_per_second_2() {
 		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibits_per_second(2.0);
 		assert_approx_eq!(15258789.0625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_mebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibits_per_second(0.0508);
+		assert_approx_eq!(387573.2421875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibits_per_second(19.99);
+		assert_approx_eq!(148937.1061325, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibits_per_second(3.3);
+		assert_approx_eq!(24586.91596985, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibits_per_second(90.9);
+		assert_approx_eq!(677257.7762604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibits_per_second(812.5);
+		assert_approx_eq!(5911.715561524, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibits_per_second(3.3);
+		assert_approx_eq!(24.01066012681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibits_per_second(4.5);
+		assert_approx_eq!(32.74180926383, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibits_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibits_per_second(508.0);
+		assert_approx_eq!(3.609557097661, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibits_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibits_per_second(199.9);
+		assert_approx_eq!(1.420374928784, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibits_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibits_per_second(250.0);
+		assert_approx_eq!(1.7763568394, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_kibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_kibibytes_per_second(0.00064);
+		assert_approx_eq!(625000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_kibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_kibibytes_per_second(0.000366);
+		assert_approx_eq!(357421.875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_kibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_kibibytes_per_second(0.00025);
+		assert_approx_eq!(244140.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_mebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibytes_per_second(0.15);
+		assert_approx_eq!(143051.1474609, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_mebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibytes_per_second(0.8125);
+		assert_approx_eq!(774860.3820801, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_mebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_mebibytes_per_second(0.25);
+		assert_approx_eq!(238418.5791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibytes_per_second(7.89);
+		assert_approx_eq!(7348.135113716, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibytes_per_second(25.0);
+		assert_approx_eq!(23283.06436539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_gibibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_gibibytes_per_second(0.7);
+		assert_approx_eq!(651.9258022308, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibytes_per_second(19.99);
+		assert_approx_eq!(18.18079908844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibytes_per_second(55.55);
+		assert_approx_eq!(50.52243068349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_tebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_tebibytes_per_second(25.0);
+		assert_approx_eq!(22.73736754432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibytes_per_second_1() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibytes_per_second(3300.0);
+		assert_approx_eq!(2.93098878501, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibytes_per_second_2() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibytes_per_second(5555.0);
+		assert_approx_eq!(4.933831121434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntera_bytes_per_second_to_pebibytes_per_second_3() {
+		let result: f64 = data_transfer_rate::tera_bytes_per_second::to_pebibytes_per_second(8125.0);
+		assert_approx_eq!(7.216449660064, result, 0.01);
 	}
 
 }

@@ -20,3 +20,7 @@ pub mod temperature;
 pub mod time;
 pub mod volume;
 pub mod power;
+pub mod acceleration;
+pub mod density;
+pub mod flow_rate;
+pub mod torque;
