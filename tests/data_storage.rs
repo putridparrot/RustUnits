@@ -33,6 +33,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_to_kibibits_1() {
+		let result: f64 = data_storage::bits::to_kibibits(67.0);
+		assert_approx_eq!(0.0654297, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_kibibits_2() {
+		let result: f64 = data_storage::bits::to_kibibits(90112.0);
+		assert_approx_eq!(88.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_kibibits_3() {
+		let result: f64 = data_storage::bits::to_kibibits(900.0);
+		assert_approx_eq!(0.878906, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_to_megabits_1() {
 		let result: f64 = data_storage::bits::to_megabits(9000000.0);
 		assert_approx_eq!(9.0, result, 0.01);
@@ -50,6 +71,27 @@ mod tests {
 	fn it_convert_knownbits_to_megabits_3() {
 		let result: f64 = data_storage::bits::to_megabits(1900000.0);
 		assert_approx_eq!(1.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibits_1() {
+		let result: f64 = data_storage::bits::to_mebibits(83886.08);
+		assert_approx_eq!(0.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibits_2() {
+		let result: f64 = data_storage::bits::to_mebibits(100900.0);
+		assert_approx_eq!(0.0962257385, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibits_3() {
+		let result: f64 = data_storage::bits::to_mebibits(9437.184);
+		assert_approx_eq!(0.009, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -75,6 +117,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_to_gibibits_1() {
+		let result: f64 = data_storage::bits::to_gibibits(107374.182);
+		assert_approx_eq!(0.0001, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_gibibits_2() {
+		let result: f64 = data_storage::bits::to_gibibits(800900700.0);
+		assert_approx_eq!(0.745896901935, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_gibibits_3() {
+		let result: f64 = data_storage::bits::to_gibibits(96636.76416);
+		assert_approx_eq!(0.00009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_to_terabits_1() {
 		let result: f64 = data_storage::bits::to_terabits(987654321234.0);
 		assert_approx_eq!(0.987654321234, result, 0.01);
@@ -92,6 +155,90 @@ mod tests {
 	fn it_convert_knownbits_to_terabits_3() {
 		let result: f64 = data_storage::bits::to_terabits(999888777666555.0);
 		assert_approx_eq!(999.888777666555029, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_tebibits_1() {
+		let result: f64 = data_storage::bits::to_tebibits(989560465.0);
+		assert_approx_eq!(0.0009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_tebibits_2() {
+		let result: f64 = data_storage::bits::to_tebibits(199000990000.0);
+		assert_approx_eq!(0.180990346052567, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_tebibits_3() {
+		let result: f64 = data_storage::bits::to_tebibits(1352399302.0);
+		assert_approx_eq!(0.00123, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_petabits_1() {
+		let result: f64 = data_storage::bits::to_petabits(800900700600.0);
+		assert_approx_eq!(0.0008009007006, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_petabits_2() {
+		let result: f64 = data_storage::bits::to_petabits(123456789876543.0);
+		assert_approx_eq!(0.123456789876543002, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_petabits_3() {
+		let result: f64 = data_storage::bits::to_petabits(4219500000000000.0);
+		assert_approx_eq!(4.2195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibits_1() {
+		let result: f64 = data_storage::bits::to_pebibits(123456789800000.0);
+		assert_approx_eq!(0.109651656465814928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibits_2() {
+		let result: f64 = data_storage::bits::to_pebibits(900080007000600.0);
+		assert_approx_eq!(0.799431638221473451, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibits_3() {
+		let result: f64 = data_storage::bits::to_pebibits(908012345678890.0);
+		assert_approx_eq!(0.806476970253283243, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_bytes_1() {
+		let result: f64 = data_storage::bits::to_bytes(100.0);
+		assert_approx_eq!(12.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_bytes_2() {
+		let result: f64 = data_storage::bits::to_bytes(980.0);
+		assert_approx_eq!(122.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_bytes_3() {
+		let result: f64 = data_storage::bits::to_bytes(454.4);
+		assert_approx_eq!(56.8, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -117,6 +264,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_to_kibibytes_1() {
+		let result: f64 = data_storage::bits::to_kibibytes(100000.0);
+		assert_approx_eq!(12.207031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_kibibytes_2() {
+		let result: f64 = data_storage::bits::to_kibibytes(7372.8);
+		assert_approx_eq!(0.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_kibibytes_3() {
+		let result: f64 = data_storage::bits::to_kibibytes(700.0);
+		assert_approx_eq!(0.0854492, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_to_megabytes_1() {
 		let result: f64 = data_storage::bits::to_megabytes(123456.0);
 		assert_approx_eq!(0.015432, result, 0.01);
@@ -134,6 +302,27 @@ mod tests {
 	fn it_convert_knownbits_to_megabytes_3() {
 		let result: f64 = data_storage::bits::to_megabytes(999888777.0);
 		assert_approx_eq!(124.986097125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibytes_1() {
+		let result: f64 = data_storage::bits::to_mebibytes(800000.0);
+		assert_approx_eq!(0.0953674316, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibytes_2() {
+		let result: f64 = data_storage::bits::to_mebibytes(83886.08);
+		assert_approx_eq!(0.01, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_mebibytes_3() {
+		let result: f64 = data_storage::bits::to_mebibytes(123456.0);
+		assert_approx_eq!(0.0147171021, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -159,6 +348,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbits_to_gibibytes_1() {
+		let result: f64 = data_storage::bits::to_gibibytes(800900800.0);
+		assert_approx_eq!(0.0932371243834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_gibibytes_2() {
+		let result: f64 = data_storage::bits::to_gibibytes(42949673.0);
+		assert_approx_eq!(0.005, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_gibibytes_3() {
+		let result: f64 = data_storage::bits::to_gibibytes(201433966.2);
+		assert_approx_eq!(0.02345, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownbits_to_terabytes_1() {
 		let result: f64 = data_storage::bits::to_terabytes(999888777666.0);
 		assert_approx_eq!(0.12498609720825, result, 0.01);
@@ -180,44 +390,1388 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_kibibits_1() {
-		let result: f64 = data_storage::bits::to_kibibits(1800.0);
-		assert_approx_eq!(1.757813, result, 0.01);
+	fn it_convert_knownbits_to_tebibytes_1() {
+		let result: f64 = data_storage::bits::to_tebibytes(800999000000.0);
+		assert_approx_eq!(0.0910630433281767, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_kibibits_2() {
-		let result: f64 = data_storage::bits::to_kibibits(888.0);
-		assert_approx_eq!(0.867188, result, 0.01);
+	fn it_convert_knownbits_to_tebibytes_2() {
+		let result: f64 = data_storage::bits::to_tebibytes(1234567890800.0);
+		assert_approx_eq!(0.1403541194576974, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_kibibits_3() {
-		let result: f64 = data_storage::bits::to_kibibits(7687.0);
-		assert_approx_eq!(7.506836, result, 0.01);
+	fn it_convert_knownbits_to_tebibytes_3() {
+		let result: f64 = data_storage::bits::to_tebibytes(791648372.0);
+		assert_approx_eq!(0.00009, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_mebibits_1() {
-		let result: f64 = data_storage::bits::to_mebibits(999888.0);
-		assert_approx_eq!(0.953567505, result, 0.01);
+	fn it_convert_knownbits_to_petabytes_1() {
+		let result: f64 = data_storage::bits::to_petabytes(112233445566.0);
+		assert_approx_eq!(1.402918069575e-5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_mebibits_2() {
-		let result: f64 = data_storage::bits::to_mebibits(1234567.0);
-		assert_approx_eq!(1.17737484, result, 0.01);
+	fn it_convert_knownbits_to_petabytes_2() {
+		let result: f64 = data_storage::bits::to_petabytes(7849876480000.0);
+		assert_approx_eq!(0.00098123456, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownbits_to_mebibits_3() {
-		let result: f64 = data_storage::bits::to_mebibits(900800.0);
-		assert_approx_eq!(0.859069824, result, 0.01);
+	fn it_convert_knownbits_to_petabytes_3() {
+		let result: f64 = data_storage::bits::to_petabytes(123456789109876.0);
+		assert_approx_eq!(0.0154320986387344993, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibytes_1() {
+		let result: f64 = data_storage::bits::to_pebibytes(123456789109876.0);
+		assert_approx_eq!(0.013706456981607662, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibytes_2() {
+		let result: f64 = data_storage::bits::to_pebibytes(100000090000.0);
+		assert_approx_eq!(1.1102240238259e-5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbits_to_pebibytes_3() {
+		let result: f64 = data_storage::bits::to_pebibytes(810647932.9267);
+		assert_approx_eq!(0.00000009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_bits_1() {
+		let result: f64 = data_storage::bytes::to_bits(812.5);
+		assert_approx_eq!(6500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_bits_2() {
+		let result: f64 = data_storage::bytes::to_bits(123.4);
+		assert_approx_eq!(987.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_bits_3() {
+		let result: f64 = data_storage::bytes::to_bits(55.55);
+		assert_approx_eq!(444.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobits_1() {
+		let result: f64 = data_storage::bytes::to_kilobits(670.0);
+		assert_approx_eq!(5.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobits_2() {
+		let result: f64 = data_storage::bytes::to_kilobits(170.0);
+		assert_approx_eq!(1.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobits_3() {
+		let result: f64 = data_storage::bytes::to_kilobits(987.6);
+		assert_approx_eq!(7.9008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibits_1() {
+		let result: f64 = data_storage::bytes::to_kibibits(810.0);
+		assert_approx_eq!(6.328125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibits_2() {
+		let result: f64 = data_storage::bytes::to_kibibits(700.0);
+		assert_approx_eq!(5.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibits_3() {
+		let result: f64 = data_storage::bytes::to_kibibits(789.0);
+		assert_approx_eq!(6.1640625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabits_1() {
+		let result: f64 = data_storage::bytes::to_megabits(713000.0);
+		assert_approx_eq!(5.704, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabits_2() {
+		let result: f64 = data_storage::bytes::to_megabits(421950.0);
+		assert_approx_eq!(3.3756, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabits_3() {
+		let result: f64 = data_storage::bytes::to_megabits(450000.0);
+		assert_approx_eq!(3.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibits_1() {
+		let result: f64 = data_storage::bytes::to_mebibits(1.234e+6);
+		assert_approx_eq!(9.414672851563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibits_2() {
+		let result: f64 = data_storage::bytes::to_mebibits(555500.0);
+		assert_approx_eq!(4.238128662109, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibits_3() {
+		let result: f64 = data_storage::bytes::to_mebibits(1.1e+6);
+		assert_approx_eq!(8.392333984375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabits_1() {
+		let result: f64 = data_storage::bytes::to_gigabits(1.999e+8);
+		assert_approx_eq!(1.5992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabits_2() {
+		let result: f64 = data_storage::bytes::to_gigabits(7.13e+8);
+		assert_approx_eq!(5.704, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabits_3() {
+		let result: f64 = data_storage::bytes::to_gigabits(1.234e+9);
+		assert_approx_eq!(9.872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibits_1() {
+		let result: f64 = data_storage::bytes::to_gibibits(6.4e+8);
+		assert_approx_eq!(4.768371582031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibits_2() {
+		let result: f64 = data_storage::bytes::to_gibibits(3.66e+8);
+		assert_approx_eq!(2.726912498474, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibits_3() {
+		let result: f64 = data_storage::bytes::to_gibibits(2.5e+8);
+		assert_approx_eq!(1.862645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabits_1() {
+		let result: f64 = data_storage::bytes::to_terabits(5.08e+11);
+		assert_approx_eq!(4.064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabits_2() {
+		let result: f64 = data_storage::bytes::to_terabits(7.13e+11);
+		assert_approx_eq!(5.704, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabits_3() {
+		let result: f64 = data_storage::bytes::to_terabits(8.1e+11);
+		assert_approx_eq!(6.48, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibits_1() {
+		let result: f64 = data_storage::bytes::to_tebibits(1.234e+12);
+		assert_approx_eq!(8.978531695902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibits_2() {
+		let result: f64 = data_storage::bytes::to_tebibits(1.5e+11);
+		assert_approx_eq!(1.091393642128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibits_3() {
+		let result: f64 = data_storage::bytes::to_tebibits(1.999e+11);
+		assert_approx_eq!(1.454463927075, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabits_1() {
+		let result: f64 = data_storage::bytes::to_petabits(5.555e+14);
+		assert_approx_eq!(4.444, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabits_2() {
+		let result: f64 = data_storage::bytes::to_petabits(1.1e+15);
+		assert_approx_eq!(8.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabits_3() {
+		let result: f64 = data_storage::bytes::to_petabits(1.234e+15);
+		assert_approx_eq!(9.872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibits_1() {
+		let result: f64 = data_storage::bytes::to_pebibits(1.234e+15);
+		assert_approx_eq!(8.76809735928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibits_2() {
+		let result: f64 = data_storage::bytes::to_pebibits(1.999e+14);
+		assert_approx_eq!(1.420374928784, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibits_3() {
+		let result: f64 = data_storage::bytes::to_pebibits(3.3e+14);
+		assert_approx_eq!(2.344791028008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobytes_1() {
+		let result: f64 = data_storage::bytes::to_kilobytes(1999.0);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobytes_2() {
+		let result: f64 = data_storage::bytes::to_kilobytes(1500.0);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kilobytes_3() {
+		let result: f64 = data_storage::bytes::to_kilobytes(6400.0);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibytes_1() {
+		let result: f64 = data_storage::bytes::to_kibibytes(8125.0);
+		assert_approx_eq!(7.9345703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibytes_2() {
+		let result: f64 = data_storage::bytes::to_kibibytes(1700.0);
+		assert_approx_eq!(1.66015625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_kibibytes_3() {
+		let result: f64 = data_storage::bytes::to_kibibytes(6400.0);
+		assert_approx_eq!(6.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabytes_1() {
+		let result: f64 = data_storage::bytes::to_megabytes(8.125e+6);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabytes_2() {
+		let result: f64 = data_storage::bytes::to_megabytes(7.0e+6);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_megabytes_3() {
+		let result: f64 = data_storage::bytes::to_megabytes(5.555e+6);
+		assert_approx_eq!(5.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibytes_1() {
+		let result: f64 = data_storage::bytes::to_mebibytes(9.876e+6);
+		assert_approx_eq!(9.418487548828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibytes_2() {
+		let result: f64 = data_storage::bytes::to_mebibytes(6.4e+6);
+		assert_approx_eq!(6.103515625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_mebibytes_3() {
+		let result: f64 = data_storage::bytes::to_mebibytes(3.3e+6);
+		assert_approx_eq!(3.147125244141, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabytes_1() {
+		let result: f64 = data_storage::bytes::to_gigabytes(1.999e+9);
+		assert_approx_eq!(1.999, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabytes_2() {
+		let result: f64 = data_storage::bytes::to_gigabytes(2.5e+9);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gigabytes_3() {
+		let result: f64 = data_storage::bytes::to_gigabytes(4.5e+9);
+		assert_approx_eq!(4.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibytes_1() {
+		let result: f64 = data_storage::bytes::to_gibibytes(7.89e+9);
+		assert_approx_eq!(7.348135113716, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibytes_2() {
+		let result: f64 = data_storage::bytes::to_gibibytes(1.5e+9);
+		assert_approx_eq!(1.396983861923, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_gibibytes_3() {
+		let result: f64 = data_storage::bytes::to_gibibytes(1.234e+9);
+		assert_approx_eq!(1.149252057076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabytes_1() {
+		let result: f64 = data_storage::bytes::to_terabytes(3.3e+12);
+		assert_approx_eq!(3.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabytes_2() {
+		let result: f64 = data_storage::bytes::to_terabytes(5.08e+12);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_terabytes_3() {
+		let result: f64 = data_storage::bytes::to_terabytes(1.5e+12);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibytes_1() {
+		let result: f64 = data_storage::bytes::to_tebibytes(6.7e+12);
+		assert_approx_eq!(6.093614501879, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibytes_2() {
+		let result: f64 = data_storage::bytes::to_tebibytes(9.09e+12);
+		assert_approx_eq!(8.267306839116, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_tebibytes_3() {
+		let result: f64 = data_storage::bytes::to_tebibytes(3.3e+12);
+		assert_approx_eq!(3.001332515851, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabytes_1() {
+		let result: f64 = data_storage::bytes::to_petabytes(5.555e+15);
+		assert_approx_eq!(5.555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabytes_2() {
+		let result: f64 = data_storage::bytes::to_petabytes(9.876e+15);
+		assert_approx_eq!(9.876, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_petabytes_3() {
+		let result: f64 = data_storage::bytes::to_petabytes(1.7e+15);
+		assert_approx_eq!(1.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibytes_1() {
+		let result: f64 = data_storage::bytes::to_pebibytes(6.4e+15);
+		assert_approx_eq!(5.684341886081, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibytes_2() {
+		let result: f64 = data_storage::bytes::to_pebibytes(8.1e+15);
+		assert_approx_eq!(7.194245199571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbytes_to_pebibytes_3() {
+		let result: f64 = data_storage::bytes::to_pebibytes(1.5e+15);
+		assert_approx_eq!(1.33226762955, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bits_1() {
+		let result: f64 = data_storage::gibibits::to_bits(0.0001);
+		assert_approx_eq!(107374.182, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bits_2() {
+		let result: f64 = data_storage::gibibits::to_bits(0.838936027139);
+		assert_approx_eq!(900800700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bits_3() {
+		let result: f64 = data_storage::gibibits::to_bits(0.00033);
+		assert_approx_eq!(354334.80192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobits_1() {
+		let result: f64 = data_storage::gibibits::to_kilobits(0.08381912485);
+		assert_approx_eq!(90000.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobits_2() {
+		let result: f64 = data_storage::gibibits::to_kilobits(0.366);
+		assert_approx_eq!(392989.507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobits_3() {
+		let result: f64 = data_storage::gibibits::to_kilobits(0.12);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibits_1() {
+		let result: f64 = data_storage::gibibits::to_kibibits(0.07);
+		assert_approx_eq!(73400.32, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibits_2() {
+		let result: f64 = data_storage::gibibits::to_kibibits(0.25);
+		assert_approx_eq!(262144.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibits_3() {
+		let result: f64 = data_storage::gibibits::to_kibibits(0.333);
+		assert_approx_eq!(349175.808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabits_1() {
+		let result: f64 = data_storage::gibibits::to_megabits(0.7);
+		assert_approx_eq!(751.619, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabits_2() {
+		let result: f64 = data_storage::gibibits::to_megabits(0.09);
+		assert_approx_eq!(96.63676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabits_3() {
+		let result: f64 = data_storage::gibibits::to_megabits(6.7);
+		assert_approx_eq!(7194.0702208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibits_1() {
+		let result: f64 = data_storage::gibibits::to_mebibits(0.1);
+		assert_approx_eq!(102.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibits_2() {
+		let result: f64 = data_storage::gibibits::to_mebibits(2.9);
+		assert_approx_eq!(2969.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibits_3() {
+		let result: f64 = data_storage::gibibits::to_mebibits(17.1);
+		assert_approx_eq!(17510.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabits_1() {
+		let result: f64 = data_storage::gibibits::to_gigabits(17.1);
+		assert_approx_eq!(18.36099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabits_2() {
+		let result: f64 = data_storage::gibibits::to_gigabits(1.2);
+		assert_approx_eq!(1.28849, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabits_3() {
+		let result: f64 = data_storage::gibibits::to_gigabits(10.0);
+		assert_approx_eq!(10.7374, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabits_1() {
+		let result: f64 = data_storage::gibibits::to_terabits(900.0);
+		assert_approx_eq!(0.966368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabits_2() {
+		let result: f64 = data_storage::gibibits::to_terabits(7357.45);
+		assert_approx_eq!(7.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabits_3() {
+		let result: f64 = data_storage::gibibits::to_terabits(80.9);
+		assert_approx_eq!(0.08686571, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibits_1() {
+		let result: f64 = data_storage::gibibits::to_tebibits(80.0);
+		assert_approx_eq!(0.078125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibits_2() {
+		let result: f64 = data_storage::gibibits::to_tebibits(100900.0);
+		assert_approx_eq!(98.5351563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibits_3() {
+		let result: f64 = data_storage::gibibits::to_tebibits(34304.0);
+		assert_approx_eq!(33.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabits_1() {
+		let result: f64 = data_storage::gibibits::to_petabits(34304.0);
+		assert_approx_eq!(0.03683364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabits_2() {
+		let result: f64 = data_storage::gibibits::to_petabits(20000.1);
+		assert_approx_eq!(0.02147494385, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabits_3() {
+		let result: f64 = data_storage::gibibits::to_petabits(745058.0);
+		assert_approx_eq!(0.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibits_1() {
+		let result: f64 = data_storage::gibibits::to_pebibits(745058.0);
+		assert_approx_eq!(0.710542679, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibits_2() {
+		let result: f64 = data_storage::gibibits::to_pebibits(2.202e+6);
+		assert_approx_eq!(2.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibits_3() {
+		let result: f64 = data_storage::gibibits::to_pebibits(134900.0);
+		assert_approx_eq!(0.128650665, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bytes_1() {
+		let result: f64 = data_storage::gibibits::to_bytes(0.812790609896);
+		assert_approx_eq!(109090909.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bytes_2() {
+		let result: f64 = data_storage::gibibits::to_bytes(0.06705522537);
+		assert_approx_eq!(9000000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_bytes_3() {
+		let result: f64 = data_storage::gibibits::to_bytes(0.00081);
+		assert_approx_eq!(108716.35968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobytes_1() {
+		let result: f64 = data_storage::gibibits::to_kilobytes(0.789);
+		assert_approx_eq!(105897.787392, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobytes_2() {
+		let result: f64 = data_storage::gibibits::to_kilobytes(4.2195);
+		assert_approx_eq!(566331.703296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kilobytes_3() {
+		let result: f64 = data_storage::gibibits::to_kilobytes(1.7);
+		assert_approx_eq!(228170.1376, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibytes_1() {
+		let result: f64 = data_storage::gibibits::to_kibibytes(0.76981277466);
+		assert_approx_eq!(100900.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibytes_2() {
+		let result: f64 = data_storage::gibibits::to_kibibytes(0.5);
+		assert_approx_eq!(65536.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_kibibytes_3() {
+		let result: f64 = data_storage::gibibits::to_kibibytes(1.5);
+		assert_approx_eq!(196608.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabytes_1() {
+		let result: f64 = data_storage::gibibits::to_megabytes(0.5);
+		assert_approx_eq!(67.1089, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabytes_2() {
+		let result: f64 = data_storage::gibibits::to_megabytes(2.9);
+		assert_approx_eq!(389.231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_megabytes_3() {
+		let result: f64 = data_storage::gibibits::to_megabytes(0.09611249);
+		assert_approx_eq!(12.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibytes_1() {
+		let result: f64 = data_storage::gibibits::to_mebibytes(6.7);
+		assert_approx_eq!(857.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibytes_2() {
+		let result: f64 = data_storage::gibibits::to_mebibytes(90.9);
+		assert_approx_eq!(11635.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_mebibytes_3() {
+		let result: f64 = data_storage::gibibits::to_mebibytes(98.76);
+		assert_approx_eq!(12641.28, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabytes_1() {
+		let result: f64 = data_storage::gibibits::to_gigabytes(17.0);
+		assert_approx_eq!(2.281701376, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabytes_2() {
+		let result: f64 = data_storage::gibibits::to_gigabytes(42.195);
+		assert_approx_eq!(5.66331703296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gigabytes_3() {
+		let result: f64 = data_storage::gibibits::to_gigabytes(25.0);
+		assert_approx_eq!(3.3554432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gibibytes_1() {
+		let result: f64 = data_storage::gibibits::to_gibibytes(90.9);
+		assert_approx_eq!(11.3625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gibibytes_2() {
+		let result: f64 = data_storage::gibibits::to_gibibytes(42.195);
+		assert_approx_eq!(5.274375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_gibibytes_3() {
+		let result: f64 = data_storage::gibibits::to_gibibytes(98.76);
+		assert_approx_eq!(12.345, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabytes_1() {
+		let result: f64 = data_storage::gibibits::to_terabytes(33000.0);
+		assert_approx_eq!(4.429185024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabytes_2() {
+		let result: f64 = data_storage::gibibits::to_terabytes(15000.0);
+		assert_approx_eq!(2.01326592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_terabytes_3() {
+		let result: f64 = data_storage::gibibits::to_terabytes(11000.0);
+		assert_approx_eq!(1.476395008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibytes_1() {
+		let result: f64 = data_storage::gibibits::to_tebibytes(71300.0);
+		assert_approx_eq!(8.70361328125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibytes_2() {
+		let result: f64 = data_storage::gibibits::to_tebibytes(19990.0);
+		assert_approx_eq!(2.440185546875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_tebibytes_3() {
+		let result: f64 = data_storage::gibibits::to_tebibytes(81250.0);
+		assert_approx_eq!(9.918212890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabytes_1() {
+		let result: f64 = data_storage::gibibits::to_petabytes(2.5e+7);
+		assert_approx_eq!(3.3554432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabytes_2() {
+		let result: f64 = data_storage::gibibits::to_petabytes(7.0e+7);
+		assert_approx_eq!(9.39524096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_petabytes_3() {
+		let result: f64 = data_storage::gibibits::to_petabytes(1.2e+7);
+		assert_approx_eq!(1.610612736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibytes_1() {
+		let result: f64 = data_storage::gibibits::to_pebibytes(6.4e+7);
+		assert_approx_eq!(7.62939453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibytes_2() {
+		let result: f64 = data_storage::gibibits::to_pebibytes(7.13e+7);
+		assert_approx_eq!(8.499622344971, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibits_to_pebibytes_3() {
+		let result: f64 = data_storage::gibibits::to_pebibytes(42195000.0);
+		assert_approx_eq!(5.030035972595, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bits_1() {
+		let result: f64 = data_storage::gibibytes::to_bits(0.0000789);
+		assert_approx_eq!(677745.8393088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bits_2() {
+		let result: f64 = data_storage::gibibytes::to_bits(0.000042195);
+		assert_approx_eq!(362452.2901094, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bits_3() {
+		let result: f64 = data_storage::gibibytes::to_bits(0.000012);
+		assert_approx_eq!(103079.215104, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobits_1() {
+		let result: f64 = data_storage::gibibytes::to_kilobits(0.067);
+		assert_approx_eq!(575525.617664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobits_2() {
+		let result: f64 = data_storage::gibibytes::to_kilobits(0.0508);
+		assert_approx_eq!(436368.6772736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobits_3() {
+		let result: f64 = data_storage::gibibytes::to_kilobits(0.017);
+		assert_approx_eq!(146028.888064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibits_1() {
+		let result: f64 = data_storage::gibibytes::to_kibibits(0.01999);
+		assert_approx_eq!(167688.27392, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibits_2() {
+		let result: f64 = data_storage::gibibytes::to_kibibits(0.01234);
+		assert_approx_eq!(103515.42272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibits_3() {
+		let result: f64 = data_storage::gibibytes::to_kibibits(0.08125);
+		assert_approx_eq!(681574.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabits_1() {
+		let result: f64 = data_storage::gibibytes::to_megabits(0.7);
+		assert_approx_eq!(6012.9542144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabits_2() {
+		let result: f64 = data_storage::gibibytes::to_megabits(36.6);
+		assert_approx_eq!(314391.6060672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabits_3() {
+		let result: f64 = data_storage::gibibytes::to_megabits(55.55);
+		assert_approx_eq!(477170.8665856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibits_1() {
+		let result: f64 = data_storage::gibibytes::to_mebibits(7.89);
+		assert_approx_eq!(64634.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibits_2() {
+		let result: f64 = data_storage::gibibytes::to_mebibits(3.3);
+		assert_approx_eq!(27033.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibits_3() {
+		let result: f64 = data_storage::gibibytes::to_mebibits(55.55);
+		assert_approx_eq!(455065.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabits_1() {
+		let result: f64 = data_storage::gibibytes::to_gigabits(2.5);
+		assert_approx_eq!(21.47483648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabits_2() {
+		let result: f64 = data_storage::gibibytes::to_gigabits(812.5);
+		assert_approx_eq!(6979.321856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabits_3() {
+		let result: f64 = data_storage::gibibytes::to_gigabits(8.1);
+		assert_approx_eq!(69.5784701952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gibibits_1() {
+		let result: f64 = data_storage::gibibytes::to_gibibits(123.4);
+		assert_approx_eq!(987.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gibibits_2() {
+		let result: f64 = data_storage::gibibytes::to_gibibits(4.5);
+		assert_approx_eq!(36.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gibibits_3() {
+		let result: f64 = data_storage::gibibytes::to_gibibits(0.7);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabits_1() {
+		let result: f64 = data_storage::gibibytes::to_terabits(508.0);
+		assert_approx_eq!(4.363686772736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabits_2() {
+		let result: f64 = data_storage::gibibytes::to_terabits(700.0);
+		assert_approx_eq!(6.0129542144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabits_3() {
+		let result: f64 = data_storage::gibibytes::to_terabits(789.0);
+		assert_approx_eq!(6.777458393088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibits_1() {
+		let result: f64 = data_storage::gibibytes::to_tebibits(1200.0);
+		assert_approx_eq!(9.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibits_2() {
+		let result: f64 = data_storage::gibibytes::to_tebibits(713.0);
+		assert_approx_eq!(5.5703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibits_3() {
+		let result: f64 = data_storage::gibibytes::to_tebibits(150.0);
+		assert_approx_eq!(1.171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabits_1() {
+		let result: f64 = data_storage::gibibytes::to_petabits(555500.0);
+		assert_approx_eq!(4.771708665856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabits_2() {
+		let result: f64 = data_storage::gibibytes::to_petabits(909000.0);
+		assert_approx_eq!(7.808250544128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabits_3() {
+		let result: f64 = data_storage::gibibytes::to_petabits(812500.0);
+		assert_approx_eq!(6.979321856, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibits_1() {
+		let result: f64 = data_storage::gibibytes::to_pebibits(508000.0);
+		assert_approx_eq!(3.875732421875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibits_2() {
+		let result: f64 = data_storage::gibibytes::to_pebibits(909000.0);
+		assert_approx_eq!(6.935119628906, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibits_3() {
+		let result: f64 = data_storage::gibibytes::to_pebibits(1.1e+6);
+		assert_approx_eq!(8.392333984375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bytes_1() {
+		let result: f64 = data_storage::gibibytes::to_bytes(0.000713);
+		assert_approx_eq!(765577.920512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bytes_2() {
+		let result: f64 = data_storage::gibibytes::to_bytes(0.00025);
+		assert_approx_eq!(268435.456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_bytes_3() {
+		let result: f64 = data_storage::gibibytes::to_bytes(0.00015);
+		assert_approx_eq!(161061.2736, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobytes_1() {
+		let result: f64 = data_storage::gibibytes::to_kilobytes(0.81);
+		assert_approx_eq!(869730.87744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobytes_2() {
+		let result: f64 = data_storage::gibibytes::to_kilobytes(0.1999);
+		assert_approx_eq!(214640.9906176, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kilobytes_3() {
+		let result: f64 = data_storage::gibibytes::to_kilobytes(0.909);
+		assert_approx_eq!(976031.318016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibytes_1() {
+		let result: f64 = data_storage::gibibytes::to_kibibytes(0.17);
+		assert_approx_eq!(178257.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibytes_2() {
+		let result: f64 = data_storage::gibibytes::to_kibibytes(0.25);
+		assert_approx_eq!(262144.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_kibibytes_3() {
+		let result: f64 = data_storage::gibibytes::to_kibibytes(0.09876);
+		assert_approx_eq!(103557.36576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabytes_1() {
+		let result: f64 = data_storage::gibibytes::to_megabytes(19.99);
+		assert_approx_eq!(21464.09906176, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabytes_2() {
+		let result: f64 = data_storage::gibibytes::to_megabytes(3.3);
+		assert_approx_eq!(3543.3480192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_megabytes_3() {
+		let result: f64 = data_storage::gibibytes::to_megabytes(42.195);
+		assert_approx_eq!(45306.53626368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibytes_1() {
+		let result: f64 = data_storage::gibibytes::to_mebibytes(6.7);
+		assert_approx_eq!(6860.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibytes_2() {
+		let result: f64 = data_storage::gibibytes::to_mebibytes(8.1);
+		assert_approx_eq!(8294.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_mebibytes_3() {
+		let result: f64 = data_storage::gibibytes::to_mebibytes(17.0);
+		assert_approx_eq!(17408.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabytes_1() {
+		let result: f64 = data_storage::gibibytes::to_gigabytes(1.1);
+		assert_approx_eq!(1.1811160064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabytes_2() {
+		let result: f64 = data_storage::gibibytes::to_gigabytes(17.0);
+		assert_approx_eq!(18.253611008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_gigabytes_3() {
+		let result: f64 = data_storage::gibibytes::to_gigabytes(19.99);
+		assert_approx_eq!(21.46409906176, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabytes_1() {
+		let result: f64 = data_storage::gibibytes::to_terabytes(3660.0);
+		assert_approx_eq!(3.92989507584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabytes_2() {
+		let result: f64 = data_storage::gibibytes::to_terabytes(9090.0);
+		assert_approx_eq!(9.76031318016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_terabytes_3() {
+		let result: f64 = data_storage::gibibytes::to_terabytes(4500.0);
+		assert_approx_eq!(4.831838208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibytes_1() {
+		let result: f64 = data_storage::gibibytes::to_tebibytes(9876.0);
+		assert_approx_eq!(9.64453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibytes_2() {
+		let result: f64 = data_storage::gibibytes::to_tebibytes(6400.0);
+		assert_approx_eq!(6.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_tebibytes_3() {
+		let result: f64 = data_storage::gibibytes::to_tebibytes(1999.0);
+		assert_approx_eq!(1.9521484375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabytes_1() {
+		let result: f64 = data_storage::gibibytes::to_petabytes(9.09e+6);
+		assert_approx_eq!(9.76031318016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabytes_2() {
+		let result: f64 = data_storage::gibibytes::to_petabytes(6.7e+6);
+		assert_approx_eq!(7.1940702208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_petabytes_3() {
+		let result: f64 = data_storage::gibibytes::to_petabytes(2.5e+6);
+		assert_approx_eq!(2.68435456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibytes_1() {
+		let result: f64 = data_storage::gibibytes::to_pebibytes(6.7e+6);
+		assert_approx_eq!(6.389617919922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibytes_2() {
+		let result: f64 = data_storage::gibibytes::to_pebibytes(1.7e+6);
+		assert_approx_eq!(1.621246337891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngibibytes_to_pebibytes_3() {
+		let result: f64 = data_storage::gibibytes::to_pebibytes(8.1e+6);
+		assert_approx_eq!(7.724761962891, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -264,6 +1818,34 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngigabits_to_kibibits_1() {
+		let result: f64 = data_storage::gigabits::to_kibibits(0.1026048);
+		assert_approx_eq!(100200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibits_2() {
+		let result: f64 = data_storage::gigabits::to_kibibits(0.8);
+		assert_approx_eq!(781250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibits_3() {
+		let result: f64 = data_storage::gigabits::to_kibibits(0.012);
+		assert_approx_eq!(11718.75, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibits_4() {
+		let result: f64 = data_storage::gigabits::to_kibibits(0.002);
+		assert_approx_eq!(1953.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngigabits_to_megabits_1() {
 		let result: f64 = data_storage::gigabits::to_megabits(6.1);
 		assert_approx_eq!(6100.0, result, 0.01);
@@ -281,132 +1863,6 @@ mod tests {
 	fn it_convert_knowngigabits_to_megabits_3() {
 		let result: f64 = data_storage::gigabits::to_megabits(1.2e-3);
 		assert_approx_eq!(1.2, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabits_1() {
-		let result: f64 = data_storage::gigabits::to_terabits(1200.0);
-		assert_approx_eq!(1.2, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabits_2() {
-		let result: f64 = data_storage::gigabits::to_terabits(90012.0);
-		assert_approx_eq!(90.012, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabits_3() {
-		let result: f64 = data_storage::gigabits::to_terabits(8000.0);
-		assert_approx_eq!(8.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kilobytes_1() {
-		let result: f64 = data_storage::gigabits::to_kilobytes(1.2);
-		assert_approx_eq!(150000.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kilobytes_2() {
-		let result: f64 = data_storage::gigabits::to_kilobytes(0.9);
-		assert_approx_eq!(112500.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kilobytes_3() {
-		let result: f64 = data_storage::gigabits::to_kilobytes(0.001);
-		assert_approx_eq!(125.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_megabytes_1() {
-		let result: f64 = data_storage::gigabits::to_megabytes(0.9);
-		assert_approx_eq!(112.5, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_megabytes_2() {
-		let result: f64 = data_storage::gigabits::to_megabytes(1.2);
-		assert_approx_eq!(150.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_megabytes_3() {
-		let result: f64 = data_storage::gigabits::to_megabytes(80.1);
-		assert_approx_eq!(10012.5, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_gigabytes_1() {
-		let result: f64 = data_storage::gigabits::to_gigabytes(99.0);
-		assert_approx_eq!(12.375, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_gigabytes_2() {
-		let result: f64 = data_storage::gigabits::to_gigabytes(123.123);
-		assert_approx_eq!(15.390375, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_gigabytes_3() {
-		let result: f64 = data_storage::gigabits::to_gigabytes(8000.9);
-		assert_approx_eq!(1000.1125, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabytes_1() {
-		let result: f64 = data_storage::gigabits::to_terabytes(9000.0);
-		assert_approx_eq!(1.125, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabytes_2() {
-		let result: f64 = data_storage::gigabits::to_terabytes(1234567.0);
-		assert_approx_eq!(154.320875, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_terabytes_3() {
-		let result: f64 = data_storage::gigabits::to_terabytes(613.0);
-		assert_approx_eq!(0.076625, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kibibits_1() {
-		let result: f64 = data_storage::gigabits::to_kibibits(0.8);
-		assert_approx_eq!(781250.0, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kibibits_2() {
-		let result: f64 = data_storage::gigabits::to_kibibits(0.012);
-		assert_approx_eq!(11718.75, result, 0.01);
-	}
-
-	/// Need to convert to parameterized tests
-	#[test]
-	fn it_convert_knowngigabits_to_kibibits_3() {
-		let result: f64 = data_storage::gigabits::to_kibibits(0.002);
-		assert_approx_eq!(1953.125, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -432,6 +1888,342 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngigabits_to_gibibits_1() {
+		let result: f64 = data_storage::gigabits::to_gibibits(4.5);
+		assert_approx_eq!(4.19095158577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gibibits_2() {
+		let result: f64 = data_storage::gigabits::to_gibibits(98.76);
+		assert_approx_eq!(91.97741746902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gibibits_3() {
+		let result: f64 = data_storage::gigabits::to_gibibits(333.0);
+		assert_approx_eq!(310.130417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabits_1() {
+		let result: f64 = data_storage::gigabits::to_terabits(1200.0);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabits_2() {
+		let result: f64 = data_storage::gigabits::to_terabits(90012.0);
+		assert_approx_eq!(90.012, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabits_3() {
+		let result: f64 = data_storage::gigabits::to_terabits(8000.0);
+		assert_approx_eq!(8.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibits_1() {
+		let result: f64 = data_storage::gigabits::to_tebibits(600.5);
+		assert_approx_eq!(0.54615157, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibits_2() {
+		let result: f64 = data_storage::gigabits::to_tebibits(1319.41);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibits_3() {
+		let result: f64 = data_storage::gigabits::to_tebibits(900.0);
+		assert_approx_eq!(0.818545, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabits_1() {
+		let result: f64 = data_storage::gigabits::to_petabits(90000.0);
+		assert_approx_eq!(0.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabits_2() {
+		let result: f64 = data_storage::gigabits::to_petabits(1234567.0);
+		assert_approx_eq!(1.234567, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabits_3() {
+		let result: f64 = data_storage::gigabits::to_petabits(2.4e+6);
+		assert_approx_eq!(2.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibits_1() {
+		let result: f64 = data_storage::gigabits::to_pebibits(4000099.0);
+		assert_approx_eq!(3.552801608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibits_2() {
+		let result: f64 = data_storage::gigabits::to_pebibits(123456.0);
+		assert_approx_eq!(0.109650955, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibits_3() {
+		let result: f64 = data_storage::gigabits::to_pebibits(1.7e+6);
+		assert_approx_eq!(1.50990331349, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_bytes_1() {
+		let result: f64 = data_storage::gigabits::to_bytes(1.44e-8);
+		assert_approx_eq!(1.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_bytes_2() {
+		let result: f64 = data_storage::gigabits::to_bytes(0.98765);
+		assert_approx_eq!(123456250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_bytes_3() {
+		let result: f64 = data_storage::gigabits::to_bytes(11.1);
+		assert_approx_eq!(1.3875e+9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kilobytes_1() {
+		let result: f64 = data_storage::gigabits::to_kilobytes(1.2);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kilobytes_2() {
+		let result: f64 = data_storage::gigabits::to_kilobytes(0.9);
+		assert_approx_eq!(112500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kilobytes_3() {
+		let result: f64 = data_storage::gigabits::to_kilobytes(0.001);
+		assert_approx_eq!(125.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibytes_1() {
+		let result: f64 = data_storage::gigabits::to_kibibytes(2.5);
+		assert_approx_eq!(305175.78125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibytes_2() {
+		let result: f64 = data_storage::gigabits::to_kibibytes(3.66);
+		assert_approx_eq!(446777.34375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_kibibytes_3() {
+		let result: f64 = data_storage::gigabits::to_kibibytes(6.4);
+		assert_approx_eq!(781250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_megabytes_1() {
+		let result: f64 = data_storage::gigabits::to_megabytes(0.9);
+		assert_approx_eq!(112.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_megabytes_2() {
+		let result: f64 = data_storage::gigabits::to_megabytes(1.2);
+		assert_approx_eq!(150.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_megabytes_3() {
+		let result: f64 = data_storage::gigabits::to_megabytes(80.1);
+		assert_approx_eq!(10012.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_mebibytes_1() {
+		let result: f64 = data_storage::gigabits::to_mebibytes(0.0562037);
+		assert_approx_eq!(6.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_mebibytes_2() {
+		let result: f64 = data_storage::gigabits::to_mebibytes(2.3);
+		assert_approx_eq!(274.181, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_mebibytes_3() {
+		let result: f64 = data_storage::gigabits::to_mebibytes(14.8);
+		assert_approx_eq!(1764.297, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gigabytes_1() {
+		let result: f64 = data_storage::gigabits::to_gigabytes(99.0);
+		assert_approx_eq!(12.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gigabytes_2() {
+		let result: f64 = data_storage::gigabits::to_gigabytes(123.123);
+		assert_approx_eq!(15.390375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gigabytes_3() {
+		let result: f64 = data_storage::gigabits::to_gigabytes(8000.9);
+		assert_approx_eq!(1000.1125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gibibytes_1() {
+		let result: f64 = data_storage::gigabits::to_gibibytes(56.9);
+		assert_approx_eq!(6.624032, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gibibytes_2() {
+		let result: f64 = data_storage::gigabits::to_gibibytes(123.0);
+		assert_approx_eq!(14.3191, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_gibibytes_3() {
+		let result: f64 = data_storage::gigabits::to_gibibytes(7730.94);
+		assert_approx_eq!(900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabytes_1() {
+		let result: f64 = data_storage::gigabits::to_terabytes(9000.0);
+		assert_approx_eq!(1.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabytes_2() {
+		let result: f64 = data_storage::gigabits::to_terabytes(1234567.0);
+		assert_approx_eq!(154.320875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_terabytes_3() {
+		let result: f64 = data_storage::gigabits::to_terabytes(613.0);
+		assert_approx_eq!(0.076625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibytes_1() {
+		let result: f64 = data_storage::gigabits::to_tebibytes(7730.0);
+		assert_approx_eq!(0.8787993, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibytes_2() {
+		let result: f64 = data_storage::gigabits::to_tebibytes(800.0);
+		assert_approx_eq!(0.0909495, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_tebibytes_3() {
+		let result: f64 = data_storage::gigabits::to_tebibytes(10555.3);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabytes_1() {
+		let result: f64 = data_storage::gigabits::to_petabytes(1.6e+6);
+		assert_approx_eq!(0.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabytes_2() {
+		let result: f64 = data_storage::gigabits::to_petabytes(480909.5);
+		assert_approx_eq!(0.0601136875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_petabytes_3() {
+		let result: f64 = data_storage::gigabits::to_petabytes(900890.0);
+		assert_approx_eq!(0.11261125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibytes_1() {
+		let result: f64 = data_storage::gigabits::to_pebibytes(900890.0);
+		assert_approx_eq!(0.100018882, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibytes_2() {
+		let result: f64 = data_storage::gigabits::to_pebibytes(100200300.0);
+		assert_approx_eq!(11.1244680134, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabits_to_pebibytes_3() {
+		let result: f64 = data_storage::gigabits::to_pebibytes(810648.0);
+		assert_approx_eq!(0.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngigabytes_to_bits_1() {
 		let result: f64 = data_storage::gigabytes::to_bits(0.004);
 		assert_approx_eq!(32000000.0, result, 0.01);
@@ -447,7 +2239,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowngigabytes_to_bits_3() {
-		let result: f64 = data_storage::gigabytes::to_bits(3e-9);
+		let result: f64 = data_storage::gigabytes::to_bits(3.0e-9);
 		assert_approx_eq!(24.0, result, 0.01);
 	}
 
@@ -474,6 +2266,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngigabytes_to_kibibits_1() {
+		let result: f64 = data_storage::gigabytes::to_kibibits(0.05);
+		assert_approx_eq!(390625.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_kibibits_2() {
+		let result: f64 = data_storage::gigabytes::to_kibibits(0.008);
+		assert_approx_eq!(62500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_kibibits_3() {
+		let result: f64 = data_storage::gigabytes::to_kibibits(0.00123);
+		assert_approx_eq!(9609.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngigabytes_to_megabits_1() {
 		let result: f64 = data_storage::gigabytes::to_megabits(0.0078);
 		assert_approx_eq!(62.4, result, 0.01);
@@ -491,6 +2304,27 @@ mod tests {
 	fn it_convert_knowngigabytes_to_megabits_3() {
 		let result: f64 = data_storage::gigabytes::to_megabits(0.001234);
 		assert_approx_eq!(9.872, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibits_1() {
+		let result: f64 = data_storage::gigabytes::to_mebibits(0.009);
+		assert_approx_eq!(68.66451, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibits_2() {
+		let result: f64 = data_storage::gigabytes::to_mebibits(15.0);
+		assert_approx_eq!(114440.9179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibits_3() {
+		let result: f64 = data_storage::gigabytes::to_mebibits(5.08);
+		assert_approx_eq!(38757.32421875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -516,6 +2350,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngigabytes_to_gibibits_1() {
+		let result: f64 = data_storage::gigabytes::to_gibibits(3.3);
+		assert_approx_eq!(24.58691596985, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_gibibits_2() {
+		let result: f64 = data_storage::gigabytes::to_gibibits(5.08);
+		assert_approx_eq!(37.84894943237, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_gibibits_3() {
+		let result: f64 = data_storage::gigabytes::to_gibibits(7.89);
+		assert_approx_eq!(58.78508090973, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngigabytes_to_terabits_1() {
 		let result: f64 = data_storage::gigabytes::to_terabits(70.0);
 		assert_approx_eq!(0.56, result, 0.01);
@@ -533,6 +2388,90 @@ mod tests {
 	fn it_convert_knowngigabytes_to_terabits_3() {
 		let result: f64 = data_storage::gigabytes::to_terabits(768123.9);
 		assert_approx_eq!(6144.9912, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_tebibits_1() {
+		let result: f64 = data_storage::gigabytes::to_tebibits(713.0);
+		assert_approx_eq!(5.187757778913, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_tebibits_2() {
+		let result: f64 = data_storage::gigabytes::to_tebibits(909.0);
+		assert_approx_eq!(6.613845471293, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_tebibits_3() {
+		let result: f64 = data_storage::gigabytes::to_tebibits(1200.0);
+		assert_approx_eq!(8.73114913702, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_petabits_1() {
+		let result: f64 = data_storage::gigabytes::to_petabits(250000.0);
+		assert_approx_eq!(2.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_petabits_2() {
+		let result: f64 = data_storage::gigabytes::to_petabits(366000.0);
+		assert_approx_eq!(2.928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_petabits_3() {
+		let result: f64 = data_storage::gigabytes::to_petabits(421950.0);
+		assert_approx_eq!(3.3756, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibits_1() {
+		let result: f64 = data_storage::gigabytes::to_pebibits(713000.0);
+		assert_approx_eq!(5.06616970597, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibits_2() {
+		let result: f64 = data_storage::gigabytes::to_pebibits(508000.0);
+		assert_approx_eq!(3.609557097661, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibits_3() {
+		let result: f64 = data_storage::gigabytes::to_pebibits(670000.0);
+		assert_approx_eq!(4.760636329593, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_bytes_1() {
+		let result: f64 = data_storage::gigabytes::to_bytes(0.00012);
+		assert_approx_eq!(120000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_bytes_2() {
+		let result: f64 = data_storage::gigabytes::to_bytes(0.000333);
+		assert_approx_eq!(333000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_bytes_3() {
+		let result: f64 = data_storage::gigabytes::to_bytes(0.000508);
+		assert_approx_eq!(508000.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -558,6 +2497,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knowngigabytes_to_kibibytes_1() {
+		let result: f64 = data_storage::gigabytes::to_kibibytes(0.15);
+		assert_approx_eq!(146484.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_kibibytes_2() {
+		let result: f64 = data_storage::gigabytes::to_kibibytes(0.17);
+		assert_approx_eq!(166015.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_kibibytes_3() {
+		let result: f64 = data_storage::gigabytes::to_kibibytes(0.789);
+		assert_approx_eq!(770507.8125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knowngigabytes_to_megabytes_1() {
 		let result: f64 = data_storage::gigabytes::to_megabytes(0.9);
 		assert_approx_eq!(900.0, result, 0.01);
@@ -575,6 +2535,48 @@ mod tests {
 	fn it_convert_knowngigabytes_to_megabytes_3() {
 		let result: f64 = data_storage::gigabytes::to_megabytes(35.6);
 		assert_approx_eq!(35600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibytes_1() {
+		let result: f64 = data_storage::gigabytes::to_mebibytes(2.5);
+		assert_approx_eq!(2384.185791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibytes_2() {
+		let result: f64 = data_storage::gigabytes::to_mebibytes(17.0);
+		assert_approx_eq!(16212.46337891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_mebibytes_3() {
+		let result: f64 = data_storage::gigabytes::to_mebibytes(8.1);
+		assert_approx_eq!(7724.761962891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_gibibytes_1() {
+		let result: f64 = data_storage::gigabytes::to_gibibytes(812.5);
+		assert_approx_eq!(756.6995918751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_gibibytes_2() {
+		let result: f64 = data_storage::gigabytes::to_gibibytes(55.55);
+		assert_approx_eq!(51.73496901989, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_gibibytes_3() {
+		let result: f64 = data_storage::gigabytes::to_gibibytes(90.9);
+		assert_approx_eq!(84.65722203255, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -600,44 +2602,65 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_kibibits_1() {
-		let result: f64 = data_storage::gigabytes::to_kibibits(0.05);
-		assert_approx_eq!(390625.0, result, 0.01);
+	fn it_convert_knowngigabytes_to_tebibytes_1() {
+		let result: f64 = data_storage::gigabytes::to_tebibytes(7000.0);
+		assert_approx_eq!(6.36646291241, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_kibibits_2() {
-		let result: f64 = data_storage::gigabytes::to_kibibits(0.008);
-		assert_approx_eq!(62500.0, result, 0.01);
+	fn it_convert_knowngigabytes_to_tebibytes_2() {
+		let result: f64 = data_storage::gigabytes::to_tebibytes(3330.0);
+		assert_approx_eq!(3.028617356904, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_kibibits_3() {
-		let result: f64 = data_storage::gigabytes::to_kibibits(0.00123);
-		assert_approx_eq!(9609.375, result, 0.01);
+	fn it_convert_knowngigabytes_to_tebibytes_3() {
+		let result: f64 = data_storage::gigabytes::to_tebibytes(4219.5);
+		assert_approx_eq!(3.837612894131, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_mebibits_1() {
-		let result: f64 = data_storage::gigabytes::to_mebibits(0.009);
-		assert_approx_eq!(68.66451, result, 0.01);
+	fn it_convert_knowngigabytes_to_petabytes_1() {
+		let result: f64 = data_storage::gigabytes::to_petabytes(3.3e+6);
+		assert_approx_eq!(3.3, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_mebibits_2() {
-		let result: f64 = data_storage::gigabytes::to_mebibits(1.2);
-		assert_approx_eq!(9155.268, result, 0.01);
+	fn it_convert_knowngigabytes_to_petabytes_2() {
+		let result: f64 = data_storage::gigabytes::to_petabytes(1.5e+6);
+		assert_approx_eq!(1.5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knowngigabytes_to_mebibits_3() {
-		let result: f64 = data_storage::gigabytes::to_mebibits(19.2);
-		assert_approx_eq!(146484.288, result, 0.01);
+	fn it_convert_knowngigabytes_to_petabytes_3() {
+		let result: f64 = data_storage::gigabytes::to_petabytes(1.7e+6);
+		assert_approx_eq!(1.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibytes_1() {
+		let result: f64 = data_storage::gigabytes::to_pebibytes(5.555e+6);
+		assert_approx_eq!(4.933831121434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibytes_2() {
+		let result: f64 = data_storage::gigabytes::to_pebibytes(3.3e+6);
+		assert_approx_eq!(2.93098878501, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowngigabytes_to_pebibytes_3() {
+		let result: f64 = data_storage::gigabytes::to_pebibytes(7.0e+6);
+		assert_approx_eq!(6.217248937901, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -705,6 +2728,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkibibits_to_mebibits_1() {
+		let result: f64 = data_storage::kibibits::to_mebibits(454.4);
+		assert_approx_eq!(0.44375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_mebibits_2() {
+		let result: f64 = data_storage::kibibits::to_mebibits(90.1);
+		assert_approx_eq!(0.08798828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_mebibits_3() {
+		let result: f64 = data_storage::kibibits::to_mebibits(2969.6);
+		assert_approx_eq!(2.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkibibits_to_gigabits_1() {
 		let result: f64 = data_storage::kibibits::to_gigabits(123456.0);
 		assert_approx_eq!(0.126418944, result, 0.01);
@@ -722,6 +2766,27 @@ mod tests {
 	fn it_convert_knownkibibits_to_gigabits_3() {
 		let result: f64 = data_storage::kibibits::to_gigabits(1276876.0);
 		assert_approx_eq!(1.307521024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_gibibits_1() {
+		let result: f64 = data_storage::kibibits::to_gibibits(900900.0);
+		assert_approx_eq!(0.859165192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_gibibits_2() {
+		let result: f64 = data_storage::kibibits::to_gibibits(838861.0);
+		assert_approx_eq!(0.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_gibibits_3() {
+		let result: f64 = data_storage::kibibits::to_gibibits(1020304.0);
+		assert_approx_eq!(0.9730377197, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -747,6 +2812,90 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkibibits_to_tebibits_1() {
+		let result: f64 = data_storage::kibibits::to_tebibits(23456789.0);
+		assert_approx_eq!(0.021845837124, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_tebibits_2() {
+		let result: f64 = data_storage::kibibits::to_tebibits(9.6637e+7);
+		assert_approx_eq!(0.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_tebibits_3() {
+		let result: f64 = data_storage::kibibits::to_tebibits(123456789.0);
+		assert_approx_eq!(0.114978094585, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabits_1() {
+		let result: f64 = data_storage::kibibits::to_petabits(100200300400.0);
+		assert_approx_eq!(0.1026051076096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabits_2() {
+		let result: f64 = data_storage::kibibits::to_petabits(9988776.0);
+		assert_approx_eq!(1.02285066e-5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabits_3() {
+		let result: f64 = data_storage::kibibits::to_petabits(986190828767.0);
+		assert_approx_eq!(1.00985940865741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibits_1() {
+		let result: f64 = data_storage::kibibits::to_pebibits(986190828767.0);
+		assert_approx_eq!(0.896935333700643, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibits_2() {
+		let result: f64 = data_storage::kibibits::to_pebibits(50090010.0);
+		assert_approx_eq!(4.555659871e-5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibits_3() {
+		let result: f64 = data_storage::kibibits::to_pebibits(123490087657.0);
+		assert_approx_eq!(0.112313580445516, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_bytes_1() {
+		let result: f64 = data_storage::kibibits::to_bytes(900.0);
+		assert_approx_eq!(115200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_bytes_2() {
+		let result: f64 = data_storage::kibibits::to_bytes(8.9);
+		assert_approx_eq!(1139.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_bytes_3() {
+		let result: f64 = data_storage::kibibits::to_bytes(1.6);
+		assert_approx_eq!(204.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkibibits_to_kilobytes_1() {
 		let result: f64 = data_storage::kibibits::to_kilobytes(919.0);
 		assert_approx_eq!(117.632, result, 0.01);
@@ -764,6 +2913,27 @@ mod tests {
 	fn it_convert_knownkibibits_to_kilobytes_3() {
 		let result: f64 = data_storage::kibibits::to_kilobytes(109.109);
 		assert_approx_eq!(13.965952, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_kibibytes_1() {
+		let result: f64 = data_storage::kibibits::to_kibibytes(90.12);
+		assert_approx_eq!(11.265, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_kibibytes_2() {
+		let result: f64 = data_storage::kibibits::to_kibibytes(45.6);
+		assert_approx_eq!(5.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_kibibytes_3() {
+		let result: f64 = data_storage::kibibits::to_kibibytes(900.0);
+		assert_approx_eq!(112.5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -789,6 +2959,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkibibits_to_mebibytes_1() {
+		let result: f64 = data_storage::kibibits::to_mebibytes(900.0);
+		assert_approx_eq!(0.109863, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_mebibytes_2() {
+		let result: f64 = data_storage::kibibits::to_mebibytes(500.9);
+		assert_approx_eq!(0.06114502, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_mebibytes_3() {
+		let result: f64 = data_storage::kibibits::to_mebibytes(8000.8);
+		assert_approx_eq!(0.976660156, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkibibits_to_gigabytes_1() {
 		let result: f64 = data_storage::kibibits::to_gigabytes(12345678.0);
 		assert_approx_eq!(1.580347926, result, 0.01);
@@ -797,7 +2988,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkibibits_to_gigabytes_2() {
-		let result: f64 = data_storage::kibibits::to_gigabytes(8e12);
+		let result: f64 = data_storage::kibibits::to_gigabytes(8.0e12);
 		assert_approx_eq!(1024000.00, result, 0.01);
 	}
 
@@ -810,6 +3001,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkibibits_to_gibibytes_1() {
+		let result: f64 = data_storage::kibibits::to_gibibytes(900000.0);
+		assert_approx_eq!(0.107288361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_gibibytes_2() {
+		let result: f64 = data_storage::kibibits::to_gibibytes(5.872e+6);
+		assert_approx_eq!(0.7, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_gibibytes_3() {
+		let result: f64 = data_storage::kibibits::to_gibibytes(1234567.0);
+		assert_approx_eq!(0.147171855, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkibibits_to_terabytes_1() {
 		let result: f64 = data_storage::kibibits::to_terabytes(120000000.0);
 		assert_approx_eq!(0.01536, result, 0.01);
@@ -818,7 +3030,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkibibits_to_terabytes_2() {
-		let result: f64 = data_storage::kibibits::to_terabytes(88e12);
+		let result: f64 = data_storage::kibibits::to_terabytes(88.0e12);
 		assert_approx_eq!(11264.0, result, 0.01);
 	}
 
@@ -831,23 +3043,506 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkibibits_to_mebibits_1() {
-		let result: f64 = data_storage::kibibits::to_mebibits(600.0);
-		assert_approx_eq!(0.5859375, result, 0.01);
+	fn it_convert_knownkibibits_to_tebibytes_1() {
+		let result: f64 = data_storage::kibibits::to_tebibytes(90000000.0);
+		assert_approx_eq!(0.010477378964, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkibibits_to_mebibits_2() {
-		let result: f64 = data_storage::kibibits::to_mebibits(12345.0);
-		assert_approx_eq!(12.055664, result, 0.01);
+	fn it_convert_knownkibibits_to_tebibytes_2() {
+		let result: f64 = data_storage::kibibits::to_tebibytes(77309411.0);
+		assert_approx_eq!(0.009, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkibibits_to_mebibits_3() {
-		let result: f64 = data_storage::kibibits::to_mebibits(101.0);
-		assert_approx_eq!(0.0986328, result, 0.01);
+	fn it_convert_knownkibibits_to_tebibytes_3() {
+		let result: f64 = data_storage::kibibits::to_tebibytes(123456.0);
+		assert_approx_eq!(1.437217e-5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabytes_1() {
+		let result: f64 = data_storage::kibibits::to_petabytes(900080007000.0);
+		assert_approx_eq!(0.115210240896, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabytes_2() {
+		let result: f64 = data_storage::kibibits::to_petabytes(90001000888.0);
+		assert_approx_eq!(0.011520128113664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_petabytes_3() {
+		let result: f64 = data_storage::kibibits::to_petabytes(5.08e+13);
+		assert_approx_eq!(6.5024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibytes_1() {
+		let result: f64 = data_storage::kibibits::to_pebibytes(90001000888.0);
+		assert_approx_eq!(0.010231929182737, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibytes_2() {
+		let result: f64 = data_storage::kibibits::to_pebibytes(7.036874e+9);
+		assert_approx_eq!(0.0008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibits_to_pebibytes_3() {
+		let result: f64 = data_storage::kibibits::to_pebibytes(5679183278655678.0);
+		assert_approx_eq!(645.6483877918433336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bits_1() {
+		let result: f64 = data_storage::kibibytes::to_bits(12.0);
+		assert_approx_eq!(98304.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bits_2() {
+		let result: f64 = data_storage::kibibytes::to_bits(15.0);
+		assert_approx_eq!(122880.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bits_3() {
+		let result: f64 = data_storage::kibibytes::to_bits(1.1);
+		assert_approx_eq!(9011.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobits_1() {
+		let result: f64 = data_storage::kibibytes::to_kilobits(333.0);
+		assert_approx_eq!(2727.936, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobits_2() {
+		let result: f64 = data_storage::kibibytes::to_kilobits(36.6);
+		assert_approx_eq!(299.8272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobits_3() {
+		let result: f64 = data_storage::kibibytes::to_kilobits(150.0);
+		assert_approx_eq!(1228.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kibibits_1() {
+		let result: f64 = data_storage::kibibytes::to_kibibits(12.0);
+		assert_approx_eq!(96.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kibibits_2() {
+		let result: f64 = data_storage::kibibytes::to_kibibits(8.1);
+		assert_approx_eq!(64.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kibibits_3() {
+		let result: f64 = data_storage::kibibytes::to_kibibits(150.0);
+		assert_approx_eq!(1200.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabits_1() {
+		let result: f64 = data_storage::kibibytes::to_megabits(1100.0);
+		assert_approx_eq!(9.0112, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabits_2() {
+		let result: f64 = data_storage::kibibytes::to_megabits(450.0);
+		assert_approx_eq!(3.6864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabits_3() {
+		let result: f64 = data_storage::kibibytes::to_megabits(640.0);
+		assert_approx_eq!(5.24288, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibits_1() {
+		let result: f64 = data_storage::kibibytes::to_mebibits(508.0);
+		assert_approx_eq!(3.96875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibits_2() {
+		let result: f64 = data_storage::kibibytes::to_mebibits(450.0);
+		assert_approx_eq!(3.515625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibits_3() {
+		let result: f64 = data_storage::kibibytes::to_mebibits(199.9);
+		assert_approx_eq!(1.56171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabits_1() {
+		let result: f64 = data_storage::kibibytes::to_gigabits(150000.0);
+		assert_approx_eq!(1.2288, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabits_2() {
+		let result: f64 = data_storage::kibibytes::to_gigabits(250000.0);
+		assert_approx_eq!(2.048, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabits_3() {
+		let result: f64 = data_storage::kibibytes::to_gigabits(330000.0);
+		assert_approx_eq!(2.70336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibits_1() {
+		let result: f64 = data_storage::kibibytes::to_gibibits(450000.0);
+		assert_approx_eq!(3.433227539063, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibits_2() {
+		let result: f64 = data_storage::kibibytes::to_gibibits(150000.0);
+		assert_approx_eq!(1.144409179688, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibits_3() {
+		let result: f64 = data_storage::kibibytes::to_gibibits(1.234e+6);
+		assert_approx_eq!(9.414672851563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabits_1() {
+		let result: f64 = data_storage::kibibytes::to_terabits(9.876e+8);
+		assert_approx_eq!(8.0904192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabits_2() {
+		let result: f64 = data_storage::kibibytes::to_terabits(3.33e+8);
+		assert_approx_eq!(2.727936, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabits_3() {
+		let result: f64 = data_storage::kibibytes::to_terabits(3.3e+8);
+		assert_approx_eq!(2.70336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibits_1() {
+		let result: f64 = data_storage::kibibytes::to_tebibits(1.7e+8);
+		assert_approx_eq!(1.266598701477, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibits_2() {
+		let result: f64 = data_storage::kibibytes::to_tebibits(6.7e+8);
+		assert_approx_eq!(4.991888999939, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibits_3() {
+		let result: f64 = data_storage::kibibytes::to_tebibits(1.234e+9);
+		assert_approx_eq!(9.194016456604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabits_1() {
+		let result: f64 = data_storage::kibibytes::to_petabits(421950000000.0);
+		assert_approx_eq!(3.4566144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabits_2() {
+		let result: f64 = data_storage::kibibytes::to_petabits(6.7e+11);
+		assert_approx_eq!(5.48864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabits_3() {
+		let result: f64 = data_storage::kibibytes::to_petabits(9.09e+11);
+		assert_approx_eq!(7.446528, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibits_1() {
+		let result: f64 = data_storage::kibibytes::to_pebibits(8.1e+11);
+		assert_approx_eq!(5.893525667489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibits_2() {
+		let result: f64 = data_storage::kibibytes::to_pebibits(7.0e+11);
+		assert_approx_eq!(5.093170329928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibits_3() {
+		let result: f64 = data_storage::kibibytes::to_pebibits(2.5e+11);
+		assert_approx_eq!(1.818989403546, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bytes_1() {
+		let result: f64 = data_storage::kibibytes::to_bytes(19.99);
+		assert_approx_eq!(20469.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bytes_2() {
+		let result: f64 = data_storage::kibibytes::to_bytes(12.0);
+		assert_approx_eq!(12288.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_bytes_3() {
+		let result: f64 = data_storage::kibibytes::to_bytes(98.76);
+		assert_approx_eq!(101130.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobytes_1() {
+		let result: f64 = data_storage::kibibytes::to_kilobytes(7.0);
+		assert_approx_eq!(7.168, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobytes_2() {
+		let result: f64 = data_storage::kibibytes::to_kilobytes(64.0);
+		assert_approx_eq!(65.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_kilobytes_3() {
+		let result: f64 = data_storage::kibibytes::to_kilobytes(333.0);
+		assert_approx_eq!(340.992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabytes_1() {
+		let result: f64 = data_storage::kibibytes::to_megabytes(5555.0);
+		assert_approx_eq!(5.68832, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabytes_2() {
+		let result: f64 = data_storage::kibibytes::to_megabytes(4500.0);
+		assert_approx_eq!(4.608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_megabytes_3() {
+		let result: f64 = data_storage::kibibytes::to_megabytes(987.6);
+		assert_approx_eq!(1.0113024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibytes_1() {
+		let result: f64 = data_storage::kibibytes::to_mebibytes(3300.0);
+		assert_approx_eq!(3.22265625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibytes_2() {
+		let result: f64 = data_storage::kibibytes::to_mebibytes(7000.0);
+		assert_approx_eq!(6.8359375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_mebibytes_3() {
+		let result: f64 = data_storage::kibibytes::to_mebibytes(1700.0);
+		assert_approx_eq!(1.66015625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabytes_1() {
+		let result: f64 = data_storage::kibibytes::to_gigabytes(3.33e+6);
+		assert_approx_eq!(3.40992, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabytes_2() {
+		let result: f64 = data_storage::kibibytes::to_gigabytes(5.555e+6);
+		assert_approx_eq!(5.68832, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gigabytes_3() {
+		let result: f64 = data_storage::kibibytes::to_gigabytes(7.89e+6);
+		assert_approx_eq!(8.07936, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibytes_1() {
+		let result: f64 = data_storage::kibibytes::to_gibibytes(7.0e+6);
+		assert_approx_eq!(6.675720214844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibytes_2() {
+		let result: f64 = data_storage::kibibytes::to_gibibytes(9.09e+6);
+		assert_approx_eq!(8.668899536133, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_gibibytes_3() {
+		let result: f64 = data_storage::kibibytes::to_gibibytes(4219500.0);
+		assert_approx_eq!(4.024028778076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabytes_1() {
+		let result: f64 = data_storage::kibibytes::to_terabytes(1.7e+9);
+		assert_approx_eq!(1.7408, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabytes_2() {
+		let result: f64 = data_storage::kibibytes::to_terabytes(9.876e+8);
+		assert_approx_eq!(1.0113024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_terabytes_3() {
+		let result: f64 = data_storage::kibibytes::to_terabytes(1.234e+9);
+		assert_approx_eq!(1.263616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibytes_1() {
+		let result: f64 = data_storage::kibibytes::to_tebibytes(6.4e+9);
+		assert_approx_eq!(5.960464477539, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibytes_2() {
+		let result: f64 = data_storage::kibibytes::to_tebibytes(4219500000.0);
+		assert_approx_eq!(3.92971560359, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_tebibytes_3() {
+		let result: f64 = data_storage::kibibytes::to_tebibytes(3.33e+9);
+		assert_approx_eq!(3.10130417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabytes_1() {
+		let result: f64 = data_storage::kibibytes::to_petabytes(5.08e+12);
+		assert_approx_eq!(5.20192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabytes_2() {
+		let result: f64 = data_storage::kibibytes::to_petabytes(2.5e+12);
+		assert_approx_eq!(2.56, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_petabytes_3() {
+		let result: f64 = data_storage::kibibytes::to_petabytes(1.5e+12);
+		assert_approx_eq!(1.536, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibytes_1() {
+		let result: f64 = data_storage::kibibytes::to_pebibytes(9.09e+12);
+		assert_approx_eq!(8.267306839116, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibytes_2() {
+		let result: f64 = data_storage::kibibytes::to_pebibytes(3.3e+12);
+		assert_approx_eq!(3.001332515851, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkibibytes_to_pebibytes_3() {
+		let result: f64 = data_storage::kibibytes::to_pebibytes(7.0e+12);
+		assert_approx_eq!(6.36646291241, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -873,6 +3568,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobits_to_kibibits_1() {
+		let result: f64 = data_storage::kilobits::to_kibibits(6.0);
+		assert_approx_eq!(5.85938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_kibibits_2() {
+		let result: f64 = data_storage::kilobits::to_kibibits(0.9);
+		assert_approx_eq!(0.878906, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_kibibits_3() {
+		let result: f64 = data_storage::kilobits::to_kibibits(1.23);
+		assert_approx_eq!(1.201172, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobits_to_megabits_1() {
 		let result: f64 = data_storage::kilobits::to_megabits(900.0);
 		assert_approx_eq!(0.9, result, 0.01);
@@ -890,6 +3606,27 @@ mod tests {
 	fn it_convert_knownkilobits_to_megabits_3() {
 		let result: f64 = data_storage::kilobits::to_megabits(9988.0);
 		assert_approx_eq!(9.988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibits_1() {
+		let result: f64 = data_storage::kilobits::to_mebibits(1234.0);
+		assert_approx_eq!(1.176834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibits_2() {
+		let result: f64 = data_storage::kilobits::to_mebibits(943.718);
+		assert_approx_eq!(0.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibits_3() {
+		let result: f64 = data_storage::kilobits::to_mebibits(80.0);
+		assert_approx_eq!(0.0762939, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -915,6 +3652,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobits_to_gibibits_1() {
+		let result: f64 = data_storage::kilobits::to_gibibits(128849.0);
+		assert_approx_eq!(0.12, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_gibibits_2() {
+		let result: f64 = data_storage::kilobits::to_gibibits(800900.0);
+		assert_approx_eq!(0.74589625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_gibibits_3() {
+		let result: f64 = data_storage::kilobits::to_gibibits(837.5186227);
+		assert_approx_eq!(0.00078, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobits_to_terabits_1() {
 		let result: f64 = data_storage::kilobits::to_terabits(191987578.0);
 		assert_approx_eq!(0.191987578, result, 0.01);
@@ -932,6 +3690,90 @@ mod tests {
 	fn it_convert_knownkilobits_to_terabits_3() {
 		let result: f64 = data_storage::kilobits::to_terabits(123456789.0);
 		assert_approx_eq!(0.123456789, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_tebibits_1() {
+		let result: f64 = data_storage::kilobits::to_tebibits(989560.465);
+		assert_approx_eq!(0.0009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_tebibits_2() {
+		let result: f64 = data_storage::kilobits::to_tebibits(123456789.123);
+		assert_approx_eq!(0.1122832956052662, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_tebibits_3() {
+		let result: f64 = data_storage::kilobits::to_tebibits(135679735.0);
+		assert_approx_eq!(0.1234, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_petabits_1() {
+		let result: f64 = data_storage::kilobits::to_petabits(900800700600.0);
+		assert_approx_eq!(0.9008007006, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_petabits_2() {
+		let result: f64 = data_storage::kilobits::to_petabits(12345678900.0);
+		assert_approx_eq!(0.0123456789, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_petabits_3() {
+		let result: f64 = data_storage::kilobits::to_petabits(90000000.0);
+		assert_approx_eq!(0.00009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibits_1() {
+		let result: f64 = data_storage::kilobits::to_pebibits(900900900900.0);
+		assert_approx_eq!(0.800160738467784, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibits_2() {
+		let result: f64 = data_storage::kilobits::to_pebibits(100000999001.0);
+		assert_approx_eq!(0.0888187292611423, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibits_3() {
+		let result: f64 = data_storage::kilobits::to_pebibits(50090060.0);
+		assert_approx_eq!(4.448891033e-5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_bytes_1() {
+		let result: f64 = data_storage::kilobits::to_bytes(8.0);
+		assert_approx_eq!(1000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_bytes_2() {
+		let result: f64 = data_storage::kilobits::to_bytes(0.9);
+		assert_approx_eq!(112.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_bytes_3() {
+		let result: f64 = data_storage::kilobits::to_bytes(77.9);
+		assert_approx_eq!(9737.5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -957,6 +3799,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobits_to_kibibytes_1() {
+		let result: f64 = data_storage::kilobits::to_kibibytes(100.0);
+		assert_approx_eq!(12.207, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_kibibytes_2() {
+		let result: f64 = data_storage::kilobits::to_kibibytes(1.2);
+		assert_approx_eq!(0.146484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_kibibytes_3() {
+		let result: f64 = data_storage::kilobits::to_kibibytes(7.3728);
+		assert_approx_eq!(0.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobits_to_megabytes_1() {
 		let result: f64 = data_storage::kilobits::to_megabytes(123456.0);
 		assert_approx_eq!(15.432, result, 0.01);
@@ -974,6 +3837,27 @@ mod tests {
 	fn it_convert_knownkilobits_to_megabytes_3() {
 		let result: f64 = data_storage::kilobits::to_megabytes(10090.0);
 		assert_approx_eq!(1.26125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibytes_1() {
+		let result: f64 = data_storage::kilobits::to_mebibytes(600.6);
+		assert_approx_eq!(0.071597099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibytes_2() {
+		let result: f64 = data_storage::kilobits::to_mebibytes(6710.89);
+		assert_approx_eq!(0.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_mebibytes_3() {
+		let result: f64 = data_storage::kilobits::to_mebibytes(24327.0);
+		assert_approx_eq!(2.9, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -999,6 +3883,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobits_to_gibibytes_1() {
+		let result: f64 = data_storage::kilobits::to_gibibytes(24326.0);
+		assert_approx_eq!(0.00283191910, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_gibibytes_2() {
+		let result: f64 = data_storage::kilobits::to_gibibytes(687194.8);
+		assert_approx_eq!(0.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_gibibytes_3() {
+		let result: f64 = data_storage::kilobits::to_gibibytes(60009.0);
+		assert_approx_eq!(0.006985967, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobits_to_terabytes_1() {
 		let result: f64 = data_storage::kilobits::to_terabytes(1234567891.0);
 		assert_approx_eq!(0.154320986375, result, 0.01);
@@ -1020,44 +3925,65 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_kibibits_1() {
-		let result: f64 = data_storage::kilobits::to_kibibits(89.1);
-		assert_approx_eq!(87.01172, result, 0.01);
+	fn it_convert_knownkilobits_to_tebibytes_1() {
+		let result: f64 = data_storage::kilobits::to_tebibytes(79164837.0);
+		assert_approx_eq!(0.009, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_kibibits_2() {
-		let result: f64 = data_storage::kilobits::to_kibibits(7.1);
-		assert_approx_eq!(6.93359, result, 0.01);
+	fn it_convert_knownkilobits_to_tebibytes_2() {
+		let result: f64 = data_storage::kilobits::to_tebibytes(900000000.0);
+		assert_approx_eq!(0.102318153949, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_kibibits_3() {
-		let result: f64 = data_storage::kilobits::to_kibibits(438.0);
-		assert_approx_eq!(427.734, result, 0.01);
+	fn it_convert_knownkilobits_to_tebibytes_3() {
+		let result: f64 = data_storage::kilobits::to_tebibytes(8796093.0);
+		assert_approx_eq!(0.001, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_mebibits_1() {
-		let result: f64 = data_storage::kilobits::to_mebibits(77790.0);
-		assert_approx_eq!(74.186325, result, 0.01);
+	fn it_convert_knownkilobits_to_petabytes_1() {
+		let result: f64 = data_storage::kilobits::to_petabytes(100900700800.0);
+		assert_approx_eq!(0.0126125876, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_mebibits_2() {
-		let result: f64 = data_storage::kilobits::to_mebibits(123456.0);
-		assert_approx_eq!(117.736816, result, 0.01);
+	fn it_convert_knownkilobits_to_petabytes_2() {
+		let result: f64 = data_storage::kilobits::to_petabytes(7920000000.0);
+		assert_approx_eq!(0.00099, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobits_to_mebibits_3() {
-		let result: f64 = data_storage::kilobits::to_mebibits(23972.0);
-		assert_approx_eq!(22.861481, result, 0.01);
+	fn it_convert_knownkilobits_to_petabytes_3() {
+		let result: f64 = data_storage::kilobits::to_petabytes(112233445566.0);
+		assert_approx_eq!(0.01402918069575, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibytes_1() {
+		let result: f64 = data_storage::kilobits::to_pebibytes(7.0e+13);
+		assert_approx_eq!(7.771561172376, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibytes_2() {
+		let result: f64 = data_storage::kilobits::to_pebibytes(1.999e+13);
+		assert_approx_eq!(2.219335826226, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobits_to_pebibytes_3() {
+		let result: f64 = data_storage::kilobits::to_pebibytes(2.5e+13);
+		assert_approx_eq!(2.775557561563, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1104,6 +4030,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobytes_to_kibibits_1() {
+		let result: f64 = data_storage::kilobytes::to_kibibits(0.009);
+		assert_approx_eq!(0.0703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_kibibits_2() {
+		let result: f64 = data_storage::kilobytes::to_kibibits(6.0e+3);
+		assert_approx_eq!(46875.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_kibibits_3() {
+		let result: f64 = data_storage::kilobytes::to_kibibits(1.23);
+		assert_approx_eq!(9.609375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobytes_to_megabits_1() {
 		let result: f64 = data_storage::kilobytes::to_megabits(88.1);
 		assert_approx_eq!(0.7048, result, 0.01);
@@ -1121,6 +4068,27 @@ mod tests {
 	fn it_convert_knownkilobytes_to_megabits_3() {
 		let result: f64 = data_storage::kilobytes::to_megabits(12.8);
 		assert_approx_eq!(0.1024, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_mebibits_1() {
+		let result: f64 = data_storage::kilobytes::to_mebibits(70.0);
+		assert_approx_eq!(0.534058, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_mebibits_2() {
+		let result: f64 = data_storage::kilobytes::to_mebibits(9.0);
+		assert_approx_eq!(0.0686646, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_mebibits_3() {
+		let result: f64 = data_storage::kilobytes::to_mebibits(10022.0);
+		assert_approx_eq!(76.461792, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1146,6 +4114,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobytes_to_gibibits_1() {
+		let result: f64 = data_storage::kilobytes::to_gibibits(812500.0);
+		assert_approx_eq!(6.053596735001, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_gibibits_2() {
+		let result: f64 = data_storage::kilobytes::to_gibibits(987600.0);
+		assert_approx_eq!(7.358193397522, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_gibibits_3() {
+		let result: f64 = data_storage::kilobytes::to_gibibits(250000.0);
+		assert_approx_eq!(1.862645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobytes_to_terabits_1() {
 		let result: f64 = data_storage::kilobytes::to_terabits(9009000.0);
 		assert_approx_eq!(0.072072, result, 0.01);
@@ -1163,6 +4152,111 @@ mod tests {
 	fn it_convert_knownkilobytes_to_terabits_3() {
 		let result: f64 = data_storage::kilobytes::to_terabits(100100100900.0);
 		assert_approx_eq!(800.8008072, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_tebibits_1() {
+		let result: f64 = data_storage::kilobytes::to_tebibits(9.876e+8);
+		assert_approx_eq!(7.185735739768, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_tebibits_2() {
+		let result: f64 = data_storage::kilobytes::to_tebibits(7.13e+8);
+		assert_approx_eq!(5.187757778913, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_tebibits_3() {
+		let result: f64 = data_storage::kilobytes::to_tebibits(1.2e+9);
+		assert_approx_eq!(8.73114913702, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_petabits_1() {
+		let result: f64 = data_storage::kilobytes::to_petabits(2.5e+11);
+		assert_approx_eq!(2.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_petabits_2() {
+		let result: f64 = data_storage::kilobytes::to_petabits(3.33e+11);
+		assert_approx_eq!(2.664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_petabits_3() {
+		let result: f64 = data_storage::kilobytes::to_petabits(8.1e+11);
+		assert_approx_eq!(6.48, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibits_1() {
+		let result: f64 = data_storage::kilobytes::to_pebibits(9.09e+11);
+		assert_approx_eq!(6.458833468059, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibits_2() {
+		let result: f64 = data_storage::kilobytes::to_pebibits(3.66e+11);
+		assert_approx_eq!(2.600586412882, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibits_3() {
+		let result: f64 = data_storage::kilobytes::to_pebibits(9.876e+11);
+		assert_approx_eq!(7.017320058367, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_bytes_1() {
+		let result: f64 = data_storage::kilobytes::to_bytes(64.0);
+		assert_approx_eq!(64000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_bytes_2() {
+		let result: f64 = data_storage::kilobytes::to_bytes(812.5);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_bytes_3() {
+		let result: f64 = data_storage::kilobytes::to_bytes(36.6);
+		assert_approx_eq!(36600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_kibibytes_1() {
+		let result: f64 = data_storage::kilobytes::to_kibibytes(71.3);
+		assert_approx_eq!(69.62890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_kibibytes_2() {
+		let result: f64 = data_storage::kilobytes::to_kibibytes(123.4);
+		assert_approx_eq!(120.5078125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_kibibytes_3() {
+		let result: f64 = data_storage::kilobytes::to_kibibytes(8.1);
+		assert_approx_eq!(7.91015625, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1188,6 +4282,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobytes_to_mebibytes_1() {
+		let result: f64 = data_storage::kilobytes::to_mebibytes(1100.0);
+		assert_approx_eq!(1.049041748047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_mebibytes_2() {
+		let result: f64 = data_storage::kilobytes::to_mebibytes(3660.0);
+		assert_approx_eq!(3.490447998047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_mebibytes_3() {
+		let result: f64 = data_storage::kilobytes::to_mebibytes(1700.0);
+		assert_approx_eq!(1.621246337891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobytes_to_gigabytes_1() {
 		let result: f64 = data_storage::kilobytes::to_gigabytes(900800.0);
 		assert_approx_eq!(0.9008, result, 0.01);
@@ -1209,9 +4324,30 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownkilobytes_to_gibibytes_1() {
+		let result: f64 = data_storage::kilobytes::to_gibibytes(6.7e+6);
+		assert_approx_eq!(6.239861249924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_gibibytes_2() {
+		let result: f64 = data_storage::kilobytes::to_gibibytes(3.33e+6);
+		assert_approx_eq!(3.10130417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_gibibytes_3() {
+		let result: f64 = data_storage::kilobytes::to_gibibytes(5.08e+6);
+		assert_approx_eq!(4.731118679047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownkilobytes_to_terabytes_1() {
 		let result: f64 = data_storage::kilobytes::to_terabytes(0.9);
-		assert_approx_eq!(9e-10, result, 0.01);
+		assert_approx_eq!(9.0e-10, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1225,49 +4361,70 @@ mod tests {
 	#[test]
 	fn it_convert_knownkilobytes_to_terabytes_3() {
 		let result: f64 = data_storage::kilobytes::to_terabytes(7.0);
-		assert_approx_eq!(7e-9, result, 0.01);
+		assert_approx_eq!(7.0e-9, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_kibibits_1() {
-		let result: f64 = data_storage::kilobytes::to_kibibits(0.009);
-		assert_approx_eq!(0.0703125, result, 0.01);
+	fn it_convert_knownkilobytes_to_tebibytes_1() {
+		let result: f64 = data_storage::kilobytes::to_tebibytes(3.33e+9);
+		assert_approx_eq!(3.028617356904, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_kibibits_2() {
-		let result: f64 = data_storage::kilobytes::to_kibibits(6e+3);
-		assert_approx_eq!(46875.0, result, 0.01);
+	fn it_convert_knownkilobytes_to_tebibytes_2() {
+		let result: f64 = data_storage::kilobytes::to_tebibytes(4.5e+9);
+		assert_approx_eq!(4.092726157978, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_kibibits_3() {
-		let result: f64 = data_storage::kilobytes::to_kibibits(1.23);
-		assert_approx_eq!(9.609375, result, 0.01);
+	fn it_convert_knownkilobytes_to_tebibytes_3() {
+		let result: f64 = data_storage::kilobytes::to_tebibytes(1.2e+9);
+		assert_approx_eq!(1.091393642128, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_mebibits_1() {
-		let result: f64 = data_storage::kilobytes::to_mebibits(70.0);
-		assert_approx_eq!(0.534058, result, 0.01);
+	fn it_convert_knownkilobytes_to_petabytes_1() {
+		let result: f64 = data_storage::kilobytes::to_petabytes(8.1e+12);
+		assert_approx_eq!(8.1, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_mebibits_2() {
-		let result: f64 = data_storage::kilobytes::to_mebibits(9.0);
-		assert_approx_eq!(0.0686646, result, 0.01);
+	fn it_convert_knownkilobytes_to_petabytes_2() {
+		let result: f64 = data_storage::kilobytes::to_petabytes(2.5e+12);
+		assert_approx_eq!(2.5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownkilobytes_to_mebibits_3() {
-		let result: f64 = data_storage::kilobytes::to_mebibits(10022.0);
-		assert_approx_eq!(76.461792, result, 0.01);
+	fn it_convert_knownkilobytes_to_petabytes_3() {
+		let result: f64 = data_storage::kilobytes::to_petabytes(8.125e+12);
+		assert_approx_eq!(8.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibytes_1() {
+		let result: f64 = data_storage::kilobytes::to_pebibytes(1.234e+12);
+		assert_approx_eq!(1.09601216991, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibytes_2() {
+		let result: f64 = data_storage::kilobytes::to_pebibytes(5.08e+12);
+		assert_approx_eq!(4.511946372077, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilobytes_to_pebibytes_3() {
+		let result: f64 = data_storage::kilobytes::to_pebibytes(8.1e+12);
+		assert_approx_eq!(7.194245199571, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1314,6 +4471,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_to_kibibits_1() {
+		let result: f64 = data_storage::mebibits::to_kibibits(0.9);
+		assert_approx_eq!(921.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_kibibits_2() {
+		let result: f64 = data_storage::mebibits::to_kibibits(67.1);
+		assert_approx_eq!(68710.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_kibibits_3() {
+		let result: f64 = data_storage::mebibits::to_kibibits(7.625977);
+		assert_approx_eq!(7809.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_to_megabits_1() {
 		let result: f64 = data_storage::mebibits::to_megabits(0.9);
 		assert_approx_eq!(0.943718, result, 0.01);
@@ -1356,6 +4534,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_to_gibibits_1() {
+		let result: f64 = data_storage::mebibits::to_gibibits(7270.4);
+		assert_approx_eq!(7.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_gibibits_2() {
+		let result: f64 = data_storage::mebibits::to_gibibits(800.0);
+		assert_approx_eq!(0.78125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_gibibits_3() {
+		let result: f64 = data_storage::mebibits::to_gibibits(9318.4);
+		assert_approx_eq!(9.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_to_terabits_1() {
 		let result: f64 = data_storage::mebibits::to_terabits(100009.0);
 		assert_approx_eq!(0.104867037, result, 0.01);
@@ -1373,6 +4572,90 @@ mod tests {
 	fn it_convert_knownmebibits_to_terabits_3() {
 		let result: f64 = data_storage::mebibits::to_terabits(1000900.0);
 		assert_approx_eq!(1.049519718, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_tebibits_1() {
+		let result: f64 = data_storage::mebibits::to_tebibits(943718.0);
+		assert_approx_eq!(0.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_tebibits_2() {
+		let result: f64 = data_storage::mebibits::to_tebibits(900100.0);
+		assert_approx_eq!(0.858402252, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_tebibits_3() {
+		let result: f64 = data_storage::mebibits::to_tebibits(1234567.0);
+		assert_approx_eq!(1.17737484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabits_1() {
+		let result: f64 = data_storage::mebibits::to_petabits(900100900.0);
+		assert_approx_eq!(0.943824201318, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabits_2() {
+		let result: f64 = data_storage::mebibits::to_petabits(8583068.8);
+		assert_approx_eq!(0.009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabits_3() {
+		let result: f64 = data_storage::mebibits::to_petabits(5.555e+9);
+		assert_approx_eq!(5.82483968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibits_1() {
+		let result: f64 = data_storage::mebibits::to_pebibits(900100900.0);
+		assert_approx_eq!(0.838284287602, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibits_2() {
+		let result: f64 = data_storage::mebibits::to_pebibits(8589934.6);
+		assert_approx_eq!(0.008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibits_3() {
+		let result: f64 = data_storage::mebibits::to_pebibits(98765432.0);
+		assert_approx_eq!(0.091982476413, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_bytes_1() {
+		let result: f64 = data_storage::mebibits::to_bytes(6.87332153);
+		assert_approx_eq!(900900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_bytes_2() {
+		let result: f64 = data_storage::mebibits::to_bytes(5.08);
+		assert_approx_eq!(665845.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_bytes_3() {
+		let result: f64 = data_storage::mebibits::to_bytes(0.9876);
+		assert_approx_eq!(129446.7072, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1398,6 +4681,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_to_kibibytes_1() {
+		let result: f64 = data_storage::mebibits::to_kibibytes(1.2);
+		assert_approx_eq!(153.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_kibibytes_2() {
+		let result: f64 = data_storage::mebibits::to_kibibytes(0.8);
+		assert_approx_eq!(102.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_kibibytes_3() {
+		let result: f64 = data_storage::mebibits::to_kibibytes(109.0);
+		assert_approx_eq!(13952.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_to_megabytes_1() {
 		let result: f64 = data_storage::mebibits::to_megabytes(109.0);
 		assert_approx_eq!(14.2868, result, 0.01);
@@ -1415,6 +4719,27 @@ mod tests {
 	fn it_convert_knownmebibits_to_megabytes_3() {
 		let result: f64 = data_storage::mebibits::to_megabytes(45678.0);
 		assert_approx_eq!(5987.1068, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_mebibytes_1() {
+		let result: f64 = data_storage::mebibits::to_mebibytes(109.0);
+		assert_approx_eq!(13.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_mebibytes_2() {
+		let result: f64 = data_storage::mebibits::to_mebibytes(8001.0);
+		assert_approx_eq!(1000.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_mebibytes_3() {
+		let result: f64 = data_storage::mebibits::to_mebibytes(123.456);
+		assert_approx_eq!(15.432, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1440,6 +4765,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmebibits_to_gibibytes_1() {
+		let result: f64 = data_storage::mebibits::to_gibibytes(9000.0);
+		assert_approx_eq!(1.098633, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_gibibytes_2() {
+		let result: f64 = data_storage::mebibits::to_gibibytes(49152.0);
+		assert_approx_eq!(6.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_gibibytes_3() {
+		let result: f64 = data_storage::mebibits::to_gibibytes(80123.0);
+		assert_approx_eq!(9.7806396, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmebibits_to_terabytes_1() {
 		let result: f64 = data_storage::mebibits::to_terabytes(1000009.0);
 		assert_approx_eq!(0.1310731796, result, 0.01);
@@ -1461,23 +4807,506 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmebibits_to_kibibits_1() {
-		let result: f64 = data_storage::mebibits::to_kibibits(5.0);
-		assert_approx_eq!(5120.0, result, 0.01);
+	fn it_convert_knownmebibits_to_tebibytes_1() {
+		let result: f64 = data_storage::mebibits::to_tebibytes(754974.7);
+		assert_approx_eq!(0.09, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmebibits_to_kibibits_2() {
-		let result: f64 = data_storage::mebibits::to_kibibits(1234.56);
-		assert_approx_eq!(1264189.44, result, 0.01);
+	fn it_convert_knownmebibits_to_tebibytes_2() {
+		let result: f64 = data_storage::mebibits::to_tebibytes(910839.1);
+		assert_approx_eq!(0.10858048201, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmebibits_to_kibibits_3() {
-		let result: f64 = data_storage::mebibits::to_kibibits(505.0);
-		assert_approx_eq!(517120.0, result, 0.01);
+	fn it_convert_knownmebibits_to_tebibytes_3() {
+		let result: f64 = data_storage::mebibits::to_tebibytes(11223344.0);
+		assert_approx_eq!(1.3379268646, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabytes_1() {
+		let result: f64 = data_storage::mebibits::to_petabytes(68664551.0);
+		assert_approx_eq!(0.009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabytes_2() {
+		let result: f64 = data_storage::mebibits::to_petabytes(12345678.9);
+		assert_approx_eq!(0.001618172824781, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_petabytes_3() {
+		let result: f64 = data_storage::mebibits::to_petabytes(7.6294e+7);
+		assert_approx_eq!(0.01, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibytes_1() {
+		let result: f64 = data_storage::mebibits::to_pebibytes(1009009987.0);
+		assert_approx_eq!(0.1174642223632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibytes_2() {
+		let result: f64 = data_storage::mebibits::to_pebibytes(999888777.0);
+		assert_approx_eq!(0.116402373766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibits_to_pebibytes_3() {
+		let result: f64 = data_storage::mebibits::to_pebibytes(1.718e+9);
+		assert_approx_eq!(0.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bits_1() {
+		let result: f64 = data_storage::mebibytes::to_bits(0.033);
+		assert_approx_eq!(276824.064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bits_2() {
+		let result: f64 = data_storage::mebibytes::to_bits(0.0909);
+		assert_approx_eq!(762524.4672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bits_3() {
+		let result: f64 = data_storage::mebibytes::to_bits(0.09876);
+		assert_approx_eq!(828458.92608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobits_1() {
+		let result: f64 = data_storage::mebibytes::to_kilobits(55.55);
+		assert_approx_eq!(465987.1744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobits_2() {
+		let result: f64 = data_storage::mebibytes::to_kilobits(12.34);
+		assert_approx_eq!(103515.42272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobits_3() {
+		let result: f64 = data_storage::mebibytes::to_kilobits(71.3);
+		assert_approx_eq!(598107.7504, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibits_1() {
+		let result: f64 = data_storage::mebibytes::to_kibibits(90.9);
+		assert_approx_eq!(744652.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibits_2() {
+		let result: f64 = data_storage::mebibytes::to_kibibits(55.55);
+		assert_approx_eq!(455065.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibits_3() {
+		let result: f64 = data_storage::mebibytes::to_kibibits(19.99);
+		assert_approx_eq!(163758.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabits_1() {
+		let result: f64 = data_storage::mebibytes::to_megabits(8.1);
+		assert_approx_eq!(67.9477248, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabits_2() {
+		let result: f64 = data_storage::mebibytes::to_megabits(90.9);
+		assert_approx_eq!(762.5244672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabits_3() {
+		let result: f64 = data_storage::mebibytes::to_megabits(98.76);
+		assert_approx_eq!(828.45892608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_mebibits_1() {
+		let result: f64 = data_storage::mebibytes::to_mebibits(98.76);
+		assert_approx_eq!(790.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_mebibits_2() {
+		let result: f64 = data_storage::mebibytes::to_mebibits(7.89);
+		assert_approx_eq!(63.12, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_mebibits_3() {
+		let result: f64 = data_storage::mebibytes::to_mebibits(71.3);
+		assert_approx_eq!(570.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabits_1() {
+		let result: f64 = data_storage::mebibytes::to_gigabits(150.0);
+		assert_approx_eq!(1.2582912, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabits_2() {
+		let result: f64 = data_storage::mebibytes::to_gigabits(909.0);
+		assert_approx_eq!(7.625244672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabits_3() {
+		let result: f64 = data_storage::mebibytes::to_gigabits(700.0);
+		assert_approx_eq!(5.8720256, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibits_1() {
+		let result: f64 = data_storage::mebibytes::to_gibibits(670.0);
+		assert_approx_eq!(5.234375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibits_2() {
+		let result: f64 = data_storage::mebibytes::to_gibibits(700.0);
+		assert_approx_eq!(5.46875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibits_3() {
+		let result: f64 = data_storage::mebibytes::to_gibibits(199.9);
+		assert_approx_eq!(1.56171875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabits_1() {
+		let result: f64 = data_storage::mebibytes::to_terabits(555500.0);
+		assert_approx_eq!(4.659871744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabits_2() {
+		let result: f64 = data_storage::mebibytes::to_terabits(508000.0);
+		assert_approx_eq!(4.261412864, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabits_3() {
+		let result: f64 = data_storage::mebibytes::to_terabits(812500.0);
+		assert_approx_eq!(6.815744, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibits_1() {
+		let result: f64 = data_storage::mebibytes::to_tebibits(909000.0);
+		assert_approx_eq!(6.935119628906, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibits_2() {
+		let result: f64 = data_storage::mebibytes::to_tebibits(1.2e+6);
+		assert_approx_eq!(9.1552734375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibits_3() {
+		let result: f64 = data_storage::mebibytes::to_tebibits(366000.0);
+		assert_approx_eq!(2.792358398438, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabits_1() {
+		let result: f64 = data_storage::mebibytes::to_petabits(1.234e+8);
+		assert_approx_eq!(1.0351542272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabits_2() {
+		let result: f64 = data_storage::mebibytes::to_petabits(9.876e+8);
+		assert_approx_eq!(8.2845892608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabits_3() {
+		let result: f64 = data_storage::mebibytes::to_petabits(2.5e+8);
+		assert_approx_eq!(2.097152, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibits_1() {
+		let result: f64 = data_storage::mebibytes::to_pebibits(6.4e+8);
+		assert_approx_eq!(4.768371582031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibits_2() {
+		let result: f64 = data_storage::mebibytes::to_pebibits(3.66e+8);
+		assert_approx_eq!(2.726912498474, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibits_3() {
+		let result: f64 = data_storage::mebibytes::to_pebibits(1.1e+9);
+		assert_approx_eq!(8.195638656616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bytes_1() {
+		let result: f64 = data_storage::mebibytes::to_bytes(0.67);
+		assert_approx_eq!(702545.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bytes_2() {
+		let result: f64 = data_storage::mebibytes::to_bytes(0.09876);
+		assert_approx_eq!(103557.36576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_bytes_3() {
+		let result: f64 = data_storage::mebibytes::to_bytes(0.15);
+		assert_approx_eq!(157286.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobytes_1() {
+		let result: f64 = data_storage::mebibytes::to_kilobytes(1.1);
+		assert_approx_eq!(1153.4336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobytes_2() {
+		let result: f64 = data_storage::mebibytes::to_kilobytes(6.7);
+		assert_approx_eq!(7025.4592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kilobytes_3() {
+		let result: f64 = data_storage::mebibytes::to_kilobytes(36.6);
+		assert_approx_eq!(38377.8816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibytes_1() {
+		let result: f64 = data_storage::mebibytes::to_kibibytes(98.76);
+		assert_approx_eq!(101130.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibytes_2() {
+		let result: f64 = data_storage::mebibytes::to_kibibytes(7.89);
+		assert_approx_eq!(8079.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_kibibytes_3() {
+		let result: f64 = data_storage::mebibytes::to_kibibytes(71.3);
+		assert_approx_eq!(73011.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabytes_1() {
+		let result: f64 = data_storage::mebibytes::to_megabytes(3.3);
+		assert_approx_eq!(3.4603008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabytes_2() {
+		let result: f64 = data_storage::mebibytes::to_megabytes(8.1);
+		assert_approx_eq!(8.4934656, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_megabytes_3() {
+		let result: f64 = data_storage::mebibytes::to_megabytes(42.195);
+		assert_approx_eq!(44.24466432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabytes_1() {
+		let result: f64 = data_storage::mebibytes::to_gigabytes(6700.0);
+		assert_approx_eq!(7.0254592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabytes_2() {
+		let result: f64 = data_storage::mebibytes::to_gigabytes(1999.0);
+		assert_approx_eq!(2.096103424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gigabytes_3() {
+		let result: f64 = data_storage::mebibytes::to_gigabytes(9090.0);
+		assert_approx_eq!(9.53155584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibytes_1() {
+		let result: f64 = data_storage::mebibytes::to_gibibytes(9876.0);
+		assert_approx_eq!(9.64453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibytes_2() {
+		let result: f64 = data_storage::mebibytes::to_gibibytes(1500.0);
+		assert_approx_eq!(1.46484375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_gibibytes_3() {
+		let result: f64 = data_storage::mebibytes::to_gibibytes(4500.0);
+		assert_approx_eq!(4.39453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabytes_1() {
+		let result: f64 = data_storage::mebibytes::to_terabytes(2.5e+6);
+		assert_approx_eq!(2.62144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabytes_2() {
+		let result: f64 = data_storage::mebibytes::to_terabytes(5.555e+6);
+		assert_approx_eq!(5.82483968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_terabytes_3() {
+		let result: f64 = data_storage::mebibytes::to_terabytes(7.0e+6);
+		assert_approx_eq!(7.340032, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibytes_1() {
+		let result: f64 = data_storage::mebibytes::to_tebibytes(4.5e+6);
+		assert_approx_eq!(4.291534423828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibytes_2() {
+		let result: f64 = data_storage::mebibytes::to_tebibytes(5.08e+6);
+		assert_approx_eq!(4.844665527344, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_tebibytes_3() {
+		let result: f64 = data_storage::mebibytes::to_tebibytes(1.7e+6);
+		assert_approx_eq!(1.621246337891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabytes_1() {
+		let result: f64 = data_storage::mebibytes::to_petabytes(9.09e+9);
+		assert_approx_eq!(9.53155584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabytes_2() {
+		let result: f64 = data_storage::mebibytes::to_petabytes(1.999e+9);
+		assert_approx_eq!(2.096103424, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_petabytes_3() {
+		let result: f64 = data_storage::mebibytes::to_petabytes(9.876e+8);
+		assert_approx_eq!(1.0355736576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibytes_1() {
+		let result: f64 = data_storage::mebibytes::to_pebibytes(5.08e+9);
+		assert_approx_eq!(4.731118679047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibytes_2() {
+		let result: f64 = data_storage::mebibytes::to_pebibytes(4.5e+9);
+		assert_approx_eq!(4.19095158577, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmebibytes_to_pebibytes_3() {
+		let result: f64 = data_storage::mebibytes::to_pebibytes(2.5e+9);
+		assert_approx_eq!(2.328306436539, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1524,6 +5353,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabits_to_kibibits_1() {
+		let result: f64 = data_storage::megabits::to_kibibits(150.0);
+		assert_approx_eq!(146484.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_kibibits_2() {
+		let result: f64 = data_storage::megabits::to_kibibits(17.0);
+		assert_approx_eq!(16601.5625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_kibibits_3() {
+		let result: f64 = data_storage::megabits::to_kibibits(5.08);
+		assert_approx_eq!(4960.9375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_mebibits_1() {
+		let result: f64 = data_storage::megabits::to_mebibits(80.9);
+		assert_approx_eq!(77.15225, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_mebibits_2() {
+		let result: f64 = data_storage::megabits::to_mebibits(12.34);
+		assert_approx_eq!(11.768341, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_mebibits_3() {
+		let result: f64 = data_storage::megabits::to_mebibits(900.0);
+		assert_approx_eq!(858.307, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabits_to_gigabits_1() {
 		let result: f64 = data_storage::megabits::to_gigabits(900.0);
 		assert_approx_eq!(0.9, result, 0.01);
@@ -1541,6 +5412,27 @@ mod tests {
 	fn it_convert_knownmegabits_to_gigabits_3() {
 		let result: f64 = data_storage::megabits::to_gigabits(189.1);
 		assert_approx_eq!(0.1891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibits_1() {
+		let result: f64 = data_storage::megabits::to_gibibits(90.0);
+		assert_approx_eq!(0.083819, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibits_2() {
+		let result: f64 = data_storage::megabits::to_gibibits(100.4);
+		assert_approx_eq!(0.093504786, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibits_3() {
+		let result: f64 = data_storage::megabits::to_gibibits(1288.49);
+		assert_approx_eq!(1.2, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1566,6 +5458,90 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabits_to_tebibits_1() {
+		let result: f64 = data_storage::megabits::to_tebibits(18990.0);
+		assert_approx_eq!(0.017271304, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_tebibits_2() {
+		let result: f64 = data_storage::megabits::to_tebibits(600900.0);
+		assert_approx_eq!(0.546515366, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_tebibits_3() {
+		let result: f64 = data_storage::megabits::to_tebibits(989560.0);
+		assert_approx_eq!(0.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_petabits_1() {
+		let result: f64 = data_storage::megabits::to_petabits(10090000.0);
+		assert_approx_eq!(0.01009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_petabits_2() {
+		let result: f64 = data_storage::megabits::to_petabits(100900666.0);
+		assert_approx_eq!(0.100900666, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_petabits_3() {
+		let result: f64 = data_storage::megabits::to_petabits(8.1e+9);
+		assert_approx_eq!(8.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibits_1() {
+		let result: f64 = data_storage::megabits::to_pebibits(100900666.0);
+		assert_approx_eq!(0.0896177940746, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibits_2() {
+		let result: f64 = data_storage::megabits::to_pebibits(50012345.0);
+		assert_approx_eq!(0.044419885548, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibits_3() {
+		let result: f64 = data_storage::megabits::to_pebibits(3.33e+9);
+		assert_approx_eq!(2.957634137601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_bytes_1() {
+		let result: f64 = data_storage::megabits::to_bytes(1.2);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_bytes_2() {
+		let result: f64 = data_storage::megabits::to_bytes(0.3);
+		assert_approx_eq!(37500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_bytes_3() {
+		let result: f64 = data_storage::megabits::to_bytes(0.0987664);
+		assert_approx_eq!(12345.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabits_to_kilobytes_1() {
 		let result: f64 = data_storage::megabits::to_kilobytes(9.0);
 		assert_approx_eq!(1125.0, result, 0.01);
@@ -1583,6 +5559,27 @@ mod tests {
 	fn it_convert_knownmegabits_to_kilobytes_3() {
 		let result: f64 = data_storage::megabits::to_kilobytes(98.1);
 		assert_approx_eq!(12262.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_kibibytes_1() {
+		let result: f64 = data_storage::megabits::to_kibibytes(0.09876639999999999);
+		assert_approx_eq!(12.0564453125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_kibibytes_2() {
+		let result: f64 = data_storage::megabits::to_kibibytes(3.2);
+		assert_approx_eq!(390.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_kibibytes_3() {
+		let result: f64 = data_storage::megabits::to_kibibytes(5.08);
+		assert_approx_eq!(620.1171875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1608,6 +5605,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabits_to_mebibytes_1() {
+		let result: f64 = data_storage::megabits::to_mebibytes(90.1);
+		assert_approx_eq!(10.74076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_mebibytes_2() {
+		let result: f64 = data_storage::megabits::to_mebibytes(123.0);
+		assert_approx_eq!(14.6627, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_mebibytes_3() {
+		let result: f64 = data_storage::megabits::to_mebibytes(800.0);
+		assert_approx_eq!(95.3674, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabits_to_gigabytes_1() {
 		let result: f64 = data_storage::megabits::to_gigabytes(900.0);
 		assert_approx_eq!(0.1125, result, 0.01);
@@ -1625,6 +5643,27 @@ mod tests {
 	fn it_convert_knownmegabits_to_gigabytes_3() {
 		let result: f64 = data_storage::megabits::to_gigabytes(9988.0);
 		assert_approx_eq!(1.2485, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibytes_1() {
+		let result: f64 = data_storage::megabits::to_gibibytes(1002.0);
+		assert_approx_eq!(0.1166482, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibytes_2() {
+		let result: f64 = data_storage::megabits::to_gibibytes(1717.99);
+		assert_approx_eq!(0.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_gibibytes_3() {
+		let result: f64 = data_storage::megabits::to_gibibytes(900.0);
+		assert_approx_eq!(0.104774, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1650,44 +5689,65 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_kibibits_1() {
-		let result: f64 = data_storage::megabits::to_kibibits(12.0);
-		assert_approx_eq!(11718.756, result, 0.01);
+	fn it_convert_knownmegabits_to_tebibytes_1() {
+		let result: f64 = data_storage::megabits::to_tebibytes(100900.0);
+		assert_approx_eq!(0.0114710019, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_kibibits_2() {
-		let result: f64 = data_storage::megabits::to_kibibits(0.9);
-		assert_approx_eq!(878.906, result, 0.01);
+	fn it_convert_knownmegabits_to_tebibytes_2() {
+		let result: f64 = data_storage::megabits::to_tebibytes(90.0);
+		assert_approx_eq!(1.0232e-5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_kibibits_3() {
-		let result: f64 = data_storage::megabits::to_kibibits(1.23);
-		assert_approx_eq!(1201.172, result, 0.01);
+	fn it_convert_knownmegabits_to_tebibytes_3() {
+		let result: f64 = data_storage::megabits::to_tebibytes(703687.4);
+		assert_approx_eq!(0.08, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_mebibits_1() {
-		let result: f64 = data_storage::megabits::to_mebibits(4.5);
-		assert_approx_eq!(4.29153, result, 0.01);
+	fn it_convert_knownmegabits_to_petabytes_1() {
+		let result: f64 = data_storage::megabits::to_petabytes(90000800.0);
+		assert_approx_eq!(0.0112501, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_mebibits_2() {
-		let result: f64 = data_storage::megabits::to_mebibits(0.8);
-		assert_approx_eq!(0.762939, result, 0.01);
+	fn it_convert_knownmegabits_to_petabytes_2() {
+		let result: f64 = data_storage::megabits::to_petabytes(123456789.0);
+		assert_approx_eq!(0.015432098625, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabits_to_mebibits_3() {
-		let result: f64 = data_storage::megabits::to_mebibits(900.0);
-		assert_approx_eq!(858.307, result, 0.01);
+	fn it_convert_knownmegabits_to_petabytes_3() {
+		let result: f64 = data_storage::megabits::to_petabytes(64000000.0);
+		assert_approx_eq!(0.008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibytes_1() {
+		let result: f64 = data_storage::megabits::to_pebibytes(640000000.0);
+		assert_approx_eq!(0.071054273576, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibytes_2() {
+		let result: f64 = data_storage::megabits::to_pebibytes(81064793.0);
+		assert_approx_eq!(0.009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabits_to_pebibytes_3() {
+		let result: f64 = data_storage::megabits::to_pebibytes(9201232876.0);
+		assert_approx_eq!(1.021542059387, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1707,7 +5767,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmegabytes_to_bits_3() {
-		let result: f64 = data_storage::megabytes::to_bits(3e-5);
+		let result: f64 = data_storage::megabytes::to_bits(3.0e-5);
 		assert_approx_eq!(240.0, result, 0.01);
 	}
 
@@ -1734,6 +5794,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabytes_to_kibibits_1() {
+		let result: f64 = data_storage::megabytes::to_kibibits(6.0);
+		assert_approx_eq!(46875.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_kibibits_2() {
+		let result: f64 = data_storage::megabytes::to_kibibits(0.9);
+		assert_approx_eq!(7031.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_kibibits_3() {
+		let result: f64 = data_storage::megabytes::to_kibibits(0.03);
+		assert_approx_eq!(234.375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabytes_to_megabits_1() {
 		let result: f64 = data_storage::megabytes::to_megabits(3.0);
 		assert_approx_eq!(24.0, result, 0.01);
@@ -1751,6 +5832,27 @@ mod tests {
 	fn it_convert_knownmegabytes_to_megabits_3() {
 		let result: f64 = data_storage::megabytes::to_megabits(13.0);
 		assert_approx_eq!(104.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibits_1() {
+		let result: f64 = data_storage::megabytes::to_mebibits(0.03);
+		assert_approx_eq!(0.2288818, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibits_2() {
+		let result: f64 = data_storage::megabytes::to_mebibits(4.5);
+		assert_approx_eq!(34.3323, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibits_3() {
+		let result: f64 = data_storage::megabytes::to_mebibits(80.1);
+		assert_approx_eq!(611.1145, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1776,6 +5878,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabytes_to_gibibits_1() {
+		let result: f64 = data_storage::megabytes::to_gibibits(250.0);
+		assert_approx_eq!(1.862645149231, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_gibibits_2() {
+		let result: f64 = data_storage::megabytes::to_gibibits(987.6);
+		assert_approx_eq!(7.358193397522, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_gibibits_3() {
+		let result: f64 = data_storage::megabytes::to_gibibits(330.0);
+		assert_approx_eq!(2.458691596985, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabytes_to_terabits_1() {
 		let result: f64 = data_storage::megabytes::to_terabits(18000.0);
 		assert_approx_eq!(0.144, result, 0.01);
@@ -1791,8 +5914,92 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmegabytes_to_terabits_3() {
-		let result: f64 = data_storage::megabytes::to_terabits(9e12);
+		let result: f64 = data_storage::megabytes::to_terabits(9.0e12);
 		assert_approx_eq!(72000000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_tebibits_1() {
+		let result: f64 = data_storage::megabytes::to_tebibits(700000.0);
+		assert_approx_eq!(5.093170329928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_tebibits_2() {
+		let result: f64 = data_storage::megabytes::to_tebibits(1.234e+6);
+		assert_approx_eq!(8.978531695902, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_tebibits_3() {
+		let result: f64 = data_storage::megabytes::to_tebibits(1.2e+6);
+		assert_approx_eq!(8.73114913702, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_petabits_1() {
+		let result: f64 = data_storage::megabytes::to_petabits(7.89e+8);
+		assert_approx_eq!(6.312, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_petabits_2() {
+		let result: f64 = data_storage::megabytes::to_petabits(2.5e+8);
+		assert_approx_eq!(2.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_petabits_3() {
+		let result: f64 = data_storage::megabytes::to_petabits(7.0e+8);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibits_1() {
+		let result: f64 = data_storage::megabytes::to_pebibits(9.876e+8);
+		assert_approx_eq!(7.017320058367, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibits_2() {
+		let result: f64 = data_storage::megabytes::to_pebibits(8.1e+8);
+		assert_approx_eq!(5.755396159657, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibits_3() {
+		let result: f64 = data_storage::megabytes::to_pebibits(8.125e+8);
+		assert_approx_eq!(5.773159728051, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_bytes_1() {
+		let result: f64 = data_storage::megabytes::to_bytes(0.64);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_bytes_2() {
+		let result: f64 = data_storage::megabytes::to_bytes(0.1234);
+		assert_approx_eq!(123400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_bytes_3() {
+		let result: f64 = data_storage::megabytes::to_bytes(0.5555);
+		assert_approx_eq!(555500.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1818,6 +6025,48 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmegabytes_to_kibibytes_1() {
+		let result: f64 = data_storage::megabytes::to_kibibytes(36.6);
+		assert_approx_eq!(35742.1875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_kibibytes_2() {
+		let result: f64 = data_storage::megabytes::to_kibibytes(8.1);
+		assert_approx_eq!(7910.15625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_kibibytes_3() {
+		let result: f64 = data_storage::megabytes::to_kibibytes(90.9);
+		assert_approx_eq!(88769.53125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibytes_1() {
+		let result: f64 = data_storage::megabytes::to_mebibytes(7.89);
+		assert_approx_eq!(7.524490356445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibytes_2() {
+		let result: f64 = data_storage::megabytes::to_mebibytes(333.0);
+		assert_approx_eq!(317.5735473633, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_mebibytes_3() {
+		let result: f64 = data_storage::megabytes::to_mebibytes(7.0);
+		assert_approx_eq!(6.675720214844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmegabytes_to_gigabytes_1() {
 		let result: f64 = data_storage::megabytes::to_gigabytes(123.4);
 		assert_approx_eq!(0.1234, result, 0.01);
@@ -1833,8 +6082,29 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownmegabytes_to_gigabytes_3() {
-		let result: f64 = data_storage::megabytes::to_gigabytes(8e6);
+		let result: f64 = data_storage::megabytes::to_gigabytes(8.0e6);
 		assert_approx_eq!(8000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_gibibytes_1() {
+		let result: f64 = data_storage::megabytes::to_gibibytes(1700.0);
+		assert_approx_eq!(1.583248376846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_gibibytes_2() {
+		let result: f64 = data_storage::megabytes::to_gibibytes(1500.0);
+		assert_approx_eq!(1.396983861923, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_gibibytes_3() {
+		let result: f64 = data_storage::megabytes::to_gibibytes(4219.5);
+		assert_approx_eq!(3.92971560359, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1860,44 +6130,2711 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_kibibits_1() {
-		let result: f64 = data_storage::megabytes::to_kibibits(6.0);
-		assert_approx_eq!(46875.0, result, 0.01);
+	fn it_convert_knownmegabytes_to_tebibytes_1() {
+		let result: f64 = data_storage::megabytes::to_tebibytes(7.89e+6);
+		assert_approx_eq!(7.175913196988, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_kibibits_2() {
-		let result: f64 = data_storage::megabytes::to_kibibits(0.9);
-		assert_approx_eq!(7031.25, result, 0.01);
+	fn it_convert_knownmegabytes_to_tebibytes_2() {
+		let result: f64 = data_storage::megabytes::to_tebibytes(5.08e+6);
+		assert_approx_eq!(4.620233085006, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_kibibits_3() {
-		let result: f64 = data_storage::megabytes::to_kibibits(0.03);
-		assert_approx_eq!(234.375, result, 0.01);
+	fn it_convert_knownmegabytes_to_tebibytes_3() {
+		let result: f64 = data_storage::megabytes::to_tebibytes(1.7e+6);
+		assert_approx_eq!(1.546140993014, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_mebibits_1() {
-		let result: f64 = data_storage::megabytes::to_mebibits(0.03);
-		assert_approx_eq!(0.2288818, result, 0.01);
+	fn it_convert_knownmegabytes_to_petabytes_1() {
+		let result: f64 = data_storage::megabytes::to_petabytes(4.5e+9);
+		assert_approx_eq!(4.5, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_mebibits_2() {
-		let result: f64 = data_storage::megabytes::to_mebibits(4.5);
-		assert_approx_eq!(34.3323, result, 0.01);
+	fn it_convert_knownmegabytes_to_petabytes_2() {
+		let result: f64 = data_storage::megabytes::to_petabytes(3.33e+9);
+		assert_approx_eq!(3.33, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownmegabytes_to_mebibits_3() {
-		let result: f64 = data_storage::megabytes::to_mebibits(80.1);
-		assert_approx_eq!(611.1145, result, 0.01);
+	fn it_convert_knownmegabytes_to_petabytes_3() {
+		let result: f64 = data_storage::megabytes::to_petabytes(1.5e+9);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibytes_1() {
+		let result: f64 = data_storage::megabytes::to_pebibytes(3.66e+9);
+		assert_approx_eq!(3.250733016102, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibytes_2() {
+		let result: f64 = data_storage::megabytes::to_pebibytes(1.1e+10);
+		assert_approx_eq!(9.769962616701, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegabytes_to_pebibytes_3() {
+		let result: f64 = data_storage::megabytes::to_pebibytes(1.234e+9);
+		assert_approx_eq!(1.09601216991, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bits_1() {
+		let result: f64 = data_storage::pebibits::to_bits(8.125e-10);
+		assert_approx_eq!(914793.6743096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bits_2() {
+		let result: f64 = data_storage::pebibits::to_bits(9.09e-11);
+		assert_approx_eq!(102344.301532, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bits_3() {
+		let result: f64 = data_storage::pebibits::to_bits(3.33e-10);
+		assert_approx_eq!(374924.6689786, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobits_1() {
+		let result: f64 = data_storage::pebibits::to_kilobits(5.555e-7);
+		assert_approx_eq!(625437.3982511, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobits_2() {
+		let result: f64 = data_storage::pebibits::to_kilobits(1.999e-7);
+		assert_approx_eq!(225067.3913778, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobits_3() {
+		let result: f64 = data_storage::pebibits::to_kilobits(1.2e-7);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibits_1() {
+		let result: f64 = data_storage::pebibits::to_kibibits(5.555e-7);
+		assert_approx_eq!(610778.7092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibits_2() {
+		let result: f64 = data_storage::pebibits::to_kibibits(4.2195e-7);
+		assert_approx_eq!(463938.9313401, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibits_3() {
+		let result: f64 = data_storage::pebibits::to_kibibits(7.13e-7);
+		assert_approx_eq!(783951.7906043, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabits_1() {
+		let result: f64 = data_storage::pebibits::to_megabits(0.0001999);
+		assert_approx_eq!(225067.3913778, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabits_2() {
+		let result: f64 = data_storage::pebibits::to_megabits(0.00025);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabits_3() {
+		let result: f64 = data_storage::pebibits::to_megabits(0.0007);
+		assert_approx_eq!(788129.9347898, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibits_1() {
+		let result: f64 = data_storage::pebibits::to_mebibits(0.00009876);
+		assert_approx_eq!(106042.7425382, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibits_2() {
+		let result: f64 = data_storage::pebibits::to_mebibits(0.0008125);
+		assert_approx_eq!(872415.232, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibits_3() {
+		let result: f64 = data_storage::pebibits::to_mebibits(0.00025);
+		assert_approx_eq!(268435.456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabits_1() {
+		let result: f64 = data_storage::pebibits::to_gigabits(0.366);
+		assert_approx_eq!(412079.3659044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabits_2() {
+		let result: f64 = data_storage::pebibits::to_gigabits(0.25);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabits_3() {
+		let result: f64 = data_storage::pebibits::to_gigabits(0.67);
+		assert_approx_eq!(754352.9375846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibits_1() {
+		let result: f64 = data_storage::pebibits::to_gibibits(0.5555);
+		assert_approx_eq!(582483.968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibits_2() {
+		let result: f64 = data_storage::pebibits::to_gibibits(0.508);
+		assert_approx_eq!(532676.608, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibits_3() {
+		let result: f64 = data_storage::pebibits::to_gibibits(0.789);
+		assert_approx_eq!(827326.464, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabits_1() {
+		let result: f64 = data_storage::pebibits::to_terabits(6.7);
+		assert_approx_eq!(7543.529375846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabits_2() {
+		let result: f64 = data_storage::pebibits::to_terabits(12.0);
+		assert_approx_eq!(13510.79888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabits_3() {
+		let result: f64 = data_storage::pebibits::to_terabits(71.3);
+		assert_approx_eq!(80276.66335788, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibits_1() {
+		let result: f64 = data_storage::pebibits::to_tebibits(5.08);
+		assert_approx_eq!(5201.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibits_2() {
+		let result: f64 = data_storage::pebibits::to_tebibits(7.89);
+		assert_approx_eq!(8079.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibits_3() {
+		let result: f64 = data_storage::pebibits::to_tebibits(71.3);
+		assert_approx_eq!(73011.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabits_1() {
+		let result: f64 = data_storage::pebibits::to_petabits(4.5);
+		assert_approx_eq!(5.066549580792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabits_2() {
+		let result: f64 = data_storage::pebibits::to_petabits(55.55);
+		assert_approx_eq!(62.54373982511, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabits_3() {
+		let result: f64 = data_storage::pebibits::to_petabits(98.76);
+		assert_approx_eq!(111.1938747998, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bytes_1() {
+		let result: f64 = data_storage::pebibits::to_bytes(1.5e-9);
+		assert_approx_eq!(211106.232533, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bytes_2() {
+		let result: f64 = data_storage::pebibits::to_bytes(2.5e-9);
+		assert_approx_eq!(351843.7208883, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_bytes_3() {
+		let result: f64 = data_storage::pebibits::to_bytes(9.09e-10);
+		assert_approx_eq!(127930.376915, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobytes_1() {
+		let result: f64 = data_storage::pebibits::to_kilobytes(0.000001234);
+		assert_approx_eq!(173670.0606305, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobytes_2() {
+		let result: f64 = data_storage::pebibits::to_kilobytes(0.0000042195);
+		assert_approx_eq!(593841.8321153, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kilobytes_3() {
+		let result: f64 = data_storage::pebibits::to_kilobytes(7.13e-7);
+		assert_approx_eq!(100345.8291973, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibytes_1() {
+		let result: f64 = data_storage::pebibits::to_kibibytes(0.00000333);
+		assert_approx_eq!(457671.7150618, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibytes_2() {
+		let result: f64 = data_storage::pebibits::to_kibibytes(0.0000012);
+		assert_approx_eq!(164926.7441664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_kibibytes_3() {
+		let result: f64 = data_storage::pebibits::to_kibibytes(0.0000064);
+		assert_approx_eq!(879609.3022208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabytes_1() {
+		let result: f64 = data_storage::pebibits::to_megabytes(0.007);
+		assert_approx_eq!(985162.4184873, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabytes_2() {
+		let result: f64 = data_storage::pebibits::to_megabytes(0.0017);
+		assert_approx_eq!(239253.7302041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_megabytes_3() {
+		let result: f64 = data_storage::pebibits::to_megabytes(0.0025);
+		assert_approx_eq!(351843.7208883, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibytes_1() {
+		let result: f64 = data_storage::pebibits::to_mebibytes(0.00081);
+		assert_approx_eq!(108716.35968, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibytes_2() {
+		let result: f64 = data_storage::pebibits::to_mebibytes(0.0045);
+		assert_approx_eq!(603979.776, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_mebibytes_3() {
+		let result: f64 = data_storage::pebibits::to_mebibytes(0.0064);
+		assert_approx_eq!(858993.4592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabytes_1() {
+		let result: f64 = data_storage::pebibits::to_gigabytes(6.4);
+		assert_approx_eq!(900719.9254741, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabytes_2() {
+		let result: f64 = data_storage::pebibits::to_gigabytes(2.5);
+		assert_approx_eq!(351843.7208883, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gigabytes_3() {
+		let result: f64 = data_storage::pebibits::to_gigabytes(4.5);
+		assert_approx_eq!(633318.697599, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibytes_1() {
+		let result: f64 = data_storage::pebibits::to_gibibytes(1.5);
+		assert_approx_eq!(196608.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibytes_2() {
+		let result: f64 = data_storage::pebibits::to_gibibytes(3.66);
+		assert_approx_eq!(479723.52, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_gibibytes_3() {
+		let result: f64 = data_storage::pebibits::to_gibibytes(0.7);
+		assert_approx_eq!(91750.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabytes_1() {
+		let result: f64 = data_storage::pebibits::to_terabytes(42.195);
+		assert_approx_eq!(5938.418321153, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabytes_2() {
+		let result: f64 = data_storage::pebibits::to_terabytes(0.7);
+		assert_approx_eq!(98.51624184873, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_terabytes_3() {
+		let result: f64 = data_storage::pebibits::to_terabytes(17.0);
+		assert_approx_eq!(2392.537302041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibytes_1() {
+		let result: f64 = data_storage::pebibits::to_tebibytes(6.7);
+		assert_approx_eq!(857.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibytes_2() {
+		let result: f64 = data_storage::pebibits::to_tebibytes(812.5);
+		assert_approx_eq!(104000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_tebibytes_3() {
+		let result: f64 = data_storage::pebibits::to_tebibytes(333.0);
+		assert_approx_eq!(42624.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabytes_1() {
+		let result: f64 = data_storage::pebibits::to_petabytes(17.0);
+		assert_approx_eq!(2.392537302041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabytes_2() {
+		let result: f64 = data_storage::pebibits::to_petabytes(25.0);
+		assert_approx_eq!(3.518437208883, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_petabytes_3() {
+		let result: f64 = data_storage::pebibits::to_petabytes(150.0);
+		assert_approx_eq!(21.1106232533, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_pebibytes_1() {
+		let result: f64 = data_storage::pebibits::to_pebibytes(50.8);
+		assert_approx_eq!(6.35, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_pebibytes_2() {
+		let result: f64 = data_storage::pebibits::to_pebibytes(33.0);
+		assert_approx_eq!(4.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibits_to_pebibytes_3() {
+		let result: f64 = data_storage::pebibits::to_pebibytes(45.0);
+		assert_approx_eq!(5.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bits_1() {
+		let result: f64 = data_storage::pebibytes::to_bits(9.876e-11);
+		assert_approx_eq!(889550.9983982, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bits_2() {
+		let result: f64 = data_storage::pebibytes::to_bits(1.999e-11);
+		assert_approx_eq!(180053.9131023, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bits_3() {
+		let result: f64 = data_storage::pebibytes::to_bits(5.08e-11);
+		assert_approx_eq!(457565.7221408, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobits_1() {
+		let result: f64 = data_storage::pebibytes::to_kilobits(9.09e-8);
+		assert_approx_eq!(818754.412256, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobits_2() {
+		let result: f64 = data_storage::pebibytes::to_kilobits(9.876e-8);
+		assert_approx_eq!(889550.9983982, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobits_3() {
+		let result: f64 = data_storage::pebibytes::to_kilobits(4.2195e-8);
+		assert_approx_eq!(380058.7725538, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibits_1() {
+		let result: f64 = data_storage::pebibytes::to_kibibits(7.13e-8);
+		assert_approx_eq!(627161.4324834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibits_2() {
+		let result: f64 = data_storage::pebibytes::to_kibibits(2.5e-8);
+		assert_approx_eq!(219902.3255552, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibits_3() {
+		let result: f64 = data_storage::pebibytes::to_kibibits(3.66e-8);
+		assert_approx_eq!(321937.0046128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabits_1() {
+		let result: f64 = data_storage::pebibytes::to_megabits(0.00005555);
+		assert_approx_eq!(500349.9186009, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabits_2() {
+		let result: f64 = data_storage::pebibytes::to_megabits(0.0000713);
+		assert_approx_eq!(642213.306863, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabits_3() {
+		let result: f64 = data_storage::pebibytes::to_megabits(0.0000909);
+		assert_approx_eq!(818754.412256, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibits_1() {
+		let result: f64 = data_storage::pebibytes::to_mebibits(0.0000789);
+		assert_approx_eq!(677745.8393088, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibits_2() {
+		let result: f64 = data_storage::pebibytes::to_mebibits(0.0000713);
+		assert_approx_eq!(612462.3364096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibits_3() {
+		let result: f64 = data_storage::pebibytes::to_mebibits(0.000025);
+		assert_approx_eq!(214748.3648, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabits_1() {
+		let result: f64 = data_storage::pebibytes::to_gigabits(0.0713);
+		assert_approx_eq!(642213.306863, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabits_2() {
+		let result: f64 = data_storage::pebibytes::to_gigabits(0.042195);
+		assert_approx_eq!(380058.7725538, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabits_3() {
+		let result: f64 = data_storage::pebibytes::to_gigabits(0.08125);
+		assert_approx_eq!(731834.9394477, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibits_1() {
+		let result: f64 = data_storage::pebibytes::to_gibibits(0.012);
+		assert_approx_eq!(100663.296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibits_2() {
+		let result: f64 = data_storage::pebibytes::to_gibibits(0.017);
+		assert_approx_eq!(142606.336, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibits_3() {
+		let result: f64 = data_storage::pebibytes::to_gibibits(0.033);
+		assert_approx_eq!(276824.064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabits_1() {
+		let result: f64 = data_storage::pebibytes::to_terabits(3.3);
+		assert_approx_eq!(29723.75754065, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabits_2() {
+		let result: f64 = data_storage::pebibytes::to_terabits(0.7);
+		assert_approx_eq!(6305.039478319, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabits_3() {
+		let result: f64 = data_storage::pebibytes::to_terabits(8.1);
+		assert_approx_eq!(72958.3139634, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibits_1() {
+		let result: f64 = data_storage::pebibytes::to_tebibits(6.7);
+		assert_approx_eq!(54886.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibits_2() {
+		let result: f64 = data_storage::pebibytes::to_tebibits(33.3);
+		assert_approx_eq!(272793.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibits_3() {
+		let result: f64 = data_storage::pebibytes::to_tebibits(5.08);
+		assert_approx_eq!(41615.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabits_1() {
+		let result: f64 = data_storage::pebibytes::to_petabits(333.0);
+		assert_approx_eq!(2999.397351829, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabits_2() {
+		let result: f64 = data_storage::pebibytes::to_petabits(98.76);
+		assert_approx_eq!(889.5509983982, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabits_3() {
+		let result: f64 = data_storage::pebibytes::to_petabits(17.0);
+		assert_approx_eq!(153.1223873306, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_pebibits_1() {
+		let result: f64 = data_storage::pebibytes::to_pebibits(98.76);
+		assert_approx_eq!(790.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_pebibits_2() {
+		let result: f64 = data_storage::pebibytes::to_pebibits(55.55);
+		assert_approx_eq!(444.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_pebibits_3() {
+		let result: f64 = data_storage::pebibytes::to_pebibits(90.9);
+		assert_approx_eq!(727.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bytes_1() {
+		let result: f64 = data_storage::pebibytes::to_bytes(4.2195e-10);
+		assert_approx_eq!(475073.4656922, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bytes_2() {
+		let result: f64 = data_storage::pebibytes::to_bytes(8.125e-10);
+		assert_approx_eq!(914793.6743096, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_bytes_3() {
+		let result: f64 = data_storage::pebibytes::to_bytes(3.3e-10);
+		assert_approx_eq!(371546.9692581, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobytes_1() {
+		let result: f64 = data_storage::pebibytes::to_kilobytes(2.5e-7);
+		assert_approx_eq!(281474.9767107, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobytes_2() {
+		let result: f64 = data_storage::pebibytes::to_kilobytes(1.2e-7);
+		assert_approx_eq!(135107.9888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kilobytes_3() {
+		let result: f64 = data_storage::pebibytes::to_kilobytes(6.7e-7);
+		assert_approx_eq!(754352.9375846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibytes_1() {
+		let result: f64 = data_storage::pebibytes::to_kibibytes(2.5e-7);
+		assert_approx_eq!(274877.906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibytes_2() {
+		let result: f64 = data_storage::pebibytes::to_kibibytes(9.876e-8);
+		assert_approx_eq!(108587.7683592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_kibibytes_3() {
+		let result: f64 = data_storage::pebibytes::to_kibibytes(5.555e-7);
+		assert_approx_eq!(610778.7092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabytes_1() {
+		let result: f64 = data_storage::pebibytes::to_megabytes(0.000713);
+		assert_approx_eq!(802766.6335788, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabytes_2() {
+		let result: f64 = data_storage::pebibytes::to_megabytes(0.000366);
+		assert_approx_eq!(412079.3659044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_megabytes_3() {
+		let result: f64 = data_storage::pebibytes::to_megabytes(0.000508);
+		assert_approx_eq!(571957.1526761, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibytes_1() {
+		let result: f64 = data_storage::pebibytes::to_mebibytes(0.00025);
+		assert_approx_eq!(268435.456, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibytes_2() {
+		let result: f64 = data_storage::pebibytes::to_mebibytes(0.00011);
+		assert_approx_eq!(118111.60064, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_mebibytes_3() {
+		let result: f64 = data_storage::pebibytes::to_mebibytes(0.00012);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabytes_1() {
+		let result: f64 = data_storage::pebibytes::to_gigabytes(0.17);
+		assert_approx_eq!(191402.9841632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabytes_2() {
+		let result: f64 = data_storage::pebibytes::to_gigabytes(0.1234);
+		assert_approx_eq!(138936.0485044, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gigabytes_3() {
+		let result: f64 = data_storage::pebibytes::to_gigabytes(0.508);
+		assert_approx_eq!(571957.1526761, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibytes_1() {
+		let result: f64 = data_storage::pebibytes::to_gibibytes(0.64);
+		assert_approx_eq!(671088.64, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibytes_2() {
+		let result: f64 = data_storage::pebibytes::to_gibibytes(0.17);
+		assert_approx_eq!(178257.92, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_gibibytes_3() {
+		let result: f64 = data_storage::pebibytes::to_gibibytes(0.25);
+		assert_approx_eq!(262144.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabytes_1() {
+		let result: f64 = data_storage::pebibytes::to_terabytes(12.0);
+		assert_approx_eq!(13510.79888211, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabytes_2() {
+		let result: f64 = data_storage::pebibytes::to_terabytes(64.0);
+		assert_approx_eq!(72057.59403793, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_terabytes_3() {
+		let result: f64 = data_storage::pebibytes::to_terabytes(6.7);
+		assert_approx_eq!(7543.529375846, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibytes_1() {
+		let result: f64 = data_storage::pebibytes::to_tebibytes(7.89);
+		assert_approx_eq!(8079.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibytes_2() {
+		let result: f64 = data_storage::pebibytes::to_tebibytes(0.7);
+		assert_approx_eq!(716.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_tebibytes_3() {
+		let result: f64 = data_storage::pebibytes::to_tebibytes(333.0);
+		assert_approx_eq!(340992.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabytes_1() {
+		let result: f64 = data_storage::pebibytes::to_petabytes(333.0);
+		assert_approx_eq!(374.9246689786, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabytes_2() {
+		let result: f64 = data_storage::pebibytes::to_petabytes(4.5);
+		assert_approx_eq!(5.066549580792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpebibytes_to_petabytes_3() {
+		let result: f64 = data_storage::pebibytes::to_petabytes(17.0);
+		assert_approx_eq!(19.14029841632, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bits_1() {
+		let result: f64 = data_storage::petabits::to_bits(5.08e-10);
+		assert_approx_eq!(508000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bits_2() {
+		let result: f64 = data_storage::petabits::to_bits(4.2195e-10);
+		assert_approx_eq!(421950.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bits_3() {
+		let result: f64 = data_storage::petabits::to_bits(1.5e-10);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobits_1() {
+		let result: f64 = data_storage::petabits::to_kilobits(1.1e-7);
+		assert_approx_eq!(110000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobits_2() {
+		let result: f64 = data_storage::petabits::to_kilobits(8.1e-7);
+		assert_approx_eq!(810000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobits_3() {
+		let result: f64 = data_storage::petabits::to_kilobits(5.555e-7);
+		assert_approx_eq!(555500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibits_1() {
+		let result: f64 = data_storage::petabits::to_kibibits(3.33e-7);
+		assert_approx_eq!(325195.3125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibits_2() {
+		let result: f64 = data_storage::petabits::to_kibibits(9.876e-7);
+		assert_approx_eq!(964453.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibits_3() {
+		let result: f64 = data_storage::petabits::to_kibibits(3.3e-7);
+		assert_approx_eq!(322265.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabits_1() {
+		let result: f64 = data_storage::petabits::to_megabits(0.00025);
+		assert_approx_eq!(250000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabits_2() {
+		let result: f64 = data_storage::petabits::to_megabits(0.00081);
+		assert_approx_eq!(810000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabits_3() {
+		let result: f64 = data_storage::petabits::to_megabits(0.00017);
+		assert_approx_eq!(170000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibits_1() {
+		let result: f64 = data_storage::petabits::to_mebibits(0.0001234);
+		assert_approx_eq!(117683.4106445, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibits_2() {
+		let result: f64 = data_storage::petabits::to_mebibits(0.00025);
+		assert_approx_eq!(238418.5791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibits_3() {
+		let result: f64 = data_storage::petabits::to_mebibits(0.000333);
+		assert_approx_eq!(317573.5473633, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabits_1() {
+		let result: f64 = data_storage::petabits::to_gigabits(0.909);
+		assert_approx_eq!(909000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabits_2() {
+		let result: f64 = data_storage::petabits::to_gigabits(0.33);
+		assert_approx_eq!(330000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabits_3() {
+		let result: f64 = data_storage::petabits::to_gigabits(0.1999);
+		assert_approx_eq!(199900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibits_1() {
+		let result: f64 = data_storage::petabits::to_gibibits(0.1234);
+		assert_approx_eq!(114925.2057076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibits_2() {
+		let result: f64 = data_storage::petabits::to_gibibits(0.333);
+		assert_approx_eq!(310130.417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibits_3() {
+		let result: f64 = data_storage::petabits::to_gibibits(0.42195);
+		assert_approx_eq!(392971.560359, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabits_1() {
+		let result: f64 = data_storage::petabits::to_terabits(0.7);
+		assert_approx_eq!(700.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabits_2() {
+		let result: f64 = data_storage::petabits::to_terabits(71.3);
+		assert_approx_eq!(71300.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabits_3() {
+		let result: f64 = data_storage::petabits::to_terabits(55.55);
+		assert_approx_eq!(55550.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibits_1() {
+		let result: f64 = data_storage::petabits::to_tebibits(71.3);
+		assert_approx_eq!(64846.97223641, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibits_2() {
+		let result: f64 = data_storage::petabits::to_tebibits(90.9);
+		assert_approx_eq!(82673.06839116, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibits_3() {
+		let result: f64 = data_storage::petabits::to_tebibits(12.0);
+		assert_approx_eq!(10913.93642128, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibits_1() {
+		let result: f64 = data_storage::petabits::to_pebibits(333.0);
+		assert_approx_eq!(295.7634137601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibits_2() {
+		let result: f64 = data_storage::petabits::to_pebibits(4.5);
+		assert_approx_eq!(3.996802888651, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibits_3() {
+		let result: f64 = data_storage::petabits::to_pebibits(98.76);
+		assert_approx_eq!(87.71650072958, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bytes_1() {
+		let result: f64 = data_storage::petabits::to_bytes(3.33e-9);
+		assert_approx_eq!(416250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bytes_2() {
+		let result: f64 = data_storage::petabits::to_bytes(1.7e-9);
+		assert_approx_eq!(212500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_bytes_3() {
+		let result: f64 = data_storage::petabits::to_bytes(3.3e-9);
+		assert_approx_eq!(412500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobytes_1() {
+		let result: f64 = data_storage::petabits::to_kilobytes(0.00000366);
+		assert_approx_eq!(457500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobytes_2() {
+		let result: f64 = data_storage::petabits::to_kilobytes(0.0000015);
+		assert_approx_eq!(187500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kilobytes_3() {
+		let result: f64 = data_storage::petabits::to_kilobytes(0.0000067);
+		assert_approx_eq!(837500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibytes_1() {
+		let result: f64 = data_storage::petabits::to_kibibytes(0.0000081);
+		assert_approx_eq!(988769.53125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibytes_2() {
+		let result: f64 = data_storage::petabits::to_kibibytes(0.0000017);
+		assert_approx_eq!(207519.53125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_kibibytes_3() {
+		let result: f64 = data_storage::petabits::to_kibibytes(9.09e-7);
+		assert_approx_eq!(110961.9140625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabytes_1() {
+		let result: f64 = data_storage::petabits::to_megabytes(0.0025);
+		assert_approx_eq!(312500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabytes_2() {
+		let result: f64 = data_storage::petabits::to_megabytes(0.007);
+		assert_approx_eq!(875000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_megabytes_3() {
+		let result: f64 = data_storage::petabits::to_megabytes(0.0042195);
+		assert_approx_eq!(527437.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibytes_1() {
+		let result: f64 = data_storage::petabits::to_mebibytes(0.001234);
+		assert_approx_eq!(147104.2633057, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibytes_2() {
+		let result: f64 = data_storage::petabits::to_mebibytes(0.0009876);
+		assert_approx_eq!(117731.0943604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_mebibytes_3() {
+		let result: f64 = data_storage::petabits::to_mebibytes(0.0081);
+		assert_approx_eq!(965595.2453613, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabytes_1() {
+		let result: f64 = data_storage::petabits::to_gigabytes(0.81);
+		assert_approx_eq!(101250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabytes_2() {
+		let result: f64 = data_storage::petabits::to_gigabytes(1.2);
+		assert_approx_eq!(150000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gigabytes_3() {
+		let result: f64 = data_storage::petabits::to_gigabytes(4.5);
+		assert_approx_eq!(562500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibytes_1() {
+		let result: f64 = data_storage::petabits::to_gibibytes(5.08);
+		assert_approx_eq!(591389.8348808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibytes_2() {
+		let result: f64 = data_storage::petabits::to_gibibytes(2.5);
+		assert_approx_eq!(291038.3045673, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_gibibytes_3() {
+		let result: f64 = data_storage::petabits::to_gibibytes(1.999);
+		assert_approx_eq!(232714.228332, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabytes_1() {
+		let result: f64 = data_storage::petabits::to_terabytes(19.99);
+		assert_approx_eq!(2498.75, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabytes_2() {
+		let result: f64 = data_storage::petabits::to_terabytes(150.0);
+		assert_approx_eq!(18750.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_terabytes_3() {
+		let result: f64 = data_storage::petabits::to_terabytes(17.0);
+		assert_approx_eq!(2125.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibytes_1() {
+		let result: f64 = data_storage::petabits::to_tebibytes(0.7);
+		assert_approx_eq!(79.58078640513, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibytes_2() {
+		let result: f64 = data_storage::petabits::to_tebibytes(7.89);
+		assert_approx_eq!(896.9891496236, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_tebibytes_3() {
+		let result: f64 = data_storage::petabits::to_tebibytes(1.1);
+		assert_approx_eq!(125.0555214938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_petabytes_1() {
+		let result: f64 = data_storage::petabits::to_petabytes(19.99);
+		assert_approx_eq!(2.49875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_petabytes_2() {
+		let result: f64 = data_storage::petabits::to_petabytes(333.0);
+		assert_approx_eq!(41.625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_petabytes_3() {
+		let result: f64 = data_storage::petabits::to_petabytes(71.3);
+		assert_approx_eq!(8.9125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibytes_1() {
+		let result: f64 = data_storage::petabits::to_pebibytes(90.9);
+		assert_approx_eq!(10.09192729384, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibytes_2() {
+		let result: f64 = data_storage::petabits::to_pebibytes(70.0);
+		assert_approx_eq!(7.771561172376, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabits_to_pebibytes_3() {
+		let result: f64 = data_storage::petabits::to_pebibytes(17.0);
+		assert_approx_eq!(1.887379141863, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bits_1() {
+		let result: f64 = data_storage::petabytes::to_bits(1.1e-10);
+		assert_approx_eq!(880000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bits_2() {
+		let result: f64 = data_storage::petabytes::to_bits(8.125e-11);
+		assert_approx_eq!(650000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bits_3() {
+		let result: f64 = data_storage::petabytes::to_bits(3.33e-11);
+		assert_approx_eq!(266400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobits_1() {
+		let result: f64 = data_storage::petabytes::to_kilobits(9.876e-8);
+		assert_approx_eq!(790080.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobits_2() {
+		let result: f64 = data_storage::petabytes::to_kilobits(7.0e-8);
+		assert_approx_eq!(560000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobits_3() {
+		let result: f64 = data_storage::petabytes::to_kilobits(8.125e-8);
+		assert_approx_eq!(650000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibits_1() {
+		let result: f64 = data_storage::petabytes::to_kibibits(3.66e-8);
+		assert_approx_eq!(285937.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibits_2() {
+		let result: f64 = data_storage::petabytes::to_kibibits(6.4e-8);
+		assert_approx_eq!(500000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibits_3() {
+		let result: f64 = data_storage::petabytes::to_kibibits(2.5e-8);
+		assert_approx_eq!(195312.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabits_1() {
+		let result: f64 = data_storage::petabytes::to_megabits(0.00011);
+		assert_approx_eq!(880000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabits_2() {
+		let result: f64 = data_storage::petabytes::to_megabits(0.0000333);
+		assert_approx_eq!(266400.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabits_3() {
+		let result: f64 = data_storage::petabytes::to_megabits(0.000025);
+		assert_approx_eq!(200000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibits_1() {
+		let result: f64 = data_storage::petabytes::to_mebibits(0.00005555);
+		assert_approx_eq!(423812.8662109, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibits_2() {
+		let result: f64 = data_storage::petabytes::to_mebibits(0.000017);
+		assert_approx_eq!(129699.7070313, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibits_3() {
+		let result: f64 = data_storage::petabytes::to_mebibits(0.0000713);
+		assert_approx_eq!(543975.8300781, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabits_1() {
+		let result: f64 = data_storage::petabytes::to_gigabits(0.12);
+		assert_approx_eq!(960000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabits_2() {
+		let result: f64 = data_storage::petabytes::to_gigabits(0.081);
+		assert_approx_eq!(648000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabits_3() {
+		let result: f64 = data_storage::petabytes::to_gigabits(0.042195);
+		assert_approx_eq!(337560.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibits_1() {
+		let result: f64 = data_storage::petabytes::to_gibibits(0.081);
+		assert_approx_eq!(603497.0283508, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibits_2() {
+		let result: f64 = data_storage::petabytes::to_gibibits(0.045);
+		assert_approx_eq!(335276.1268616, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibits_3() {
+		let result: f64 = data_storage::petabytes::to_gibibits(0.017);
+		assert_approx_eq!(126659.8701477, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabits_1() {
+		let result: f64 = data_storage::petabytes::to_terabits(8.1);
+		assert_approx_eq!(64800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabits_2() {
+		let result: f64 = data_storage::petabytes::to_terabits(5.08);
+		assert_approx_eq!(40640.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabits_3() {
+		let result: f64 = data_storage::petabytes::to_terabits(7.89);
+		assert_approx_eq!(63120.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibits_1() {
+		let result: f64 = data_storage::petabytes::to_tebibits(12.0);
+		assert_approx_eq!(87311.4913702, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibits_2() {
+		let result: f64 = data_storage::petabytes::to_tebibits(0.7);
+		assert_approx_eq!(5093.170329928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibits_3() {
+		let result: f64 = data_storage::petabytes::to_tebibits(55.55);
+		assert_approx_eq!(404179.4454679, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_petabits_1() {
+		let result: f64 = data_storage::petabytes::to_petabits(0.7);
+		assert_approx_eq!(5.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_petabits_2() {
+		let result: f64 = data_storage::petabytes::to_petabits(333.0);
+		assert_approx_eq!(2664.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_petabits_3() {
+		let result: f64 = data_storage::petabytes::to_petabits(98.76);
+		assert_approx_eq!(790.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibits_1() {
+		let result: f64 = data_storage::petabytes::to_pebibits(98.76);
+		assert_approx_eq!(701.7320058367, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibits_2() {
+		let result: f64 = data_storage::petabytes::to_pebibits(812.5);
+		assert_approx_eq!(5773.159728051, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibits_3() {
+		let result: f64 = data_storage::petabytes::to_pebibits(17.0);
+		assert_approx_eq!(120.7922650792, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bytes_1() {
+		let result: f64 = data_storage::petabytes::to_bytes(1.999e-10);
+		assert_approx_eq!(199900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bytes_2() {
+		let result: f64 = data_storage::petabytes::to_bytes(7.0e-10);
+		assert_approx_eq!(700000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_bytes_3() {
+		let result: f64 = data_storage::petabytes::to_bytes(3.3e-10);
+		assert_approx_eq!(330000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobytes_1() {
+		let result: f64 = data_storage::petabytes::to_kilobytes(8.125e-7);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobytes_2() {
+		let result: f64 = data_storage::petabytes::to_kilobytes(6.4e-7);
+		assert_approx_eq!(640000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kilobytes_3() {
+		let result: f64 = data_storage::petabytes::to_kilobytes(3.33e-7);
+		assert_approx_eq!(333000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibytes_1() {
+		let result: f64 = data_storage::petabytes::to_kibibytes(7.89e-7);
+		assert_approx_eq!(770507.8125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibytes_2() {
+		let result: f64 = data_storage::petabytes::to_kibibytes(1.999e-7);
+		assert_approx_eq!(195214.84375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_kibibytes_3() {
+		let result: f64 = data_storage::petabytes::to_kibibytes(8.125e-7);
+		assert_approx_eq!(793457.03125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabytes_1() {
+		let result: f64 = data_storage::petabytes::to_megabytes(0.0001999);
+		assert_approx_eq!(199900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabytes_2() {
+		let result: f64 = data_storage::petabytes::to_megabytes(0.000333);
+		assert_approx_eq!(333000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_megabytes_3() {
+		let result: f64 = data_storage::petabytes::to_megabytes(0.0008125);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibytes_1() {
+		let result: f64 = data_storage::petabytes::to_mebibytes(0.00045);
+		assert_approx_eq!(429153.4423828, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibytes_2() {
+		let result: f64 = data_storage::petabytes::to_mebibytes(0.000366);
+		assert_approx_eq!(349044.7998047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_mebibytes_3() {
+		let result: f64 = data_storage::petabytes::to_mebibytes(0.00033);
+		assert_approx_eq!(314712.5244141, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabytes_1() {
+		let result: f64 = data_storage::petabytes::to_gigabytes(0.11);
+		assert_approx_eq!(110000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabytes_2() {
+		let result: f64 = data_storage::petabytes::to_gigabytes(0.789);
+		assert_approx_eq!(789000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gigabytes_3() {
+		let result: f64 = data_storage::petabytes::to_gigabytes(0.366);
+		assert_approx_eq!(366000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibytes_1() {
+		let result: f64 = data_storage::petabytes::to_gibibytes(0.366);
+		assert_approx_eq!(340864.0623093, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibytes_2() {
+		let result: f64 = data_storage::petabytes::to_gibibytes(0.8125);
+		assert_approx_eq!(756699.5918751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_gibibytes_3() {
+		let result: f64 = data_storage::petabytes::to_gibibytes(0.909);
+		assert_approx_eq!(846572.2203255, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabytes_1() {
+		let result: f64 = data_storage::petabytes::to_terabytes(2.5);
+		assert_approx_eq!(2500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabytes_2() {
+		let result: f64 = data_storage::petabytes::to_terabytes(8.1);
+		assert_approx_eq!(8100.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_terabytes_3() {
+		let result: f64 = data_storage::petabytes::to_terabytes(90.9);
+		assert_approx_eq!(90900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibytes_1() {
+		let result: f64 = data_storage::petabytes::to_tebibytes(98.76);
+		assert_approx_eq!(89821.69674709, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibytes_2() {
+		let result: f64 = data_storage::petabytes::to_tebibytes(4.5);
+		assert_approx_eq!(4092.726157978, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_tebibytes_3() {
+		let result: f64 = data_storage::petabytes::to_tebibytes(1.1);
+		assert_approx_eq!(1000.44417195, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibytes_1() {
+		let result: f64 = data_storage::petabytes::to_pebibytes(333.0);
+		assert_approx_eq!(295.7634137601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibytes_2() {
+		let result: f64 = data_storage::petabytes::to_pebibytes(5.08);
+		assert_approx_eq!(4.511946372077, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownpetabytes_to_pebibytes_3() {
+		let result: f64 = data_storage::petabytes::to_pebibytes(55.55);
+		assert_approx_eq!(49.33831121434, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bits_1() {
+		let result: f64 = data_storage::tebibits::to_bits(0.0917687439132351);
+		assert_approx_eq!(100900800999.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bits_2() {
+		let result: f64 = data_storage::tebibits::to_bits(0.00001);
+		assert_approx_eq!(10995116.28, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bits_3() {
+		let result: f64 = data_storage::tebibits::to_bits(0.455293685081415);
+		assert_approx_eq!(500600700800.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobits_1() {
+		let result: f64 = data_storage::tebibits::to_kilobits(0.0006);
+		assert_approx_eq!(659706.977, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobits_2() {
+		let result: f64 = data_storage::tebibits::to_kilobits(0.000333);
+		assert_approx_eq!(366137.3720494, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobits_3() {
+		let result: f64 = data_storage::tebibits::to_kilobits(0.0001999);
+		assert_approx_eq!(219792.3743924, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibits_1() {
+		let result: f64 = data_storage::tebibits::to_kibibits(0.00123);
+		assert_approx_eq!(1320702.444, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibits_2() {
+		let result: f64 = data_storage::tebibits::to_kibibits(0.0006);
+		assert_approx_eq!(644245.094, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibits_3() {
+		let result: f64 = data_storage::tebibits::to_kibibits(0.00012);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabits_1() {
+		let result: f64 = data_storage::tebibits::to_megabits(0.07);
+		assert_approx_eq!(76965.81, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabits_2() {
+		let result: f64 = data_storage::tebibits::to_megabits(0.0023);
+		assert_approx_eq!(2528.87674, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabits_3() {
+		let result: f64 = data_storage::tebibits::to_megabits(0.1234);
+		assert_approx_eq!(135679.7348676, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibits_1() {
+		let result: f64 = data_storage::tebibits::to_mebibits(0.09);
+		assert_approx_eq!(94371.84, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibits_2() {
+		let result: f64 = data_storage::tebibits::to_mebibits(0.333);
+		assert_approx_eq!(349175.808, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibits_3() {
+		let result: f64 = data_storage::tebibits::to_mebibits(0.909);
+		assert_approx_eq!(953155.584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabits_1() {
+		let result: f64 = data_storage::tebibits::to_gigabits(0.3);
+		assert_approx_eq!(329.853, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabits_2() {
+		let result: f64 = data_storage::tebibits::to_gigabits(0.01);
+		assert_approx_eq!(10.99512, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabits_3() {
+		let result: f64 = data_storage::tebibits::to_gigabits(2.3);
+		assert_approx_eq!(2528.88, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibits_1() {
+		let result: f64 = data_storage::tebibits::to_gibibits(5.6);
+		assert_approx_eq!(5734.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibits_2() {
+		let result: f64 = data_storage::tebibits::to_gibibits(0.8);
+		assert_approx_eq!(819.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibits_3() {
+		let result: f64 = data_storage::tebibits::to_gibibits(12.4);
+		assert_approx_eq!(12697.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabits_1() {
+		let result: f64 = data_storage::tebibits::to_terabits(23.0);
+		assert_approx_eq!(25.2888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabits_2() {
+		let result: f64 = data_storage::tebibits::to_terabits(1.9);
+		assert_approx_eq!(2.08907, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabits_3() {
+		let result: f64 = data_storage::tebibits::to_terabits(2090.8);
+		assert_approx_eq!(2298.85891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabits_1() {
+		let result: f64 = data_storage::tebibits::to_petabits(6700.0);
+		assert_approx_eq!(7.366728, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabits_2() {
+		let result: f64 = data_storage::tebibits::to_petabits(1234.5);
+		assert_approx_eq!(1.3573471, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabits_3() {
+		let result: f64 = data_storage::tebibits::to_petabits(900.900);
+		assert_approx_eq!(0.99055003, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibits_1() {
+		let result: f64 = data_storage::tebibits::to_pebibits(100.0);
+		assert_approx_eq!(0.0976563, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibits_2() {
+		let result: f64 = data_storage::tebibits::to_pebibits(2048.0);
+		assert_approx_eq!(2.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibits_3() {
+		let result: f64 = data_storage::tebibits::to_pebibits(199.3);
+		assert_approx_eq!(0.19462891, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bytes_1() {
+		let result: f64 = data_storage::tebibits::to_bytes(0.0000011);
+		assert_approx_eq!(151182.8488192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bytes_2() {
+		let result: f64 = data_storage::tebibits::to_bytes(9.09e-7);
+		assert_approx_eq!(124932.008706, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_bytes_3() {
+		let result: f64 = data_storage::tebibits::to_bytes(0.0000025);
+		assert_approx_eq!(343597.38368, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobytes_1() {
+		let result: f64 = data_storage::tebibits::to_kilobytes(0.001);
+		assert_approx_eq!(137438.95, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobytes_2() {
+		let result: f64 = data_storage::tebibits::to_kilobytes(0.0078);
+		assert_approx_eq!(1072023.84, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kilobytes_3() {
+		let result: f64 = data_storage::tebibits::to_kilobytes(0.00988);
+		assert_approx_eq!(1357896.86, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibytes_1() {
+		let result: f64 = data_storage::tebibits::to_kibibytes(0.001234);
+		assert_approx_eq!(165624.676352, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibytes_2() {
+		let result: f64 = data_storage::tebibits::to_kibibytes(0.00366);
+		assert_approx_eq!(491236.88448, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_kibibytes_3() {
+		let result: f64 = data_storage::tebibits::to_kibibytes(0.0011);
+		assert_approx_eq!(147639.5008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabytes_1() {
+		let result: f64 = data_storage::tebibits::to_megabytes(1.234);
+		assert_approx_eq!(169599.6685844, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabytes_2() {
+		let result: f64 = data_storage::tebibits::to_megabytes(0.81);
+		assert_approx_eq!(111325.5523123, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_megabytes_3() {
+		let result: f64 = data_storage::tebibits::to_megabytes(6.7);
+		assert_approx_eq!(920840.9882624, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibytes_1() {
+		let result: f64 = data_storage::tebibits::to_mebibytes(0.08);
+		assert_approx_eq!(10485.76, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibytes_2() {
+		let result: f64 = data_storage::tebibits::to_mebibytes(0.0002);
+		assert_approx_eq!(26.2144, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_mebibytes_3() {
+		let result: f64 = data_storage::tebibits::to_mebibytes(2.5);
+		assert_approx_eq!(327680.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabytes_1() {
+		let result: f64 = data_storage::tebibits::to_gigabytes(0.0002);
+		assert_approx_eq!(0.0274877907, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabytes_2() {
+		let result: f64 = data_storage::tebibits::to_gigabytes(3.4);
+		assert_approx_eq!(467.292, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gigabytes_3() {
+		let result: f64 = data_storage::tebibits::to_gigabytes(1.9);
+		assert_approx_eq!(261.134, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibytes_1() {
+		let result: f64 = data_storage::tebibits::to_gibibytes(12.0);
+		assert_approx_eq!(1536.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibytes_2() {
+		let result: f64 = data_storage::tebibits::to_gibibytes(900.1);
+		assert_approx_eq!(115212.8, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_gibibytes_3() {
+		let result: f64 = data_storage::tebibits::to_gibibytes(78.3);
+		assert_approx_eq!(10022.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabytes_1() {
+		let result: f64 = data_storage::tebibits::to_terabytes(78.3);
+		assert_approx_eq!(10.76147, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabytes_2() {
+		let result: f64 = data_storage::tebibits::to_terabytes(7.1);
+		assert_approx_eq!(0.975817, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_terabytes_3() {
+		let result: f64 = data_storage::tebibits::to_terabytes(12.9);
+		assert_approx_eq!(1.772962, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_tebibytes_1() {
+		let result: f64 = data_storage::tebibits::to_tebibytes(233.0);
+		assert_approx_eq!(29.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_tebibytes_2() {
+		let result: f64 = data_storage::tebibits::to_tebibytes(9.1);
+		assert_approx_eq!(1.1375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_tebibytes_3() {
+		let result: f64 = data_storage::tebibits::to_tebibytes(17.92);
+		assert_approx_eq!(2.24, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabytes_1() {
+		let result: f64 = data_storage::tebibits::to_petabytes(178.0);
+		assert_approx_eq!(0.0244641, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabytes_2() {
+		let result: f64 = data_storage::tebibits::to_petabytes(100.8);
+		assert_approx_eq!(0.013853847, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_petabytes_3() {
+		let result: f64 = data_storage::tebibits::to_petabytes(90000.7);
+		assert_approx_eq!(12.36960202, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibytes_1() {
+		let result: f64 = data_storage::tebibits::to_pebibytes(900.1);
+		assert_approx_eq!(0.10987549, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibytes_2() {
+		let result: f64 = data_storage::tebibits::to_pebibytes(56000.0);
+		assert_approx_eq!(6.8359375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibits_to_pebibytes_3() {
+		let result: f64 = data_storage::tebibits::to_pebibytes(1234.56);
+		assert_approx_eq!(0.150703125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bits_1() {
+		let result: f64 = data_storage::tebibytes::to_bits(7.89e-8);
+		assert_approx_eq!(694011.7394522, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bits_2() {
+		let result: f64 = data_storage::tebibytes::to_bits(7.0e-8);
+		assert_approx_eq!(615726.5115546, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bits_3() {
+		let result: f64 = data_storage::tebibytes::to_bits(5.08e-8);
+		assert_approx_eq!(446841.5255282, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobits_1() {
+		let result: f64 = data_storage::tebibytes::to_kilobits(0.00001234);
+		assert_approx_eq!(108543.787894, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobits_2() {
+		let result: f64 = data_storage::tebibytes::to_kilobits(0.000012);
+		assert_approx_eq!(105553.1162665, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobits_3() {
+		let result: f64 = data_storage::tebibytes::to_kilobits(0.0000713);
+		assert_approx_eq!(627161.4324834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibits_1() {
+		let result: f64 = data_storage::tebibytes::to_kibibits(0.000012);
+		assert_approx_eq!(103079.215104, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibits_2() {
+		let result: f64 = data_storage::tebibytes::to_kibibits(0.00001234);
+		assert_approx_eq!(105999.7928653, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibits_3() {
+		let result: f64 = data_storage::tebibytes::to_kibibits(0.0000333);
+		assert_approx_eq!(286044.8219136, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabits_1() {
+		let result: f64 = data_storage::tebibytes::to_megabits(0.045);
+		assert_approx_eq!(395824.1859994, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabits_2() {
+		let result: f64 = data_storage::tebibytes::to_megabits(0.07);
+		assert_approx_eq!(615726.5115546, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabits_3() {
+		let result: f64 = data_storage::tebibytes::to_megabits(0.081);
+		assert_approx_eq!(712483.5347988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibits_1() {
+		let result: f64 = data_storage::tebibytes::to_mebibits(0.0909);
+		assert_approx_eq!(762524.4672, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibits_2() {
+		let result: f64 = data_storage::tebibytes::to_mebibits(0.01234);
+		assert_approx_eq!(103515.42272, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibits_3() {
+		let result: f64 = data_storage::tebibytes::to_mebibits(0.0789);
+		assert_approx_eq!(661861.1712, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabits_1() {
+		let result: f64 = data_storage::tebibytes::to_gigabits(4.5);
+		assert_approx_eq!(39582.41859994, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabits_2() {
+		let result: f64 = data_storage::tebibytes::to_gigabits(71.3);
+		assert_approx_eq!(627161.4324834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabits_3() {
+		let result: f64 = data_storage::tebibytes::to_gigabits(55.55);
+		assert_approx_eq!(488622.9673837, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibits_1() {
+		let result: f64 = data_storage::tebibytes::to_gibibits(55.55);
+		assert_approx_eq!(455065.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibits_2() {
+		let result: f64 = data_storage::tebibytes::to_gibibits(81.25);
+		assert_approx_eq!(665600.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibits_3() {
+		let result: f64 = data_storage::tebibytes::to_gibibits(0.7);
+		assert_approx_eq!(5734.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabits_1() {
+		let result: f64 = data_storage::tebibytes::to_terabits(0.7);
+		assert_approx_eq!(6.157265115546, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabits_2() {
+		let result: f64 = data_storage::tebibytes::to_terabits(98.76);
+		assert_approx_eq!(868.7021468733, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabits_3() {
+		let result: f64 = data_storage::tebibytes::to_terabits(12.0);
+		assert_approx_eq!(105.5531162665, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_tebibits_1() {
+		let result: f64 = data_storage::tebibytes::to_tebibits(333.0);
+		assert_approx_eq!(2664.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_tebibits_2() {
+		let result: f64 = data_storage::tebibytes::to_tebibits(5.08);
+		assert_approx_eq!(40.64, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_tebibits_3() {
+		let result: f64 = data_storage::tebibytes::to_tebibits(6.7);
+		assert_approx_eq!(53.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabits_1() {
+		let result: f64 = data_storage::tebibytes::to_petabits(987.6);
+		assert_approx_eq!(8.687021468733, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabits_2() {
+		let result: f64 = data_storage::tebibytes::to_petabits(713.0);
+		assert_approx_eq!(6.271614324834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabits_3() {
+		let result: f64 = data_storage::tebibytes::to_petabits(199.9);
+		assert_approx_eq!(1.758338995139, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibits_1() {
+		let result: f64 = data_storage::tebibytes::to_pebibits(670.0);
+		assert_approx_eq!(5.234375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibits_2() {
+		let result: f64 = data_storage::tebibytes::to_pebibits(1234.0);
+		assert_approx_eq!(9.640625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibits_3() {
+		let result: f64 = data_storage::tebibytes::to_pebibits(250.0);
+		assert_approx_eq!(1.953125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bytes_1() {
+		let result: f64 = data_storage::tebibytes::to_bytes(2.5e-7);
+		assert_approx_eq!(274877.906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bytes_2() {
+		let result: f64 = data_storage::tebibytes::to_bytes(7.0e-7);
+		assert_approx_eq!(769658.1394432, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_bytes_3() {
+		let result: f64 = data_storage::tebibytes::to_bytes(9.09e-7);
+		assert_approx_eq!(999456.0696484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobytes_1() {
+		let result: f64 = data_storage::tebibytes::to_kilobytes(0.000909);
+		assert_approx_eq!(999456.0696484, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobytes_2() {
+		let result: f64 = data_storage::tebibytes::to_kilobytes(0.00015);
+		assert_approx_eq!(164926.7441664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kilobytes_3() {
+		let result: f64 = data_storage::tebibytes::to_kilobytes(0.000713);
+		assert_approx_eq!(783951.7906043, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibytes_1() {
+		let result: f64 = data_storage::tebibytes::to_kibibytes(0.00012);
+		assert_approx_eq!(128849.01888, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibytes_2() {
+		let result: f64 = data_storage::tebibytes::to_kibibytes(0.0001234);
+		assert_approx_eq!(132499.7410816, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_kibibytes_3() {
+		let result: f64 = data_storage::tebibytes::to_kibibytes(0.00067);
+		assert_approx_eq!(719407.02208, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabytes_1() {
+		let result: f64 = data_storage::tebibytes::to_megabytes(0.366);
+		assert_approx_eq!(402421.255766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabytes_2() {
+		let result: f64 = data_storage::tebibytes::to_megabytes(0.67);
+		assert_approx_eq!(736672.7906099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_megabytes_3() {
+		let result: f64 = data_storage::tebibytes::to_megabytes(0.25);
+		assert_approx_eq!(274877.906944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibytes_1() {
+		let result: f64 = data_storage::tebibytes::to_mebibytes(0.7);
+		assert_approx_eq!(734003.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibytes_2() {
+		let result: f64 = data_storage::tebibytes::to_mebibytes(0.25);
+		assert_approx_eq!(262144.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_mebibytes_3() {
+		let result: f64 = data_storage::tebibytes::to_mebibytes(0.909);
+		assert_approx_eq!(953155.584, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabytes_1() {
+		let result: f64 = data_storage::tebibytes::to_gigabytes(55.55);
+		assert_approx_eq!(61077.87092296, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabytes_2() {
+		let result: f64 = data_storage::tebibytes::to_gigabytes(812.5);
+		assert_approx_eq!(893353.197568, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gigabytes_3() {
+		let result: f64 = data_storage::tebibytes::to_gigabytes(333.0);
+		assert_approx_eq!(366137.3720494, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibytes_1() {
+		let result: f64 = data_storage::tebibytes::to_gibibytes(71.3);
+		assert_approx_eq!(73011.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibytes_2() {
+		let result: f64 = data_storage::tebibytes::to_gibibytes(7.89);
+		assert_approx_eq!(8079.36, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_gibibytes_3() {
+		let result: f64 = data_storage::tebibytes::to_gibibytes(123.4);
+		assert_approx_eq!(126361.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabytes_1() {
+		let result: f64 = data_storage::tebibytes::to_terabytes(42.195);
+		assert_approx_eq!(46.39389313401, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabytes_2() {
+		let result: f64 = data_storage::tebibytes::to_terabytes(6.7);
+		assert_approx_eq!(7.366727906099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_terabytes_3() {
+		let result: f64 = data_storage::tebibytes::to_terabytes(17.0);
+		assert_approx_eq!(18.69169767219, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabytes_1() {
+		let result: f64 = data_storage::tebibytes::to_petabytes(6700.0);
+		assert_approx_eq!(7.366727906099, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabytes_2() {
+		let result: f64 = data_storage::tebibytes::to_petabytes(3660.0);
+		assert_approx_eq!(4.02421255766, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_petabytes_3() {
+		let result: f64 = data_storage::tebibytes::to_petabytes(7890.0);
+		assert_approx_eq!(8.675146743153, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibytes_1() {
+		let result: f64 = data_storage::tebibytes::to_pebibytes(9090.0);
+		assert_approx_eq!(8.876953125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibytes_2() {
+		let result: f64 = data_storage::tebibytes::to_pebibytes(7130.0);
+		assert_approx_eq!(6.962890625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knowntebibytes_to_pebibytes_3() {
+		let result: f64 = data_storage::tebibytes::to_pebibytes(1100.0);
+		assert_approx_eq!(1.07421875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1944,6 +8881,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabits_to_kibibits_1() {
+		let result: f64 = data_storage::terabits::to_kibibits(0.0009);
+		assert_approx_eq!(878906.25, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_kibibits_2() {
+		let result: f64 = data_storage::terabits::to_kibibits(6.1e-6);
+		assert_approx_eq!(5957.031, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_kibibits_3() {
+		let result: f64 = data_storage::terabits::to_kibibits(12.0e-9);
+		assert_approx_eq!(11.71875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabits_to_megabits_1() {
 		let result: f64 = data_storage::terabits::to_megabits(0.09);
 		assert_approx_eq!(90000.0, result, 0.01);
@@ -1961,6 +8919,27 @@ mod tests {
 	fn it_convert_knownterabits_to_megabits_3() {
 		let result: f64 = data_storage::terabits::to_megabits(0.0123);
 		assert_approx_eq!(12300.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_mebibits_1() {
+		let result: f64 = data_storage::terabits::to_mebibits(4.6e-3);
+		assert_approx_eq!(4386.9, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_mebibits_2() {
+		let result: f64 = data_storage::terabits::to_mebibits(0.00123);
+		assert_approx_eq!(1173.0194092, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_mebibits_3() {
+		let result: f64 = data_storage::terabits::to_mebibits(0.1234);
+		assert_approx_eq!(117683.4106445, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1986,6 +8965,111 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabits_to_gibibits_1() {
+		let result: f64 = data_storage::terabits::to_gibibits(812.5);
+		assert_approx_eq!(756699.5918751, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_gibibits_2() {
+		let result: f64 = data_storage::terabits::to_gibibits(333.0);
+		assert_approx_eq!(310130.417347, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_gibibits_3() {
+		let result: f64 = data_storage::terabits::to_gibibits(123.4);
+		assert_approx_eq!(114925.2057076, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_tebibits_1() {
+		let result: f64 = data_storage::terabits::to_tebibits(8.1);
+		assert_approx_eq!(7.366907084361, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_tebibits_2() {
+		let result: f64 = data_storage::terabits::to_tebibits(36.6);
+		assert_approx_eq!(33.28750608489, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_tebibits_3() {
+		let result: f64 = data_storage::terabits::to_tebibits(150.0);
+		assert_approx_eq!(136.4242052659, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_petabits_1() {
+		let result: f64 = data_storage::terabits::to_petabits(5080.0);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_petabits_2() {
+		let result: f64 = data_storage::terabits::to_petabits(7130.0);
+		assert_approx_eq!(7.13, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_petabits_3() {
+		let result: f64 = data_storage::terabits::to_petabits(3660.0);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibits_1() {
+		let result: f64 = data_storage::terabits::to_pebibits(7130.0);
+		assert_approx_eq!(6.332712132462, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibits_2() {
+		let result: f64 = data_storage::terabits::to_pebibits(3660.0);
+		assert_approx_eq!(3.250733016102, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibits_3() {
+		let result: f64 = data_storage::terabits::to_pebibits(1200.0);
+		assert_approx_eq!(1.06581410364, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_bytes_1() {
+		let result: f64 = data_storage::terabits::to_bytes(0.000005555);
+		assert_approx_eq!(694375.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_bytes_2() {
+		let result: f64 = data_storage::terabits::to_bytes(0.00000333);
+		assert_approx_eq!(416250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_bytes_3() {
+		let result: f64 = data_storage::terabits::to_bytes(0.0000045);
+		assert_approx_eq!(562500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabits_to_kilobytes_1() {
 		let result: f64 = data_storage::terabits::to_kilobytes(0.0009);
 		assert_approx_eq!(112500.0, result, 0.01);
@@ -2003,6 +9087,27 @@ mod tests {
 	fn it_convert_knownterabits_to_kilobytes_3() {
 		let result: f64 = data_storage::terabits::to_kilobytes(0.001);
 		assert_approx_eq!(125000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_kibibytes_1() {
+		let result: f64 = data_storage::terabits::to_kibibytes(0.001234);
+		assert_approx_eq!(150634.765625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_kibibytes_2() {
+		let result: f64 = data_storage::terabits::to_kibibytes(0.0042195);
+		assert_approx_eq!(515075.6835938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_kibibytes_3() {
+		let result: f64 = data_storage::terabits::to_kibibytes(0.0017);
+		assert_approx_eq!(207519.53125, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2028,6 +9133,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabits_to_mebibytes_1() {
+		let result: f64 = data_storage::terabits::to_mebibytes(0.9876);
+		assert_approx_eq!(117731.0943604, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_mebibytes_2() {
+		let result: f64 = data_storage::terabits::to_mebibytes(3.33);
+		assert_approx_eq!(396966.9342041, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_mebibytes_3() {
+		let result: f64 = data_storage::terabits::to_mebibytes(1.999);
+		assert_approx_eq!(238299.369812, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabits_to_gigabytes_1() {
 		let result: f64 = data_storage::terabits::to_gigabytes(0.009);
 		assert_approx_eq!(1.125, result, 0.01);
@@ -2045,6 +9171,27 @@ mod tests {
 	fn it_convert_knownterabits_to_gigabytes_3() {
 		let result: f64 = data_storage::terabits::to_gigabytes(8.1e-3);
 		assert_approx_eq!(1.0125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_gibibytes_1() {
+		let result: f64 = data_storage::terabits::to_gibibytes(6.7);
+		assert_approx_eq!(779.9826562405, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_gibibytes_2() {
+		let result: f64 = data_storage::terabits::to_gibibytes(19.99);
+		assert_approx_eq!(2327.14228332, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_gibibytes_3() {
+		let result: f64 = data_storage::terabits::to_gibibytes(90.9);
+		assert_approx_eq!(10582.15275407, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2070,44 +9217,65 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_kibibits_1() {
-		let result: f64 = data_storage::terabits::to_kibibits(0.0009);
-		assert_approx_eq!(878906.25, result, 0.01);
+	fn it_convert_knownterabits_to_tebibytes_1() {
+		let result: f64 = data_storage::terabits::to_tebibytes(50.8);
+		assert_approx_eq!(5.775291356258, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_kibibits_2() {
-		let result: f64 = data_storage::terabits::to_kibibits(6.1e-6);
-		assert_approx_eq!(5957.031, result, 0.01);
+	fn it_convert_knownterabits_to_tebibytes_2() {
+		let result: f64 = data_storage::terabits::to_tebibytes(42.195);
+		assert_approx_eq!(4.797016117664, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_kibibits_3() {
-		let result: f64 = data_storage::terabits::to_kibibits(12e-9);
-		assert_approx_eq!(11.71875, result, 0.01);
+	fn it_convert_knownterabits_to_tebibytes_3() {
+		let result: f64 = data_storage::terabits::to_tebibytes(36.6);
+		assert_approx_eq!(4.160938260611, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_mebibits_1() {
-		let result: f64 = data_storage::terabits::to_mebibits(0.9);
-		assert_approx_eq!(858306.59999, result, 0.01);
+	fn it_convert_knownterabits_to_petabytes_1() {
+		let result: f64 = data_storage::terabits::to_petabytes(78900.0);
+		assert_approx_eq!(9.8625, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_mebibits_2() {
-		let result: f64 = data_storage::terabits::to_mebibits(4.6e-3);
-		assert_approx_eq!(4386.9, result, 0.01);
+	fn it_convert_knownterabits_to_petabytes_2() {
+		let result: f64 = data_storage::terabits::to_petabytes(9876.0);
+		assert_approx_eq!(1.2345, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabits_to_mebibits_3() {
-		let result: f64 = data_storage::terabits::to_mebibits(0.00123);
-		assert_approx_eq!(1173.0194092, result, 0.01);
+	fn it_convert_knownterabits_to_petabytes_3() {
+		let result: f64 = data_storage::terabits::to_petabytes(25000.0);
+		assert_approx_eq!(3.125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibytes_1() {
+		let result: f64 = data_storage::terabits::to_pebibytes(12340.0);
+		assert_approx_eq!(1.370015212387, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibytes_2() {
+		let result: f64 = data_storage::terabits::to_pebibytes(64000.0);
+		assert_approx_eq!(7.105427357601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabits_to_pebibytes_3() {
+		let result: f64 = data_storage::terabits::to_pebibytes(81250.0);
+		assert_approx_eq!(9.020562075079, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2154,6 +9322,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabytes_to_kibibits_1() {
+		let result: f64 = data_storage::terabytes::to_kibibits(0.0009);
+		assert_approx_eq!(7031250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_kibibits_2() {
+		let result: f64 = data_storage::terabytes::to_kibibits(1.23e-5);
+		assert_approx_eq!(96093.75, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_kibibits_3() {
+		let result: f64 = data_storage::terabytes::to_kibibits(0.0001);
+		assert_approx_eq!(781250.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabytes_to_megabits_1() {
 		let result: f64 = data_storage::terabytes::to_megabits(0.005);
 		assert_approx_eq!(40000.0, result, 0.01);
@@ -2175,6 +9364,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabytes_to_mebibits_1() {
+		let result: f64 = data_storage::terabytes::to_mebibits(0.008);
+		assert_approx_eq!(61035.156, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_mebibits_2() {
+		let result: f64 = data_storage::terabytes::to_mebibits(2.0);
+		assert_approx_eq!(15258789.0625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_mebibits_3() {
+		let result: f64 = data_storage::terabytes::to_mebibits(0.067);
+		assert_approx_eq!(511169.4335938, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabytes_to_gigabits_1() {
 		let result: f64 = data_storage::terabytes::to_gigabits(0.008);
 		assert_approx_eq!(64.0, result, 0.01);
@@ -2183,7 +9393,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownterabytes_to_gigabits_2() {
-		let result: f64 = data_storage::terabytes::to_gigabits(3e-7);
+		let result: f64 = data_storage::terabytes::to_gigabits(3.0e-7);
 		assert_approx_eq!(0.0024, result, 0.01);
 	}
 
@@ -2192,6 +9402,27 @@ mod tests {
 	fn it_convert_knownterabytes_to_gigabits_3() {
 		let result: f64 = data_storage::terabytes::to_gigabits(0.00023);
 		assert_approx_eq!(1.84, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_gibibits_1() {
+		let result: f64 = data_storage::terabytes::to_gibibits(3.3);
+		assert_approx_eq!(24586.91596985, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_gibibits_2() {
+		let result: f64 = data_storage::terabytes::to_gibibits(12.0);
+		assert_approx_eq!(89406.96716309, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_gibibits_3() {
+		let result: f64 = data_storage::terabytes::to_gibibits(2.5);
+		assert_approx_eq!(18626.45149231, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2217,6 +9448,90 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabytes_to_tebibits_1() {
+		let result: f64 = data_storage::terabytes::to_tebibits(4.5);
+		assert_approx_eq!(32.74180926383, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_tebibits_2() {
+		let result: f64 = data_storage::terabytes::to_tebibits(3.3);
+		assert_approx_eq!(24.01066012681, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_tebibits_3() {
+		let result: f64 = data_storage::terabytes::to_tebibits(0.7);
+		assert_approx_eq!(5.093170329928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabits_1() {
+		let result: f64 = data_storage::terabytes::to_petabits(1200.0);
+		assert_approx_eq!(9.6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabits_2() {
+		let result: f64 = data_storage::terabytes::to_petabits(812.5);
+		assert_approx_eq!(6.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabits_3() {
+		let result: f64 = data_storage::terabytes::to_petabits(987.6);
+		assert_approx_eq!(7.9008, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibits_1() {
+		let result: f64 = data_storage::terabytes::to_pebibits(640.0);
+		assert_approx_eq!(4.547473508865, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibits_2() {
+		let result: f64 = data_storage::terabytes::to_pebibits(1234.0);
+		assert_approx_eq!(8.76809735928, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibits_3() {
+		let result: f64 = data_storage::terabytes::to_pebibits(199.9);
+		assert_approx_eq!(1.420374928784, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_bytes_1() {
+		let result: f64 = data_storage::terabytes::to_bytes(7.13e-7);
+		assert_approx_eq!(713000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_bytes_2() {
+		let result: f64 = data_storage::terabytes::to_bytes(4.5e-7);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_bytes_3() {
+		let result: f64 = data_storage::terabytes::to_bytes(2.5e-7);
+		assert_approx_eq!(250000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabytes_to_kilobytes_1() {
 		let result: f64 = data_storage::terabytes::to_kilobytes(0.0009);
 		assert_approx_eq!(900000.0, result, 0.01);
@@ -2238,6 +9553,27 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownterabytes_to_kibibytes_1() {
+		let result: f64 = data_storage::terabytes::to_kibibytes(0.0001999);
+		assert_approx_eq!(195214.84375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_kibibytes_2() {
+		let result: f64 = data_storage::terabytes::to_kibibytes(0.0001234);
+		assert_approx_eq!(120507.8125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_kibibytes_3() {
+		let result: f64 = data_storage::terabytes::to_kibibytes(0.000789);
+		assert_approx_eq!(770507.8125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownterabytes_to_megabytes_1() {
 		let result: f64 = data_storage::terabytes::to_megabytes(0.009);
 		assert_approx_eq!(9000.0, result, 0.01);
@@ -2254,7 +9590,28 @@ mod tests {
 	#[test]
 	fn it_convert_knownterabytes_to_megabytes_3() {
 		let result: f64 = data_storage::terabytes::to_megabytes(2.0);
-		assert_approx_eq!(2e+6, result, 0.01);
+		assert_approx_eq!(2.0e+6, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_mebibytes_1() {
+		let result: f64 = data_storage::terabytes::to_mebibytes(0.25);
+		assert_approx_eq!(238418.5791016, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_mebibytes_2() {
+		let result: f64 = data_storage::terabytes::to_mebibytes(0.11);
+		assert_approx_eq!(104904.1748047, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_mebibytes_3() {
+		let result: f64 = data_storage::terabytes::to_mebibytes(0.909);
+		assert_approx_eq!(866889.9536133, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -2280,44 +9637,86 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_kibibits_1() {
-		let result: f64 = data_storage::terabytes::to_kibibits(0.0009);
-		assert_approx_eq!(7031250.0, result, 0.01);
+	fn it_convert_knownterabytes_to_gibibytes_1() {
+		let result: f64 = data_storage::terabytes::to_gibibytes(123.4);
+		assert_approx_eq!(114925.2057076, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_kibibits_2() {
-		let result: f64 = data_storage::terabytes::to_kibibits(1.23e-5);
-		assert_approx_eq!(96093.75, result, 0.01);
+	fn it_convert_knownterabytes_to_gibibytes_2() {
+		let result: f64 = data_storage::terabytes::to_gibibytes(98.76);
+		assert_approx_eq!(91977.41746902, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_kibibits_3() {
-		let result: f64 = data_storage::terabytes::to_kibibits(0.0001);
-		assert_approx_eq!(781250.0, result, 0.01);
+	fn it_convert_knownterabytes_to_gibibytes_3() {
+		let result: f64 = data_storage::terabytes::to_gibibytes(8.1);
+		assert_approx_eq!(7543.712854385, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_mebibits_1() {
-		let result: f64 = data_storage::terabytes::to_mebibits(0.01);
-		assert_approx_eq!(76293.95, result, 0.01);
+	fn it_convert_knownterabytes_to_tebibytes_1() {
+		let result: f64 = data_storage::terabytes::to_tebibytes(12.0);
+		assert_approx_eq!(10.91393642128, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_mebibits_2() {
-		let result: f64 = data_storage::terabytes::to_mebibits(0.008);
-		assert_approx_eq!(61035.156, result, 0.01);
+	fn it_convert_knownterabytes_to_tebibytes_2() {
+		let result: f64 = data_storage::terabytes::to_tebibytes(5.08);
+		assert_approx_eq!(4.620233085006, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
-	fn it_convert_knownterabytes_to_mebibits_3() {
-		let result: f64 = data_storage::terabytes::to_mebibits(2.0);
-		assert_approx_eq!(15258789.0625, result, 0.01);
+	fn it_convert_knownterabytes_to_tebibytes_3() {
+		let result: f64 = data_storage::terabytes::to_tebibytes(7.0);
+		assert_approx_eq!(6.36646291241, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabytes_1() {
+		let result: f64 = data_storage::terabytes::to_petabytes(9090.0);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabytes_2() {
+		let result: f64 = data_storage::terabytes::to_petabytes(2500.0);
+		assert_approx_eq!(2.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_petabytes_3() {
+		let result: f64 = data_storage::terabytes::to_petabytes(3660.0);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibytes_1() {
+		let result: f64 = data_storage::terabytes::to_pebibytes(4500.0);
+		assert_approx_eq!(3.996802888651, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibytes_2() {
+		let result: f64 = data_storage::terabytes::to_pebibytes(7130.0);
+		assert_approx_eq!(6.332712132462, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownterabytes_to_pebibytes_3() {
+		let result: f64 = data_storage::terabytes::to_pebibytes(5555.0);
+		assert_approx_eq!(4.933831121434, result, 0.01);
 	}
 
 }

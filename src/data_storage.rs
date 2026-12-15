@@ -14,23 +14,65 @@ pub mod bits {
 	pub fn to_kilobits(value: f64) -> f64 {
 		return value / 1000.0;
 	}
+	/// Converts the supplied Bits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value / 1024.0;
+	}
 	/// Converts the supplied Bits value to Megabits
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_megabits(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Bits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1048576.0;
 	}
 	/// Converts the supplied Bits value to Gigabits
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_gigabits(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Bits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1073741824.0;
 	}
 	/// Converts the supplied Bits value to Terabits
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_terabits(value: f64) -> f64 {
-		return value / 1e+12;
+		return value / 1.0e+12;
+	}
+	/// Converts the supplied Bits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1099511627776.0;
+	}
+	/// Converts the supplied Bits value to Petabits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.0e+15;
+	}
+	/// Converts the supplied Bits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1125899906842624.0;
+	}
+	/// Converts the supplied Bits value to Bytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value / 8.0;
 	}
 	/// Converts the supplied Bits value to Kilobytes
 	/// # Arguments
@@ -38,34 +80,445 @@ pub mod bits {
 	pub fn to_kilobytes(value: f64) -> f64 {
 		return value / 8000.0;
 	}
+	/// Converts the supplied Bits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 8192.0;
+	}
 	/// Converts the supplied Bits value to Megabytes
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_megabytes(value: f64) -> f64 {
-		return value / 8e+6;
+		return value / 8.0e+6;
+	}
+	/// Converts the supplied Bits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8388608.0;
 	}
 	/// Converts the supplied Bits value to Gigabytes
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_gigabytes(value: f64) -> f64 {
-		return value / 8e+9;
+		return value / 8.0e+9;
+	}
+	/// Converts the supplied Bits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8589934592.0;
 	}
 	/// Converts the supplied Bits value to Terabytes
 	/// # Arguments
 	/// * `value` - The Bits input value
 	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 8e+12;
+		return value / 8.0e+12;
 	}
-	/// Converts the supplied Bits value to Kibibits
+	/// Converts the supplied Bits value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Bits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8796093022208.0;
+	}
+	/// Converts the supplied Bits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8.0e+15;
+	}
+	/// Converts the supplied Bits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Bits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9007199254740992.0;
+	}
+}
+/// Bytes conversion functions
+pub mod bytes {
+	/// Converts the supplied Bytes value to Bits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Bytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value / 125.0;
+	}
+	/// Converts the supplied Bytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Bytes input value
 	pub fn to_kibibits(value: f64) -> f64 {
+		return value / 128.0;
+	}
+	/// Converts the supplied Bytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value / 125000.0;
+	}
+	/// Converts the supplied Bytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 131072.0;
+	}
+	/// Converts the supplied Bytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value / 1.25e+8;
+	}
+	/// Converts the supplied Bytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 134217728.0;
+	}
+	/// Converts the supplied Bytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value / 1.25e+11;
+	}
+	/// Converts the supplied Bytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 137438953472.0;
+	}
+	/// Converts the supplied Bytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.25e+14;
+	}
+	/// Converts the supplied Bytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 140737488355328.0;
+	}
+	/// Converts the supplied Bytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Bytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
 		return value / 1024.0;
 	}
-	/// Converts the supplied Bits value to Mebibits
+	/// Converts the supplied Bytes value to Megabytes
 	/// # Arguments
-	/// * `value` - The Bits input value
+	/// * `value` - The Bytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Bytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
+	/// Converts the supplied Bytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Bytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1073741824.0;
+	}
+	/// Converts the supplied Bytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value / 1.0e+12;
+	}
+	/// Converts the supplied Bytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1099511627776.0;
+	}
+	/// Converts the supplied Bytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 1.0e+15;
+	}
+	/// Converts the supplied Bytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Bytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1125899906842624.0;
+	}
+}
+/// Gibibits conversion functions
+pub mod gibibits {
+	/// Converts the supplied Gibibits value to Bits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Gibibits value to Kilobits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 1073741.824;
+	}
+	/// Converts the supplied Gibibits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Gibibits value to Megabits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1073.741824;
+	}
+	/// Converts the supplied Gibibits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
 	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Gibibits value to Gigabits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 1.073741824;
+	}
+	/// Converts the supplied Gibibits value to Terabits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 0.001073741824;
+	}
+	/// Converts the supplied Gibibits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1024.0;
+	}
+	/// Converts the supplied Gibibits value to Petabits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 0.000001073741824;
+	}
+	/// Converts the supplied Gibibits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
+	/// Converts the supplied Gibibits value to Bytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 134217728.0;
+	}
+	/// Converts the supplied Gibibits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 134217.728;
+	}
+	/// Converts the supplied Gibibits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 131072.0;
+	}
+	/// Converts the supplied Gibibits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 134.217728;
+	}
+	/// Converts the supplied Gibibits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 128.0;
+	}
+	/// Converts the supplied Gibibits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 0.134217728;
+	}
+	/// Converts the supplied Gibibits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+	/// Converts the supplied Gibibits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 0.000134217728;
+	}
+	/// Converts the supplied Gibibits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8192.0;
+	}
+	/// Converts the supplied Gibibits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 1.34217728e-7;
+	}
+	/// Converts the supplied Gibibits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Gibibits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 8388608.0;
+	}
+}
+/// Gibibytes conversion functions
+pub mod gibibytes {
+	/// Converts the supplied Gibibytes value to Bits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8589934592.0;
+	}
+	/// Converts the supplied Gibibytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 8589934.592;
+	}
+	/// Converts the supplied Gibibytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 8388608.0;
+	}
+	/// Converts the supplied Gibibytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8589.934592;
+	}
+	/// Converts the supplied Gibibytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 8192.0;
+	}
+	/// Converts the supplied Gibibytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 8.589934592;
+	}
+	/// Converts the supplied Gibibytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Gibibytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 0.008589934592;
+	}
+	/// Converts the supplied Gibibytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 128.0;
+	}
+	/// Converts the supplied Gibibytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 0.000008589934592;
+	}
+	/// Converts the supplied Gibibytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 131072.0;
+	}
+	/// Converts the supplied Gibibytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Gibibytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1073741.824;
+	}
+	/// Converts the supplied Gibibytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Gibibytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1073.741824;
+	}
+	/// Converts the supplied Gibibytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Gibibytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 1.073741824;
+	}
+	/// Converts the supplied Gibibytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 0.001073741824;
+	}
+	/// Converts the supplied Gibibytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1024.0;
+	}
+	/// Converts the supplied Gibibytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 0.000001073741824;
+	}
+	/// Converts the supplied Gibibytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Gibibytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
 		return value / 1048576.0;
 	}
 }
@@ -75,49 +528,13 @@ pub mod gigabits {
 	/// # Arguments
 	/// * `value` - The Gigabits input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 1e+9;
+		return value * 1.0e+9;
 	}
 	/// Converts the supplied Gigabits value to Kilobits
 	/// # Arguments
 	/// * `value` - The Gigabits input value
 	pub fn to_kilobits(value: f64) -> f64 {
-		return value * 1e+6;
-	}
-	/// Converts the supplied Gigabits value to Megabits
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_megabits(value: f64) -> f64 {
-		return value * 1000.0;
-	}
-	/// Converts the supplied Gigabits value to Terabits
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_terabits(value: f64) -> f64 {
-		return value / 1000.0;
-	}
-	/// Converts the supplied Gigabits value to Kilobytes
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_kilobytes(value: f64) -> f64 {
-		return value * 125000.0;
-	}
-	/// Converts the supplied Gigabits value to Megabytes
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_megabytes(value: f64) -> f64 {
-		return value * 125.0;
-	}
-	/// Converts the supplied Gigabits value to Gigabytes
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_gigabytes(value: f64) -> f64 {
-		return value / 8.0;
-	}
-	/// Converts the supplied Gigabits value to Terabytes
-	/// # Arguments
-	/// * `value` - The Gigabits input value
-	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 8000.0;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Gigabits value to Kibibits
 	/// # Arguments
@@ -125,11 +542,113 @@ pub mod gigabits {
 	pub fn to_kibibits(value: f64) -> f64 {
 		return value * 976562.5;
 	}
+	/// Converts the supplied Gigabits value to Megabits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1000.0;
+	}
 	/// Converts the supplied Gigabits value to Mebibits
 	/// # Arguments
 	/// * `value` - The Gigabits input value
 	pub fn to_mebibits(value: f64) -> f64 {
 		return value * 953.67431640625;
+	}
+	/// Converts the supplied Gigabits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1.073741824;
+	}
+	/// Converts the supplied Gigabits value to Terabits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Gigabits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1099.511627776;
+	}
+	/// Converts the supplied Gigabits value to Petabits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Gigabits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1125899.906842624;
+	}
+	/// Converts the supplied Gigabits value to Bytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.25e+8;
+	}
+	/// Converts the supplied Gigabits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 125000.0;
+	}
+	/// Converts the supplied Gigabits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 0.000008192;
+	}
+	/// Converts the supplied Gigabits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 125.0;
+	}
+	/// Converts the supplied Gigabits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 0.008388608;
+	}
+	/// Converts the supplied Gigabits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+	/// Converts the supplied Gigabits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8.589934592;
+	}
+	/// Converts the supplied Gigabits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value / 8000.0;
+	}
+	/// Converts the supplied Gigabits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8796.093022208;
+	}
+	/// Converts the supplied Gigabits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8.0e+6;
+	}
+	/// Converts the supplied Gigabits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Gigabits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9007199.254740992;
 	}
 }
 /// Gigabytes conversion functions
@@ -138,49 +657,13 @@ pub mod gigabytes {
 	/// # Arguments
 	/// * `value` - The Gigabytes input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 8e+9;
+		return value * 8.0e+9;
 	}
 	/// Converts the supplied Gigabytes value to Kilobits
 	/// # Arguments
 	/// * `value` - The Gigabytes input value
 	pub fn to_kilobits(value: f64) -> f64 {
-		return value * 8e+6;
-	}
-	/// Converts the supplied Gigabytes value to Megabits
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_megabits(value: f64) -> f64 {
-		return value * 8000.0;
-	}
-	/// Converts the supplied Gigabytes value to Gigabits
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_gigabits(value: f64) -> f64 {
-		return value * 8.0;
-	}
-	/// Converts the supplied Gigabytes value to Terabits
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_terabits(value: f64) -> f64 {
-		return value / 125.0;
-	}
-	/// Converts the supplied Gigabytes value to Kilobytes
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_kilobytes(value: f64) -> f64 {
-		return value * 1e+6;
-	}
-	/// Converts the supplied Gigabytes value to Megabytes
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_megabytes(value: f64) -> f64 {
-		return value * 1000.0;
-	}
-	/// Converts the supplied Gigabytes value to Terabytes
-	/// # Arguments
-	/// * `value` - The Gigabytes input value
-	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 1000.0;
+		return value * 8.0e+6;
 	}
 	/// Converts the supplied Gigabytes value to Kibibits
 	/// # Arguments
@@ -188,11 +671,113 @@ pub mod gigabytes {
 	pub fn to_kibibits(value: f64) -> f64 {
 		return value * 7812500.0;
 	}
+	/// Converts the supplied Gigabytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8000.0;
+	}
 	/// Converts the supplied Gigabytes value to Mebibits
 	/// # Arguments
 	/// * `value` - The Gigabytes input value
 	pub fn to_mebibits(value: f64) -> f64 {
-		return value * 7629.39;
+		return value / 0.000131072;
+	}
+	/// Converts the supplied Gigabytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Gigabytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 0.134217728;
+	}
+	/// Converts the supplied Gigabytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value / 125.0;
+	}
+	/// Converts the supplied Gigabytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 137.438953472;
+	}
+	/// Converts the supplied Gigabytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 125000.0;
+	}
+	/// Converts the supplied Gigabytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 140737.488355328;
+	}
+	/// Converts the supplied Gigabytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+	/// Converts the supplied Gigabytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Gigabytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 0.000001024;
+	}
+	/// Converts the supplied Gigabytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Gigabytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 0.001048576;
+	}
+	/// Converts the supplied Gigabytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1.073741824;
+	}
+	/// Converts the supplied Gigabytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Gigabytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1099.511627776;
+	}
+	/// Converts the supplied Gigabytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Gigabytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Gigabytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1125899.906842624;
 	}
 }
 /// Kibibits conversion functions
@@ -213,7 +798,13 @@ pub mod kibibits {
 	/// # Arguments
 	/// * `value` - The Kibibits input value
 	pub fn to_megabits(value: f64) -> f64 {
-		return value / 976.563;
+		return value * 0.001024;
+	}
+	/// Converts the supplied Kibibits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1024.0;
 	}
 	/// Converts the supplied Kibibits value to Gigabits
 	/// # Arguments
@@ -221,11 +812,41 @@ pub mod kibibits {
 	pub fn to_gigabits(value: f64) -> f64 {
 		return value / 976562.5;
 	}
+	/// Converts the supplied Kibibits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
 	/// Converts the supplied Kibibits value to Terabits
 	/// # Arguments
 	/// * `value` - The Kibibits input value
 	pub fn to_terabits(value: f64) -> f64 {
 		return value / 976562500.0;
+	}
+	/// Converts the supplied Kibibits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1073741824.0;
+	}
+	/// Converts the supplied Kibibits value to Petabits
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 976562500000.0;
+	}
+	/// Converts the supplied Kibibits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1099511627776.0;
+	}
+	/// Converts the supplied Kibibits value to Bytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 128.0;
 	}
 	/// Converts the supplied Kibibits value to Kilobytes
 	/// # Arguments
@@ -233,11 +854,23 @@ pub mod kibibits {
 	pub fn to_kilobytes(value: f64) -> f64 {
 		return value / 7.8125;
 	}
+	/// Converts the supplied Kibibits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
 	/// Converts the supplied Kibibits value to Megabytes
 	/// # Arguments
 	/// * `value` - The Kibibits input value
 	pub fn to_megabytes(value: f64) -> f64 {
 		return value / 7812.5;
+	}
+	/// Converts the supplied Kibibits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8192.0;
 	}
 	/// Converts the supplied Kibibits value to Gigabytes
 	/// # Arguments
@@ -245,17 +878,164 @@ pub mod kibibits {
 	pub fn to_gigabytes(value: f64) -> f64 {
 		return value / 7812500.0;
 	}
+	/// Converts the supplied Kibibits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8388608.0;
+	}
 	/// Converts the supplied Kibibits value to Terabytes
 	/// # Arguments
 	/// * `value` - The Kibibits input value
 	pub fn to_terabytes(value: f64) -> f64 {
 		return value / 7812500000.0;
 	}
-	/// Converts the supplied Kibibits value to Mebibits
+	/// Converts the supplied Kibibits value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Kibibits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8589934592.0;
+	}
+	/// Converts the supplied Kibibits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 7812500000000.0;
+	}
+	/// Converts the supplied Kibibits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Kibibits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 8796093022208.0;
+	}
+}
+/// Kibibytes conversion functions
+pub mod kibibytes {
+	/// Converts the supplied Kibibytes value to Bits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8192.0;
+	}
+	/// Converts the supplied Kibibytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 8.192;
+	}
+	/// Converts the supplied Kibibytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Kibibytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 0.008192;
+	}
+	/// Converts the supplied Kibibytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
 	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 128.0;
+	}
+	/// Converts the supplied Kibibytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 0.000008192;
+	}
+	/// Converts the supplied Kibibytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 131072.0;
+	}
+	/// Converts the supplied Kibibytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 8.192e-9;
+	}
+	/// Converts the supplied Kibibytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 134217728.0;
+	}
+	/// Converts the supplied Kibibytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 122070312500.0;
+	}
+	/// Converts the supplied Kibibytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 137438953472.0;
+	}
+	/// Converts the supplied Kibibytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Kibibytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.024;
+	}
+	/// Converts the supplied Kibibytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 0.001024;
+	}
+	/// Converts the supplied Kibibytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
 		return value / 1024.0;
+	}
+	/// Converts the supplied Kibibytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 0.000001024;
+	}
+	/// Converts the supplied Kibibytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
+	/// Converts the supplied Kibibytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value / 976562500.0;
+	}
+	/// Converts the supplied Kibibytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1073741824.0;
+	}
+	/// Converts the supplied Kibibytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 976562500000.0;
+	}
+	/// Converts the supplied Kibibytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Kibibytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1099511627776.0;
 	}
 }
 /// Kilobits conversion functions
@@ -266,23 +1046,65 @@ pub mod kilobits {
 	pub fn to_bits(value: f64) -> f64 {
 		return value * 1000.0;
 	}
+	/// Converts the supplied Kilobits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value / 1.024;
+	}
 	/// Converts the supplied Kilobits value to Megabits
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_megabits(value: f64) -> f64 {
 		return value / 1000.0;
 	}
+	/// Converts the supplied Kilobits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1048.576;
+	}
 	/// Converts the supplied Kilobits value to Gigabits
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_gigabits(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Kilobits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1073741.824;
 	}
 	/// Converts the supplied Kilobits value to Terabits
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_terabits(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Kilobits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1099511627.776;
+	}
+	/// Converts the supplied Kilobits value to Petabits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.0e+12;
+	}
+	/// Converts the supplied Kilobits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1125899906842.624;
+	}
+	/// Converts the supplied Kilobits value to Bytes
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 125.0;
 	}
 	/// Converts the supplied Kilobits value to Kilobytes
 	/// # Arguments
@@ -290,35 +1112,59 @@ pub mod kilobits {
 	pub fn to_kilobytes(value: f64) -> f64 {
 		return value / 8.0;
 	}
+	/// Converts the supplied Kilobits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 8.192;
+	}
 	/// Converts the supplied Kilobits value to Megabytes
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_megabytes(value: f64) -> f64 {
 		return value / 8000.0;
 	}
+	/// Converts the supplied Kilobits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8388.608;
+	}
 	/// Converts the supplied Kilobits value to Gigabytes
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_gigabytes(value: f64) -> f64 {
-		return value / 8e+6;
+		return value / 8.0e+6;
+	}
+	/// Converts the supplied Kilobits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8589934.592;
 	}
 	/// Converts the supplied Kilobits value to Terabytes
 	/// # Arguments
 	/// * `value` - The Kilobits input value
 	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 8e+9;
+		return value / 8.0e+9;
 	}
-	/// Converts the supplied Kilobits value to Kibibits
+	/// Converts the supplied Kilobits value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Kilobits input value
-	pub fn to_kibibits(value: f64) -> f64 {
-		return value / 1.024;
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8796093022.208;
 	}
-	/// Converts the supplied Kilobits value to Mebibits
+	/// Converts the supplied Kilobits value to Petabytes
 	/// # Arguments
 	/// * `value` - The Kilobits input value
-	pub fn to_mebibits(value: f64) -> f64 {
-		return value / 1048.58;
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8.0e+12;
+	}
+	/// Converts the supplied Kilobits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Kilobits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9007199254740.992;
 	}
 }
 /// Kilobytes conversion functions
@@ -335,11 +1181,23 @@ pub mod kilobytes {
 	pub fn to_kilobits(value: f64) -> f64 {
 		return value * 8.0;
 	}
+	/// Converts the supplied Kilobytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 7.8125;
+	}
 	/// Converts the supplied Kilobytes value to Megabits
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
 	pub fn to_megabits(value: f64) -> f64 {
 		return value / 125.0;
+	}
+	/// Converts the supplied Kilobytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 131.072;
 	}
 	/// Converts the supplied Kilobytes value to Gigabits
 	/// # Arguments
@@ -347,11 +1205,47 @@ pub mod kilobytes {
 	pub fn to_gigabits(value: f64) -> f64 {
 		return value / 125000.0;
 	}
+	/// Converts the supplied Kilobytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 134217.728;
+	}
 	/// Converts the supplied Kilobytes value to Terabits
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
 	pub fn to_terabits(value: f64) -> f64 {
 		return value / 1.25e+8;
+	}
+	/// Converts the supplied Kilobytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 137438953.472;
+	}
+	/// Converts the supplied Kilobytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.25e+11;
+	}
+	/// Converts the supplied Kilobytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 140737488355.328;
+	}
+	/// Converts the supplied Kilobytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Kilobytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 1.024;
 	}
 	/// Converts the supplied Kilobytes value to Megabytes
 	/// # Arguments
@@ -359,29 +1253,47 @@ pub mod kilobytes {
 	pub fn to_megabytes(value: f64) -> f64 {
 		return value / 1000.0;
 	}
+	/// Converts the supplied Kilobytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 1048.576;
+	}
 	/// Converts the supplied Kilobytes value to Gigabytes
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
 	pub fn to_gigabytes(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Kilobytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1073741.824;
 	}
 	/// Converts the supplied Kilobytes value to Terabytes
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
 	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
 	}
-	/// Converts the supplied Kilobytes value to Kibibits
+	/// Converts the supplied Kilobytes value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
-	pub fn to_kibibits(value: f64) -> f64 {
-		return value * 7.8125;
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1099511627.776;
 	}
-	/// Converts the supplied Kilobytes value to Mebibits
+	/// Converts the supplied Kilobytes value to Petabytes
 	/// # Arguments
 	/// * `value` - The Kilobytes input value
-	pub fn to_mebibits(value: f64) -> f64 {
-		return value * 0.00762939;
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 1.0e+12;
+	}
+	/// Converts the supplied Kilobytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Kilobytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1125899906842.624;
 	}
 }
 /// Mebibits conversion functions
@@ -396,13 +1308,19 @@ pub mod mebibits {
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_kilobits(value: f64) -> f64 {
-		return value * 1048.58;
+		return value * 1048.576;
+	}
+	/// Converts the supplied Mebibits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 1024.0;
 	}
 	/// Converts the supplied Mebibits value to Megabits
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_megabits(value: f64) -> f64 {
-		return value * 1.04858;
+		return value * 1.048576;
 	}
 	/// Converts the supplied Mebibits value to Gigabits
 	/// # Arguments
@@ -410,29 +1328,77 @@ pub mod mebibits {
 	pub fn to_gigabits(value: f64) -> f64 {
 		return value / 953.67431640625;
 	}
+	/// Converts the supplied Mebibits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1024.0;
+	}
 	/// Converts the supplied Mebibits value to Terabits
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_terabits(value: f64) -> f64 {
-		return value / 953674.0;
+		return value * 0.000001048576;
+	}
+	/// Converts the supplied Mebibits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
+	/// Converts the supplied Mebibits value to Petabits
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 1.048576e-9;
+	}
+	/// Converts the supplied Mebibits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1073741824.0;
+	}
+	/// Converts the supplied Mebibits value to Bytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 131072.0;
 	}
 	/// Converts the supplied Mebibits value to Kilobytes
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_kilobytes(value: f64) -> f64 {
-		return value / 0.00762939;
+		return value * 131.072;
+	}
+	/// Converts the supplied Mebibits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 128.0;
 	}
 	/// Converts the supplied Mebibits value to Megabytes
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_megabytes(value: f64) -> f64 {
-		return value / 7.62939;
+		return value * 0.131072;
+	}
+	/// Converts the supplied Mebibits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8.0;
 	}
 	/// Converts the supplied Mebibits value to Gigabytes
 	/// # Arguments
 	/// * `value` - The Mebibits input value
 	pub fn to_gigabytes(value: f64) -> f64 {
-		return value / 7629.39;
+		return value * 0.000131072;
+	}
+	/// Converts the supplied Mebibits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8192.0;
 	}
 	/// Converts the supplied Mebibits value to Terabytes
 	/// # Arguments
@@ -440,11 +1406,152 @@ pub mod mebibits {
 	pub fn to_terabytes(value: f64) -> f64 {
 		return value * 0.000000131072;
 	}
-	/// Converts the supplied Mebibits value to Kibibits
+	/// Converts the supplied Mebibits value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Mebibits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8388608.0;
+	}
+	/// Converts the supplied Mebibits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 1.31072e-10;
+	}
+	/// Converts the supplied Mebibits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Mebibits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 8589934592.0;
+	}
+}
+/// Mebibytes conversion functions
+pub mod mebibytes {
+	/// Converts the supplied Mebibytes value to Bits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8388608.0;
+	}
+	/// Converts the supplied Mebibytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 8388.608;
+	}
+	/// Converts the supplied Mebibytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
 	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 8192.0;
+	}
+	/// Converts the supplied Mebibytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8.388608;
+	}
+	/// Converts the supplied Mebibytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Mebibytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 0.008388608;
+	}
+	/// Converts the supplied Mebibytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 128.0;
+	}
+	/// Converts the supplied Mebibytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 0.000008388608;
+	}
+	/// Converts the supplied Mebibytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 131072.0;
+	}
+	/// Converts the supplied Mebibytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 8.388608e-9;
+	}
+	/// Converts the supplied Mebibytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 134217728.0;
+	}
+	/// Converts the supplied Mebibytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Mebibytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1048.576;
+	}
+	/// Converts the supplied Mebibytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
 		return value * 1024.0;
+	}
+	/// Converts the supplied Mebibytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1.048576;
+	}
+	/// Converts the supplied Mebibytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 0.001048576;
+	}
+	/// Converts the supplied Mebibytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1024.0;
+	}
+	/// Converts the supplied Mebibytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 0.000001048576;
+	}
+	/// Converts the supplied Mebibytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1048576.0;
+	}
+	/// Converts the supplied Mebibytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 1.048576e-9;
+	}
+	/// Converts the supplied Mebibytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Mebibytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1073741824.0;
 	}
 }
 /// Megabits conversion functions
@@ -453,7 +1560,7 @@ pub mod megabits {
 	/// # Arguments
 	/// * `value` - The Megabits input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Megabits value to Kilobits
 	/// # Arguments
@@ -461,17 +1568,59 @@ pub mod megabits {
 	pub fn to_kilobits(value: f64) -> f64 {
 		return value * 1000.0;
 	}
+	/// Converts the supplied Megabits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value / 0.001024;
+	}
+	/// Converts the supplied Megabits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1.048576;
+	}
 	/// Converts the supplied Megabits value to Gigabits
 	/// # Arguments
 	/// * `value` - The Megabits input value
 	pub fn to_gigabits(value: f64) -> f64 {
 		return value / 1000.0;
 	}
+	/// Converts the supplied Megabits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1073.741824;
+	}
 	/// Converts the supplied Megabits value to Terabits
 	/// # Arguments
 	/// * `value` - The Megabits input value
 	pub fn to_terabits(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Megabits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1099511.627776;
+	}
+	/// Converts the supplied Megabits value to Petabits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Megabits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1125899906.842624;
+	}
+	/// Converts the supplied Megabits value to Bytes
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 125000.0;
 	}
 	/// Converts the supplied Megabits value to Kilobytes
 	/// # Arguments
@@ -479,11 +1628,23 @@ pub mod megabits {
 	pub fn to_kilobytes(value: f64) -> f64 {
 		return value * 125.0;
 	}
+	/// Converts the supplied Megabits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 0.008192;
+	}
 	/// Converts the supplied Megabits value to Megabytes
 	/// # Arguments
 	/// * `value` - The Megabits input value
 	pub fn to_megabytes(value: f64) -> f64 {
 		return value / 8.0;
+	}
+	/// Converts the supplied Megabits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8.388608;
 	}
 	/// Converts the supplied Megabits value to Gigabytes
 	/// # Arguments
@@ -491,23 +1652,35 @@ pub mod megabits {
 	pub fn to_gigabytes(value: f64) -> f64 {
 		return value / 8000.0;
 	}
+	/// Converts the supplied Megabits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 8589.934592;
+	}
 	/// Converts the supplied Megabits value to Terabytes
 	/// # Arguments
 	/// * `value` - The Megabits input value
 	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 8e+6;
+		return value / 8.0e+6;
 	}
-	/// Converts the supplied Megabits value to Kibibits
+	/// Converts the supplied Megabits value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Megabits input value
-	pub fn to_kibibits(value: f64) -> f64 {
-		return value * 976.563;
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8796093.022208;
 	}
-	/// Converts the supplied Megabits value to Mebibits
+	/// Converts the supplied Megabits value to Petabytes
 	/// # Arguments
 	/// * `value` - The Megabits input value
-	pub fn to_mebibits(value: f64) -> f64 {
-		return value / 1.04858;
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8.0e+9;
+	}
+	/// Converts the supplied Megabits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Megabits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9007199254.740992;
 	}
 }
 /// Megabytes conversion functions
@@ -516,7 +1689,7 @@ pub mod megabytes {
 	/// # Arguments
 	/// * `value` - The Megabytes input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 8e+6;
+		return value * 8.0e+6;
 	}
 	/// Converts the supplied Megabytes value to Kilobits
 	/// # Arguments
@@ -524,11 +1697,23 @@ pub mod megabytes {
 	pub fn to_kilobits(value: f64) -> f64 {
 		return value * 8000.0;
 	}
+	/// Converts the supplied Megabytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 7812.5;
+	}
 	/// Converts the supplied Megabytes value to Megabits
 	/// # Arguments
 	/// * `value` - The Megabytes input value
 	pub fn to_megabits(value: f64) -> f64 {
 		return value * 8.0;
+	}
+	/// Converts the supplied Megabytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 0.131072;
 	}
 	/// Converts the supplied Megabytes value to Gigabits
 	/// # Arguments
@@ -536,11 +1721,41 @@ pub mod megabytes {
 	pub fn to_gigabits(value: f64) -> f64 {
 		return value / 125.0;
 	}
+	/// Converts the supplied Megabytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 134.217728;
+	}
 	/// Converts the supplied Megabytes value to Terabits
 	/// # Arguments
 	/// * `value` - The Megabytes input value
 	pub fn to_terabits(value: f64) -> f64 {
 		return value / 125000.0;
+	}
+	/// Converts the supplied Megabytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 137438.953472;
+	}
+	/// Converts the supplied Megabytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1.25e+8;
+	}
+	/// Converts the supplied Megabytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 140737488.355328;
+	}
+	/// Converts the supplied Megabytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Megabytes value to Kilobytes
 	/// # Arguments
@@ -548,29 +1763,827 @@ pub mod megabytes {
 	pub fn to_kilobytes(value: f64) -> f64 {
 		return value * 1000.0;
 	}
+	/// Converts the supplied Megabytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 0.001024;
+	}
+	/// Converts the supplied Megabytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 1.048576;
+	}
 	/// Converts the supplied Megabytes value to Gigabytes
 	/// # Arguments
 	/// * `value` - The Megabytes input value
 	pub fn to_gigabytes(value: f64) -> f64 {
 		return value / 1000.0;
 	}
+	/// Converts the supplied Megabytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 1073.741824;
+	}
 	/// Converts the supplied Megabytes value to Terabytes
 	/// # Arguments
 	/// * `value` - The Megabytes input value
 	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
-	/// Converts the supplied Megabytes value to Kibibits
+	/// Converts the supplied Megabytes value to Tebibytes
 	/// # Arguments
 	/// * `value` - The Megabytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1099511.627776;
+	}
+	/// Converts the supplied Megabytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Megabytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Megabytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1125899906.842624;
+	}
+}
+/// Pebibits conversion functions
+pub mod pebibits {
+	/// Converts the supplied Pebibits value to Bits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 1125899906842624.0;
+	}
+	/// Converts the supplied Pebibits value to Kilobits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 1125899906842.624;
+	}
+	/// Converts the supplied Pebibits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
 	pub fn to_kibibits(value: f64) -> f64 {
-		return value * 7812.5;
+		return value * 1099511627776.0;
 	}
-	/// Converts the supplied Megabytes value to Mebibits
+	/// Converts the supplied Pebibits value to Megabits
 	/// # Arguments
-	/// * `value` - The Megabytes input value
+	/// * `value` - The Pebibits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1125899906.842624;
+	}
+	/// Converts the supplied Pebibits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
 	pub fn to_mebibits(value: f64) -> f64 {
-		return value * 7.62939;
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Pebibits value to Gigabits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 1125899.906842624;
+	}
+	/// Converts the supplied Pebibits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Pebibits value to Terabits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 1125.899906842624;
+	}
+	/// Converts the supplied Pebibits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Pebibits value to Petabits
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 1.125899906842624;
+	}
+	/// Converts the supplied Pebibits value to Bytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 140737488355328.0;
+	}
+	/// Converts the supplied Pebibits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 140737488355.328;
+	}
+	/// Converts the supplied Pebibits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 137438953472.0;
+	}
+	/// Converts the supplied Pebibits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 140737488.355328;
+	}
+	/// Converts the supplied Pebibits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 134217728.0;
+	}
+	/// Converts the supplied Pebibits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 140737.488355328;
+	}
+	/// Converts the supplied Pebibits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value * 131072.0;
+	}
+	/// Converts the supplied Pebibits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 140.737488355328;
+	}
+	/// Converts the supplied Pebibits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value * 128.0;
+	}
+	/// Converts the supplied Pebibits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 0.140737488355328;
+	}
+	/// Converts the supplied Pebibits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Pebibits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+}
+/// Pebibytes conversion functions
+pub mod pebibytes {
+	/// Converts the supplied Pebibytes value to Bits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 9007199254740992.0;
+	}
+	/// Converts the supplied Pebibytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 9007199254740.992;
+	}
+	/// Converts the supplied Pebibytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 8796093022208.0;
+	}
+	/// Converts the supplied Pebibytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 9007199254.740992;
+	}
+	/// Converts the supplied Pebibytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 8589934592.0;
+	}
+	/// Converts the supplied Pebibytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 9007199.254740992;
+	}
+	/// Converts the supplied Pebibytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value * 8388608.0;
+	}
+	/// Converts the supplied Pebibytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 9007.199254740992;
+	}
+	/// Converts the supplied Pebibytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value * 8192.0;
+	}
+	/// Converts the supplied Pebibytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 9.007199254740992;
+	}
+	/// Converts the supplied Pebibytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Pebibytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1125899906842624.0;
+	}
+	/// Converts the supplied Pebibytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1125899906842.624;
+	}
+	/// Converts the supplied Pebibytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 1099511627776.0;
+	}
+	/// Converts the supplied Pebibytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1125899906.842624;
+	}
+	/// Converts the supplied Pebibytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Pebibytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 1125899.906842624;
+	}
+	/// Converts the supplied Pebibytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Pebibytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 1125.899906842624;
+	}
+	/// Converts the supplied Pebibytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Pebibytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Pebibytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 1.125899906842624;
+	}
+}
+/// Petabits conversion functions
+pub mod petabits {
+	/// Converts the supplied Petabits value to Bits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 1.0e+15;
+	}
+	/// Converts the supplied Petabits value to Kilobits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 1.0e+12;
+	}
+	/// Converts the supplied Petabits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 976562500000.0;
+	}
+	/// Converts the supplied Petabits value to Megabits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+	/// Converts the supplied Petabits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1.048576e-9;
+	}
+	/// Converts the supplied Petabits value to Gigabits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Petabits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 0.000001073741824;
+	}
+	/// Converts the supplied Petabits value to Terabits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Petabits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 0.001099511627776;
+	}
+	/// Converts the supplied Petabits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1.125899906842624;
+	}
+	/// Converts the supplied Petabits value to Bytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.25e+14;
+	}
+	/// Converts the supplied Petabits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.25e+11;
+	}
+	/// Converts the supplied Petabits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 122070312500.0;
+	}
+	/// Converts the supplied Petabits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1.25e+8;
+	}
+	/// Converts the supplied Petabits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 8.388608e-9;
+	}
+	/// Converts the supplied Petabits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 125000.0;
+	}
+	/// Converts the supplied Petabits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 0.000008589934592;
+	}
+	/// Converts the supplied Petabits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 125.0;
+	}
+	/// Converts the supplied Petabits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 0.008796093022208;
+	}
+	/// Converts the supplied Petabits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+	/// Converts the supplied Petabits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Petabits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9.007199254740992;
+	}
+}
+/// Petabytes conversion functions
+pub mod petabytes {
+	/// Converts the supplied Petabytes value to Bits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8.0e+15;
+	}
+	/// Converts the supplied Petabytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 8.0e+12;
+	}
+	/// Converts the supplied Petabytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 7812500000000.0;
+	}
+	/// Converts the supplied Petabytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8.0e+9;
+	}
+	/// Converts the supplied Petabytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value / 1.31072e-10;
+	}
+	/// Converts the supplied Petabytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 8.0e+6;
+	}
+	/// Converts the supplied Petabytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 1.34217728e-7;
+	}
+	/// Converts the supplied Petabytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 8000.0;
+	}
+	/// Converts the supplied Petabytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 0.000137438953472;
+	}
+	/// Converts the supplied Petabytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Petabytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 0.140737488355328;
+	}
+	/// Converts the supplied Petabytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.0e+15;
+	}
+	/// Converts the supplied Petabytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.0e+12;
+	}
+	/// Converts the supplied Petabytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 976562500000.0;
+	}
+	/// Converts the supplied Petabytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+	/// Converts the supplied Petabytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 1.048576e-9;
+	}
+	/// Converts the supplied Petabytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Petabytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 0.000001073741824;
+	}
+	/// Converts the supplied Petabytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Petabytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 0.001099511627776;
+	}
+	/// Converts the supplied Petabytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Petabytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1.125899906842624;
+	}
+}
+/// Tebibits conversion functions
+pub mod tebibits {
+	/// Converts the supplied Tebibits value to Bits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 1099511627776.0;
+	}
+	/// Converts the supplied Tebibits value to Kilobits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 1099511627.776;
+	}
+	/// Converts the supplied Tebibits value to Kibibits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Tebibits value to Megabits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1099511.627776;
+	}
+	/// Converts the supplied Tebibits value to Mebibits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Tebibits value to Gigabits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 1099.511627776;
+	}
+	/// Converts the supplied Tebibits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Tebibits value to Terabits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 1.099511627776;
+	}
+	/// Converts the supplied Tebibits value to Petabits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 0.001099511627776;
+	}
+	/// Converts the supplied Tebibits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1024.0;
+	}
+	/// Converts the supplied Tebibits value to Bytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 137438953472.0;
+	}
+	/// Converts the supplied Tebibits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 137438953.472;
+	}
+	/// Converts the supplied Tebibits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 134217728.0;
+	}
+	/// Converts the supplied Tebibits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 137438.953472;
+	}
+	/// Converts the supplied Tebibits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 131072.0;
+	}
+	/// Converts the supplied Tebibits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 137.438953472;
+	}
+	/// Converts the supplied Tebibits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value * 128.0;
+	}
+	/// Converts the supplied Tebibits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 0.137438953472;
+	}
+	/// Converts the supplied Tebibits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+	/// Converts the supplied Tebibits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 0.000137438953472;
+	}
+	/// Converts the supplied Tebibits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Tebibits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 8192.0;
+	}
+}
+/// Tebibytes conversion functions
+pub mod tebibytes {
+	/// Converts the supplied Tebibytes value to Bits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_bits(value: f64) -> f64 {
+		return value * 8796093022208.0;
+	}
+	/// Converts the supplied Tebibytes value to Kilobits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_kilobits(value: f64) -> f64 {
+		return value * 8796093022.208;
+	}
+	/// Converts the supplied Tebibytes value to Kibibits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_kibibits(value: f64) -> f64 {
+		return value * 8589934592.0;
+	}
+	/// Converts the supplied Tebibytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8796093.022208;
+	}
+	/// Converts the supplied Tebibytes value to Mebibits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_mebibits(value: f64) -> f64 {
+		return value * 8388608.0;
+	}
+	/// Converts the supplied Tebibytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 8796.093022208;
+	}
+	/// Converts the supplied Tebibytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value * 8192.0;
+	}
+	/// Converts the supplied Tebibytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 8.796093022208;
+	}
+	/// Converts the supplied Tebibytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Tebibytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value * 0.008796093022208;
+	}
+	/// Converts the supplied Tebibytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 128.0;
+	}
+	/// Converts the supplied Tebibytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1099511627776.0;
+	}
+	/// Converts the supplied Tebibytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1099511627.776;
+	}
+	/// Converts the supplied Tebibytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 1073741824.0;
+	}
+	/// Converts the supplied Tebibytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1099511.627776;
+	}
+	/// Converts the supplied Tebibytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value * 1048576.0;
+	}
+	/// Converts the supplied Tebibytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 1099.511627776;
+	}
+	/// Converts the supplied Tebibytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value * 1024.0;
+	}
+	/// Converts the supplied Tebibytes value to Terabytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value * 1.099511627776;
+	}
+	/// Converts the supplied Tebibytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value * 0.001099511627776;
+	}
+	/// Converts the supplied Tebibytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Tebibytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1024.0;
 	}
 }
 /// Terabits conversion functions
@@ -579,49 +2592,13 @@ pub mod terabits {
 	/// # Arguments
 	/// * `value` - The Terabits input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 1e+12;
+		return value * 1.0e+12;
 	}
 	/// Converts the supplied Terabits value to Kilobits
 	/// # Arguments
 	/// * `value` - The Terabits input value
 	pub fn to_kilobits(value: f64) -> f64 {
-		return value * 1e+9;
-	}
-	/// Converts the supplied Terabits value to Megabits
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_megabits(value: f64) -> f64 {
-		return value * 1e+6;
-	}
-	/// Converts the supplied Terabits value to Gigabits
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_gigabits(value: f64) -> f64 {
-		return value * 1000.0;
-	}
-	/// Converts the supplied Terabits value to Kilobytes
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_kilobytes(value: f64) -> f64 {
-		return value * 1.25e+8;
-	}
-	/// Converts the supplied Terabits value to Megabytes
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_megabytes(value: f64) -> f64 {
-		return value * 125000.0;
-	}
-	/// Converts the supplied Terabits value to Gigabytes
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_gigabytes(value: f64) -> f64 {
-		return value * 125.0;
-	}
-	/// Converts the supplied Terabits value to Terabytes
-	/// # Arguments
-	/// * `value` - The Terabits input value
-	pub fn to_terabytes(value: f64) -> f64 {
-		return value / 8.0;
+		return value * 1.0e+9;
 	}
 	/// Converts the supplied Terabits value to Kibibits
 	/// # Arguments
@@ -629,11 +2606,113 @@ pub mod terabits {
 	pub fn to_kibibits(value: f64) -> f64 {
 		return value * 976562500.0;
 	}
+	/// Converts the supplied Terabits value to Megabits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
 	/// Converts the supplied Terabits value to Mebibits
 	/// # Arguments
 	/// * `value` - The Terabits input value
 	pub fn to_mebibits(value: f64) -> f64 {
-		return value * 953674.0;
+		return value / 0.000001048576;
+	}
+	/// Converts the supplied Terabits value to Gigabits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Terabits value to Gibibits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 0.001073741824;
+	}
+	/// Converts the supplied Terabits value to Tebibits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 1.099511627776;
+	}
+	/// Converts the supplied Terabits value to Petabits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Terabits value to Pebibits
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 1125.899906842624;
+	}
+	/// Converts the supplied Terabits value to Bytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.25e+11;
+	}
+	/// Converts the supplied Terabits value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.25e+8;
+	}
+	/// Converts the supplied Terabits value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value / 8.192e-9;
+	}
+	/// Converts the supplied Terabits value to Megabytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 125000.0;
+	}
+	/// Converts the supplied Terabits value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 0.000008388608;
+	}
+	/// Converts the supplied Terabits value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 125.0;
+	}
+	/// Converts the supplied Terabits value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 0.008589934592;
+	}
+	/// Converts the supplied Terabits value to Terabytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_terabytes(value: f64) -> f64 {
+		return value / 8.0;
+	}
+	/// Converts the supplied Terabits value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 8.796093022208;
+	}
+	/// Converts the supplied Terabits value to Petabytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 8000.0;
+	}
+	/// Converts the supplied Terabits value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Terabits input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 9007.199254740992;
 	}
 }
 /// Terabytes conversion functions
@@ -642,49 +2721,13 @@ pub mod terabytes {
 	/// # Arguments
 	/// * `value` - The Terabytes input value
 	pub fn to_bits(value: f64) -> f64 {
-		return value * 8e+12;
+		return value * 8.0e+12;
 	}
 	/// Converts the supplied Terabytes value to Kilobits
 	/// # Arguments
 	/// * `value` - The Terabytes input value
 	pub fn to_kilobits(value: f64) -> f64 {
-		return value * 8e+9;
-	}
-	/// Converts the supplied Terabytes value to Megabits
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_megabits(value: f64) -> f64 {
-		return value * 8e+6;
-	}
-	/// Converts the supplied Terabytes value to Gigabits
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_gigabits(value: f64) -> f64 {
-		return value * 8000.0;
-	}
-	/// Converts the supplied Terabytes value to Terabits
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_terabits(value: f64) -> f64 {
-		return value * 8.0;
-	}
-	/// Converts the supplied Terabytes value to Kilobytes
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_kilobytes(value: f64) -> f64 {
-		return value * 1e+9;
-	}
-	/// Converts the supplied Terabytes value to Megabytes
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_megabytes(value: f64) -> f64 {
-		return value * 1e+6;
-	}
-	/// Converts the supplied Terabytes value to Gigabytes
-	/// # Arguments
-	/// * `value` - The Terabytes input value
-	pub fn to_gigabytes(value: f64) -> f64 {
-		return value * 1000.0;
+		return value * 8.0e+9;
 	}
 	/// Converts the supplied Terabytes value to Kibibits
 	/// # Arguments
@@ -692,10 +2735,112 @@ pub mod terabytes {
 	pub fn to_kibibits(value: f64) -> f64 {
 		return value * 7812500000.0;
 	}
+	/// Converts the supplied Terabytes value to Megabits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_megabits(value: f64) -> f64 {
+		return value * 8.0e+6;
+	}
 	/// Converts the supplied Terabytes value to Mebibits
 	/// # Arguments
 	/// * `value` - The Terabytes input value
 	pub fn to_mebibits(value: f64) -> f64 {
 		return value / 0.000000131072;
+	}
+	/// Converts the supplied Terabytes value to Gigabits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_gigabits(value: f64) -> f64 {
+		return value * 8000.0;
+	}
+	/// Converts the supplied Terabytes value to Gibibits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_gibibits(value: f64) -> f64 {
+		return value / 0.000134217728;
+	}
+	/// Converts the supplied Terabytes value to Terabits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_terabits(value: f64) -> f64 {
+		return value * 8.0;
+	}
+	/// Converts the supplied Terabytes value to Tebibits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_tebibits(value: f64) -> f64 {
+		return value / 0.137438953472;
+	}
+	/// Converts the supplied Terabytes value to Petabits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_petabits(value: f64) -> f64 {
+		return value / 125.0;
+	}
+	/// Converts the supplied Terabytes value to Pebibits
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_pebibits(value: f64) -> f64 {
+		return value / 140.737488355328;
+	}
+	/// Converts the supplied Terabytes value to Bytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_bytes(value: f64) -> f64 {
+		return value * 1.0e+12;
+	}
+	/// Converts the supplied Terabytes value to Kilobytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_kilobytes(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+	/// Converts the supplied Terabytes value to Kibibytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_kibibytes(value: f64) -> f64 {
+		return value * 976562500.0;
+	}
+	/// Converts the supplied Terabytes value to Megabytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_megabytes(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Terabytes value to Mebibytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_mebibytes(value: f64) -> f64 {
+		return value / 0.000001048576;
+	}
+	/// Converts the supplied Terabytes value to Gigabytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_gigabytes(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Terabytes value to Gibibytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_gibibytes(value: f64) -> f64 {
+		return value / 0.001073741824;
+	}
+	/// Converts the supplied Terabytes value to Tebibytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_tebibytes(value: f64) -> f64 {
+		return value / 1.099511627776;
+	}
+	/// Converts the supplied Terabytes value to Petabytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_petabytes(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Terabytes value to Pebibytes
+	/// # Arguments
+	/// * `value` - The Terabytes input value
+	pub fn to_pebibytes(value: f64) -> f64 {
+		return value / 1125.899906842624;
 	}
 }

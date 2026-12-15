@@ -26,6 +26,18 @@ pub mod dynes {
 	pub fn to_kilogramforce(value: f64) -> f64 {
 		return value / 980665.0;
 	}
+	/// Converts the supplied Dynes value to Pounds Force
+	/// # Arguments
+	/// * `value` - The Dynes input value
+	pub fn to_pounds_force(value: f64) -> f64 {
+		return value / 444822.16152605;
+	}
+	/// Converts the supplied Dynes value to Kilonewtons
+	/// # Arguments
+	/// * `value` - The Dynes input value
+	pub fn to_kilonewtons(value: f64) -> f64 {
+		return value / 1.0e+8;
+	}
 }
 /// Kilogram-force conversion functions
 pub mod kilogramforce {
@@ -46,6 +58,51 @@ pub mod kilogramforce {
 	/// * `value` - The Kilogram-force input value
 	pub fn to_poundals(value: f64) -> f64 {
 		return value * 70.93163528397;
+	}
+	/// Converts the supplied Kilogram-force value to Pounds Force
+	/// # Arguments
+	/// * `value` - The Kilogram-force input value
+	pub fn to_pounds_force(value: f64) -> f64 {
+		return value / 0.45359237;
+	}
+	/// Converts the supplied Kilogram-force value to Kilonewtons
+	/// # Arguments
+	/// * `value` - The Kilogram-force input value
+	pub fn to_kilonewtons(value: f64) -> f64 {
+		return value * 0.00980665;
+	}
+}
+/// Kilonewtons conversion functions
+pub mod kilonewtons {
+	/// Converts the supplied Kilonewtons value to Newtons
+	/// # Arguments
+	/// * `value` - The Kilonewtons input value
+	pub fn to_newtons(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Kilonewtons value to Dynes
+	/// # Arguments
+	/// * `value` - The Kilonewtons input value
+	pub fn to_dynes(value: f64) -> f64 {
+		return value * 1.0e+8;
+	}
+	/// Converts the supplied Kilonewtons value to Poundals
+	/// # Arguments
+	/// * `value` - The Kilonewtons input value
+	pub fn to_poundals(value: f64) -> f64 {
+		return value / 0.000138254954376;
+	}
+	/// Converts the supplied Kilonewtons value to Kilogram-force
+	/// # Arguments
+	/// * `value` - The Kilonewtons input value
+	pub fn to_kilogramforce(value: f64) -> f64 {
+		return value / 0.00980665;
+	}
+	/// Converts the supplied Kilonewtons value to Pounds Force
+	/// # Arguments
+	/// * `value` - The Kilonewtons input value
+	pub fn to_pounds_force(value: f64) -> f64 {
+		return value / 0.0044482216152605;
 	}
 }
 /// Newtons conversion functions
@@ -68,6 +125,18 @@ pub mod newtons {
 	pub fn to_kilogramforce(value: f64) -> f64 {
 		return value / 9.80665;
 	}
+	/// Converts the supplied Newtons value to Pounds Force
+	/// # Arguments
+	/// * `value` - The Newtons input value
+	pub fn to_pounds_force(value: f64) -> f64 {
+		return value / 4.4482216152605;
+	}
+	/// Converts the supplied Newtons value to Kilonewtons
+	/// # Arguments
+	/// * `value` - The Newtons input value
+	pub fn to_kilonewtons(value: f64) -> f64 {
+		return value / 1000.0;
+	}
 }
 /// Poundals conversion functions
 pub mod poundals {
@@ -88,5 +157,50 @@ pub mod poundals {
 	/// * `value` - The Poundals input value
 	pub fn to_kilogramforce(value: f64) -> f64 {
 		return value / 70.93163528397;
+	}
+	/// Converts the supplied Poundals value to Pounds Force
+	/// # Arguments
+	/// * `value` - The Poundals input value
+	pub fn to_pounds_force(value: f64) -> f64 {
+		return value / 32.174048556430446;
+	}
+	/// Converts the supplied Poundals value to Kilonewtons
+	/// # Arguments
+	/// * `value` - The Poundals input value
+	pub fn to_kilonewtons(value: f64) -> f64 {
+		return value * 0.000138254954376;
+	}
+}
+/// Pounds Force conversion functions
+pub mod pounds_force {
+	/// Converts the supplied Pounds Force value to Newtons
+	/// # Arguments
+	/// * `value` - The Pounds Force input value
+	pub fn to_newtons(value: f64) -> f64 {
+		return value * 4.4482216152605;
+	}
+	/// Converts the supplied Pounds Force value to Dynes
+	/// # Arguments
+	/// * `value` - The Pounds Force input value
+	pub fn to_dynes(value: f64) -> f64 {
+		return value * 444822.16152605;
+	}
+	/// Converts the supplied Pounds Force value to Poundals
+	/// # Arguments
+	/// * `value` - The Pounds Force input value
+	pub fn to_poundals(value: f64) -> f64 {
+		return value * 32.174048556430446;
+	}
+	/// Converts the supplied Pounds Force value to Kilogram-force
+	/// # Arguments
+	/// * `value` - The Pounds Force input value
+	pub fn to_kilogramforce(value: f64) -> f64 {
+		return value * 0.45359237;
+	}
+	/// Converts the supplied Pounds Force value to Kilonewtons
+	/// # Arguments
+	/// * `value` - The Pounds Force input value
+	pub fn to_kilonewtons(value: f64) -> f64 {
+		return value * 0.0044482216152605;
 	}
 }

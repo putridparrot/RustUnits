@@ -468,7 +468,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownsquare_inches_to_square_kilometres_3() {
-		let result: f64 = area::square_inches::to_square_kilometres(9e12);
+		let result: f64 = area::square_inches::to_square_kilometres(9.0e12);
 		assert_approx_eq!(5806.44, result, 0.01);
 	}
 
@@ -510,7 +510,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownsquare_inches_to_square_miles_3() {
-		let result: f64 = area::square_inches::to_square_miles(250e7);
+		let result: f64 = area::square_inches::to_square_miles(250.0e7);
 		assert_approx_eq!(0.6227441715131, result, 0.01);
 	}
 
@@ -531,7 +531,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownsquare_inches_to_square_yards_3() {
-		let result: f64 = area::square_inches::to_square_yards(3e6);
+		let result: f64 = area::square_inches::to_square_yards(3.0e6);
 		assert_approx_eq!(2314.814815, result, 0.01);
 	}
 
@@ -587,7 +587,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownsquare_inches_to_acres_2() {
-		let result: f64 = area::square_inches::to_acres(5e6);
+		let result: f64 = area::square_inches::to_acres(5.0e6);
 		assert_approx_eq!(0.7971125395, result, 0.01);
 	}
 

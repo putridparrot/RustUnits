@@ -56,6 +56,18 @@ pub mod centimetres {
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 185200.0;
 	}
+	/// Converts the supplied Centimetres value to Micrometres
+	/// # Arguments
+	/// * `value` - The Centimetres input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 10000.0;
+	}
+	/// Converts the supplied Centimetres value to Nanometres
+	/// # Arguments
+	/// * `value` - The Centimetres input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1.0e+7;
+	}
 }
 /// Feet conversion functions
 pub mod feet {
@@ -106,6 +118,18 @@ pub mod feet {
 	/// * `value` - The Feet input value
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 6076.12;
+	}
+	/// Converts the supplied Feet value to Micrometres
+	/// # Arguments
+	/// * `value` - The Feet input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 304800.0;
+	}
+	/// Converts the supplied Feet value to Nanometres
+	/// # Arguments
+	/// * `value` - The Feet input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 3.048e+8;
 	}
 }
 /// Inches conversion functions
@@ -158,6 +182,18 @@ pub mod inches {
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 72913.4;
 	}
+	/// Converts the supplied Inches value to Micrometres
+	/// # Arguments
+	/// * `value` - The Inches input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 25400.0;
+	}
+	/// Converts the supplied Inches value to Nanometres
+	/// # Arguments
+	/// * `value` - The Inches input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 2.54e+7;
+	}
 }
 /// Kilometres conversion functions
 pub mod kilometres {
@@ -208,6 +244,18 @@ pub mod kilometres {
 	/// * `value` - The Kilometres input value
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 1.85200;
+	}
+	/// Converts the supplied Kilometres value to Micrometres
+	/// # Arguments
+	/// * `value` - The Kilometres input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+	/// Converts the supplied Kilometres value to Nanometres
+	/// # Arguments
+	/// * `value` - The Kilometres input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1.0e+12;
 	}
 }
 /// Metres conversion functions
@@ -260,6 +308,81 @@ pub mod metres {
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 1852.0;
 	}
+	/// Converts the supplied Metres value to Micrometres
+	/// # Arguments
+	/// * `value` - The Metres input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Metres value to Nanometres
+	/// # Arguments
+	/// * `value` - The Metres input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1.0e+9;
+	}
+}
+/// Micrometres conversion functions
+pub mod micrometres {
+	/// Converts the supplied Micrometres value to Millimetres
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_millimetres(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Micrometres value to Centimetres
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_centimetres(value: f64) -> f64 {
+		return value / 10000.0;
+	}
+	/// Converts the supplied Micrometres value to Metres
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_metres(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Micrometres value to Kilometres
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_kilometres(value: f64) -> f64 {
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Micrometres value to Inches
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_inches(value: f64) -> f64 {
+		return value / 25400.0;
+	}
+	/// Converts the supplied Micrometres value to Feet
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_feet(value: f64) -> f64 {
+		return value / 304800.0;
+	}
+	/// Converts the supplied Micrometres value to Yards
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_yards(value: f64) -> f64 {
+		return value / 914400.0;
+	}
+	/// Converts the supplied Micrometres value to Miles
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_miles(value: f64) -> f64 {
+		return value / 1609344000.0;
+	}
+	/// Converts the supplied Micrometres value to Nautical Miles
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_nautical_miles(value: f64) -> f64 {
+		return value / 1.852e+9;
+	}
+	/// Converts the supplied Micrometres value to Nanometres
+	/// # Arguments
+	/// * `value` - The Micrometres input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1000.0;
+	}
 }
 /// Miles conversion functions
 pub mod miles {
@@ -310,6 +433,18 @@ pub mod miles {
 	/// * `value` - The Miles input value
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 1.15078;
+	}
+	/// Converts the supplied Miles value to Micrometres
+	/// # Arguments
+	/// * `value` - The Miles input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 1609344000.0;
+	}
+	/// Converts the supplied Miles value to Nanometres
+	/// # Arguments
+	/// * `value` - The Miles input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1609344000000.0;
 	}
 }
 /// Millimetres conversion functions
@@ -362,6 +497,81 @@ pub mod millimetres {
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 1852000.0;
 	}
+	/// Converts the supplied Millimetres value to Micrometres
+	/// # Arguments
+	/// * `value` - The Millimetres input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Millimetres value to Nanometres
+	/// # Arguments
+	/// * `value` - The Millimetres input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+}
+/// Nanometres conversion functions
+pub mod nanometres {
+	/// Converts the supplied Nanometres value to Millimetres
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_millimetres(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Nanometres value to Centimetres
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_centimetres(value: f64) -> f64 {
+		return value / 1.0e+7;
+	}
+	/// Converts the supplied Nanometres value to Metres
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_metres(value: f64) -> f64 {
+		return value / 1.0e+9;
+	}
+	/// Converts the supplied Nanometres value to Kilometres
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_kilometres(value: f64) -> f64 {
+		return value / 1.0e+12;
+	}
+	/// Converts the supplied Nanometres value to Inches
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_inches(value: f64) -> f64 {
+		return value / 2.54e+7;
+	}
+	/// Converts the supplied Nanometres value to Feet
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_feet(value: f64) -> f64 {
+		return value / 3.048e+8;
+	}
+	/// Converts the supplied Nanometres value to Yards
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_yards(value: f64) -> f64 {
+		return value / 9.144e+8;
+	}
+	/// Converts the supplied Nanometres value to Miles
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_miles(value: f64) -> f64 {
+		return value / 1609344000000.0;
+	}
+	/// Converts the supplied Nanometres value to Nautical Miles
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_nautical_miles(value: f64) -> f64 {
+		return value / 1.852e+12;
+	}
+	/// Converts the supplied Nanometres value to Micrometres
+	/// # Arguments
+	/// * `value` - The Nanometres input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value / 1000.0;
+	}
 }
 /// Nautical Miles conversion functions
 pub mod nautical_miles {
@@ -413,6 +623,18 @@ pub mod nautical_miles {
 	pub fn to_miles(value: f64) -> f64 {
 		return value * 1.15078;
 	}
+	/// Converts the supplied Nautical Miles value to Micrometres
+	/// # Arguments
+	/// * `value` - The Nautical Miles input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 1.852e+9;
+	}
+	/// Converts the supplied Nautical Miles value to Nanometres
+	/// # Arguments
+	/// * `value` - The Nautical Miles input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 1.852e+12;
+	}
 }
 /// Yards conversion functions
 pub mod yards {
@@ -463,5 +685,17 @@ pub mod yards {
 	/// * `value` - The Yards input value
 	pub fn to_nautical_miles(value: f64) -> f64 {
 		return value / 2025.37;
+	}
+	/// Converts the supplied Yards value to Micrometres
+	/// # Arguments
+	/// * `value` - The Yards input value
+	pub fn to_micrometres(value: f64) -> f64 {
+		return value * 914400.0;
+	}
+	/// Converts the supplied Yards value to Nanometres
+	/// # Arguments
+	/// * `value` - The Yards input value
+	pub fn to_nanometres(value: f64) -> f64 {
+		return value * 9.144e+8;
 	}
 }

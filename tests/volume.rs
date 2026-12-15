@@ -328,22 +328,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_feet_to_u_s_cups_1() {
-		let result: f64 = volume::cubic_feet::to_u_s_cups(77.0);
-		assert_approx_eq!(9084.99, result, 0.01);
+		let result: f64 = volume::cubic_feet::to_u_s_cups(12.0);
+		assert_approx_eq!(1436.25974026, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_feet_to_u_s_cups_2() {
-		let result: f64 = volume::cubic_feet::to_u_s_cups(8.0);
-		assert_approx_eq!(943.895, result, 0.01);
+		let result: f64 = volume::cubic_feet::to_u_s_cups(1.1);
+		assert_approx_eq!(131.6571428571, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_feet_to_u_s_cups_3() {
-		let result: f64 = volume::cubic_feet::to_u_s_cups(4.79714);
-		assert_approx_eq!(566.0, result, 0.01);
+		let result: f64 = volume::cubic_feet::to_u_s_cups(64.0);
+		assert_approx_eq!(7660.051948052, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -727,22 +727,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_inches_to_u_s_cups_1() {
-		let result: f64 = volume::cubic_inches::to_u_s_cups(7.0);
-		assert_approx_eq!(0.477956, result, 0.01);
+		let result: f64 = volume::cubic_inches::to_u_s_cups(25.0);
+		assert_approx_eq!(1.731601731602, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_inches_to_u_s_cups_2() {
-		let result: f64 = volume::cubic_inches::to_u_s_cups(77.0);
-		assert_approx_eq!(5.25752, result, 0.01);
+		let result: f64 = volume::cubic_inches::to_u_s_cups(110.0);
+		assert_approx_eq!(7.619047619048, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_inches_to_u_s_cups_3() {
-		let result: f64 = volume::cubic_inches::to_u_s_cups(123.0);
-		assert_approx_eq!(8.39837, result, 0.01);
+		let result: f64 = volume::cubic_inches::to_u_s_cups(333.0);
+		assert_approx_eq!(23.06493506494, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1126,22 +1126,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_metres_to_u_s_cups_1() {
-		let result: f64 = volume::cubic_metres::to_u_s_cups(7.0);
-		assert_approx_eq!(29166.7, result, 0.01);
+		let result: f64 = volume::cubic_metres::to_u_s_cups(5.08);
+		assert_approx_eq!(21471.90441567, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_metres_to_u_s_cups_2() {
-		let result: f64 = volume::cubic_metres::to_u_s_cups(11.0);
-		assert_approx_eq!(45833.37, result, 0.01);
+		let result: f64 = volume::cubic_metres::to_u_s_cups(98.76);
+		assert_approx_eq!(417434.1102543, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncubic_metres_to_u_s_cups_3() {
-		let result: f64 = volume::cubic_metres::to_u_s_cups(66.0);
-		assert_approx_eq!(275000.22, result, 0.01);
+		let result: f64 = volume::cubic_metres::to_u_s_cups(71.3);
+		assert_approx_eq!(301367.4773302, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -3520,22 +3520,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownoil_barrels_to_u_s_cups_1() {
-		let result: f64 = volume::oil_barrels::to_u_s_cups(55.0);
-		assert_approx_eq!(36434.5849, result, 0.01);
+		let result: f64 = volume::oil_barrels::to_u_s_cups(6.7);
+		assert_approx_eq!(4502.4, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownoil_barrels_to_u_s_cups_2() {
-		let result: f64 = volume::oil_barrels::to_u_s_cups(0.686847);
-		assert_approx_eq!(455.0, result, 0.01);
+		let result: f64 = volume::oil_barrels::to_u_s_cups(64.0);
+		assert_approx_eq!(43008.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownoil_barrels_to_u_s_cups_3() {
-		let result: f64 = volume::oil_barrels::to_u_s_cups(9.2);
-		assert_approx_eq!(6094.51, result, 0.01);
+		let result: f64 = volume::oil_barrels::to_u_s_cups(333.0);
+		assert_approx_eq!(223776.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -5515,85 +5515,85 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_metres_1() {
-		let result: f64 = volume::u_s_cups::to_cubic_metres(4555.0);
-		assert_approx_eq!(1.0932, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_metres(9876.0);
+		assert_approx_eq!(2.336545423674, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_metres_2() {
-		let result: f64 = volume::u_s_cups::to_cubic_metres(100900.0);
-		assert_approx_eq!(24.216, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_metres(33300.0);
+		assert_approx_eq!(7.87838827545, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_metres_3() {
-		let result: f64 = volume::u_s_cups::to_cubic_metres(7800.0);
-		assert_approx_eq!(1.872, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_metres(25000.0);
+		assert_approx_eq!(5.9147059125, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_feet_1() {
-		let result: f64 = volume::u_s_cups::to_cubic_feet(88.0);
-		assert_approx_eq!(0.745846, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_feet(670.0);
+		assert_approx_eq!(5.597873263889, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_feet_2() {
-		let result: f64 = volume::u_s_cups::to_cubic_feet(471.947);
-		assert_approx_eq!(4.0, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_feet(700.0);
+		assert_approx_eq!(5.848524305556, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_feet_3() {
-		let result: f64 = volume::u_s_cups::to_cubic_feet(123.0);
-		assert_approx_eq!(1.04249, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_feet(333.0);
+		assert_approx_eq!(2.7822265625, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_inches_1() {
-		let result: f64 = volume::u_s_cups::to_cubic_inches(6.0);
-		assert_approx_eq!(87.8742, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_inches(1.1);
+		assert_approx_eq!(15.88125, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_inches_2() {
-		let result: f64 = volume::u_s_cups::to_cubic_inches(2.3);
-		assert_approx_eq!(33.6851, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_inches(333.0);
+		assert_approx_eq!(4807.6875, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_cubic_inches_3() {
-		let result: f64 = volume::u_s_cups::to_cubic_inches(0.9);
-		assert_approx_eq!(13.1811, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_cubic_inches(64.0);
+		assert_approx_eq!(924.0, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_oil_barrels_1() {
-		let result: f64 = volume::u_s_cups::to_oil_barrels(43721.5);
-		assert_approx_eq!(66.0, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_oil_barrels(3660.0);
+		assert_approx_eq!(5.446428571429, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_oil_barrels_2() {
-		let result: f64 = volume::u_s_cups::to_oil_barrels(1111.0);
-		assert_approx_eq!(1.677115, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_oil_barrels(1999.0);
+		assert_approx_eq!(2.974702380952, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_cups_to_oil_barrels_3() {
-		let result: f64 = volume::u_s_cups::to_oil_barrels(3312.24);
-		assert_approx_eq!(5.0, result, 0.01);
+		let result: f64 = volume::u_s_cups::to_oil_barrels(3330.0);
+		assert_approx_eq!(4.955357142857, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests

@@ -12,6 +12,216 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownbtu_per_hour_to_mechanical_horse_power_1() {
+		let result: f64 = power::btu_per_hour::to_mechanical_horse_power(19990.0);
+		assert_approx_eq!(7.856365430655, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_mechanical_horse_power_2() {
+		let result: f64 = power::btu_per_hour::to_mechanical_horse_power(12000.0);
+		assert_approx_eq!(4.716177347066, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_mechanical_horse_power_3() {
+		let result: f64 = power::btu_per_hour::to_mechanical_horse_power(4219.5);
+		assert_approx_eq!(1.658325859662, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_metric_horse_power_1() {
+		let result: f64 = power::btu_per_hour::to_metric_horse_power(6400.0);
+		assert_approx_eq!(2.55018087944, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_metric_horse_power_2() {
+		let result: f64 = power::btu_per_hour::to_metric_horse_power(4219.5);
+		assert_approx_eq!(1.6813262845, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_metric_horse_power_3() {
+		let result: f64 = power::btu_per_hour::to_metric_horse_power(8125.0);
+		assert_approx_eq!(3.237534319602, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_watts_1() {
+		let result: f64 = power::btu_per_hour::to_watts(7.0);
+		assert_approx_eq!(2.051497491206, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_watts_2() {
+		let result: f64 = power::btu_per_hour::to_watts(123.4);
+		assert_approx_eq!(36.16497005925, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_watts_3() {
+		let result: f64 = power::btu_per_hour::to_watts(90.9);
+		assert_approx_eq!(26.64016027866, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_kilowatts_1() {
+		let result: f64 = power::btu_per_hour::to_kilowatts(4219.5);
+		assert_approx_eq!(1.236613380592, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_kilowatts_2() {
+		let result: f64 = power::btu_per_hour::to_kilowatts(7130.0);
+		assert_approx_eq!(2.089596730328, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_kilowatts_3() {
+		let result: f64 = power::btu_per_hour::to_kilowatts(6700.0);
+		assert_approx_eq!(1.963576170154, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_megawatts_1() {
+		let result: f64 = power::btu_per_hour::to_megawatts(3.66e+6);
+		assert_approx_eq!(1.07264011683, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_megawatts_2() {
+		let result: f64 = power::btu_per_hour::to_megawatts(9.876e+6);
+		assert_approx_eq!(2.894369889021, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownbtu_per_hour_to_megawatts_3() {
+		let result: f64 = power::btu_per_hour::to_megawatts(7.13e+6);
+		assert_approx_eq!(2.089596730328, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_mechanical_horse_power_1() {
+		let result: f64 = power::kilowatts::to_mechanical_horse_power(2.5);
+		assert_approx_eq!(3.352555223988, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_mechanical_horse_power_2() {
+		let result: f64 = power::kilowatts::to_mechanical_horse_power(7.0);
+		assert_approx_eq!(9.387154627165, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_mechanical_horse_power_3() {
+		let result: f64 = power::kilowatts::to_mechanical_horse_power(90.9);
+		assert_approx_eq!(121.8989079442, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_metric_horse_power_1() {
+		let result: f64 = power::kilowatts::to_metric_horse_power(90.9);
+		assert_approx_eq!(123.5896050129, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_metric_horse_power_2() {
+		let result: f64 = power::kilowatts::to_metric_horse_power(12.0);
+		assert_approx_eq!(16.31545940765, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_metric_horse_power_3() {
+		let result: f64 = power::kilowatts::to_metric_horse_power(71.3);
+		assert_approx_eq!(96.94102131377, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_watts_1() {
+		let result: f64 = power::kilowatts::to_watts(19.99);
+		assert_approx_eq!(19990.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_watts_2() {
+		let result: f64 = power::kilowatts::to_watts(3.3);
+		assert_approx_eq!(3300.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_watts_3() {
+		let result: f64 = power::kilowatts::to_watts(2.5);
+		assert_approx_eq!(2500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_megawatts_1() {
+		let result: f64 = power::kilowatts::to_megawatts(3300.0);
+		assert_approx_eq!(3.3, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_megawatts_2() {
+		let result: f64 = power::kilowatts::to_megawatts(1500.0);
+		assert_approx_eq!(1.5, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_megawatts_3() {
+		let result: f64 = power::kilowatts::to_megawatts(5080.0);
+		assert_approx_eq!(5.08, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_btu_per_hour_1() {
+		let result: f64 = power::kilowatts::to_btu_per_hour(64.0);
+		assert_approx_eq!(218377.0645202, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_btu_per_hour_2() {
+		let result: f64 = power::kilowatts::to_btu_per_hour(36.6);
+		assert_approx_eq!(124884.3837725, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownkilowatts_to_btu_per_hour_3() {
+		let result: f64 = power::kilowatts::to_btu_per_hour(2.5);
+		assert_approx_eq!(8530.35408282, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmechanical_horse_power_to_metric_horse_power_1() {
 		let result: f64 = power::mechanical_horse_power::to_metric_horse_power(65.0971);
 		assert_approx_eq!(65.9999749, result, 0.01);
@@ -33,6 +243,195 @@ mod tests {
 
 	/// Need to convert to parameterized tests
 	#[test]
+	fn it_convert_knownmechanical_horse_power_to_watts_1() {
+		let result: f64 = power::mechanical_horse_power::to_watts(2.5);
+		assert_approx_eq!(1864.249678956, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_watts_2() {
+		let result: f64 = power::mechanical_horse_power::to_watts(150.0);
+		assert_approx_eq!(111854.9807373, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_watts_3() {
+		let result: f64 = power::mechanical_horse_power::to_watts(12.0);
+		assert_approx_eq!(8948.398458987, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_kilowatts_1() {
+		let result: f64 = power::mechanical_horse_power::to_kilowatts(6.7);
+		assert_approx_eq!(4.996189139601, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_kilowatts_2() {
+		let result: f64 = power::mechanical_horse_power::to_kilowatts(333.0);
+		assert_approx_eq!(248.3180572369, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_kilowatts_3() {
+		let result: f64 = power::mechanical_horse_power::to_kilowatts(55.55);
+		assert_approx_eq!(41.4236278664, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_megawatts_1() {
+		let result: f64 = power::mechanical_horse_power::to_megawatts(4500.0);
+		assert_approx_eq!(3.35564942212, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_megawatts_2() {
+		let result: f64 = power::mechanical_horse_power::to_megawatts(6400.0);
+		assert_approx_eq!(4.772479178127, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_megawatts_3() {
+		let result: f64 = power::mechanical_horse_power::to_megawatts(1500.0);
+		assert_approx_eq!(1.118549807373, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_btu_per_hour_1() {
+		let result: f64 = power::mechanical_horse_power::to_btu_per_hour(81.25);
+		assert_approx_eq!(206735.2281836, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_btu_per_hour_2() {
+		let result: f64 = power::mechanical_horse_power::to_btu_per_hour(150.0);
+		assert_approx_eq!(381665.0366466, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmechanical_horse_power_to_btu_per_hour_3() {
+		let result: f64 = power::mechanical_horse_power::to_btu_per_hour(333.0);
+		assert_approx_eq!(847296.3813555, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_mechanical_horse_power_1() {
+		let result: f64 = power::megawatts::to_mechanical_horse_power(7.89);
+		assert_approx_eq!(10580.6642869, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_mechanical_horse_power_2() {
+		let result: f64 = power::megawatts::to_mechanical_horse_power(8.1);
+		assert_approx_eq!(10862.27892572, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_mechanical_horse_power_3() {
+		let result: f64 = power::megawatts::to_mechanical_horse_power(90.9);
+		assert_approx_eq!(121898.9079442, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_metric_horse_power_1() {
+		let result: f64 = power::megawatts::to_metric_horse_power(12.0);
+		assert_approx_eq!(16315.45940765, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_metric_horse_power_2() {
+		let result: f64 = power::megawatts::to_metric_horse_power(333.0);
+		assert_approx_eq!(452753.9985622, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_metric_horse_power_3() {
+		let result: f64 = power::megawatts::to_metric_horse_power(123.4);
+		assert_approx_eq!(167777.3075753, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_watts_1() {
+		let result: f64 = power::megawatts::to_watts(0.45);
+		assert_approx_eq!(450000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_watts_2() {
+		let result: f64 = power::megawatts::to_watts(0.17);
+		assert_approx_eq!(170000.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_watts_3() {
+		let result: f64 = power::megawatts::to_watts(0.8125);
+		assert_approx_eq!(812500.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_kilowatts_1() {
+		let result: f64 = power::megawatts::to_kilowatts(71.3);
+		assert_approx_eq!(71300.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_kilowatts_2() {
+		let result: f64 = power::megawatts::to_kilowatts(90.9);
+		assert_approx_eq!(90900.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_kilowatts_3() {
+		let result: f64 = power::megawatts::to_kilowatts(7.89);
+		assert_approx_eq!(7890.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_btu_per_hour_1() {
+		let result: f64 = power::megawatts::to_btu_per_hour(0.05555);
+		assert_approx_eq!(189544.4677203, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_btu_per_hour_2() {
+		let result: f64 = power::megawatts::to_btu_per_hour(0.1999);
+		assert_approx_eq!(682087.1124623, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmegawatts_to_btu_per_hour_3() {
+		let result: f64 = power::megawatts::to_btu_per_hour(0.081);
+		assert_approx_eq!(276383.4722834, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
 	fn it_convert_knownmetric_horse_power_to_mechanical_horse_power_1() {
 		let result: f64 = power::metric_horse_power::to_mechanical_horse_power(126.734);
 		assert_approx_eq!(125.0, result, 0.01);
@@ -50,6 +449,195 @@ mod tests {
 	fn it_convert_knownmetric_horse_power_to_mechanical_horse_power_3() {
 		let result: f64 = power::metric_horse_power::to_mechanical_horse_power(425.825);
 		assert_approx_eq!(419.9997, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_watts_1() {
+		let result: f64 = power::metric_horse_power::to_watts(2.5);
+		assert_approx_eq!(1838.746875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_watts_2() {
+		let result: f64 = power::metric_horse_power::to_watts(5.08);
+		assert_approx_eq!(3736.33365, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_watts_3() {
+		let result: f64 = power::metric_horse_power::to_watts(42.195);
+		assert_approx_eq!(31034.36975625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_kilowatts_1() {
+		let result: f64 = power::metric_horse_power::to_kilowatts(17.0);
+		assert_approx_eq!(12.50347875, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_kilowatts_2() {
+		let result: f64 = power::metric_horse_power::to_kilowatts(4.5);
+		assert_approx_eq!(3.309744375, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_kilowatts_3() {
+		let result: f64 = power::metric_horse_power::to_kilowatts(55.55);
+		assert_approx_eq!(40.8569555625, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_megawatts_1() {
+		let result: f64 = power::metric_horse_power::to_megawatts(5080.0);
+		assert_approx_eq!(3.73633365, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_megawatts_2() {
+		let result: f64 = power::metric_horse_power::to_megawatts(1999.0);
+		assert_approx_eq!(1.47026200125, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_megawatts_3() {
+		let result: f64 = power::metric_horse_power::to_megawatts(6400.0);
+		assert_approx_eq!(4.707192, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_btu_per_hour_1() {
+		let result: f64 = power::metric_horse_power::to_btu_per_hour(123.4);
+		assert_approx_eq!(309687.836799, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_btu_per_hour_2() {
+		let result: f64 = power::metric_horse_power::to_btu_per_hour(3.3);
+		assert_approx_eq!(8281.765489762, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownmetric_horse_power_to_btu_per_hour_3() {
+		let result: f64 = power::metric_horse_power::to_btu_per_hour(64.0);
+		assert_approx_eq!(160616.0579833, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_mechanical_horse_power_1() {
+		let result: f64 = power::watts::to_mechanical_horse_power(812.5);
+		assert_approx_eq!(1.089580447796, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_mechanical_horse_power_2() {
+		let result: f64 = power::watts::to_mechanical_horse_power(6400.0);
+		assert_approx_eq!(8.582541373408, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_mechanical_horse_power_3() {
+		let result: f64 = power::watts::to_mechanical_horse_power(987.6);
+		assert_approx_eq!(1.324393415684, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_metric_horse_power_1() {
+		let result: f64 = power::watts::to_metric_horse_power(1200.0);
+		assert_approx_eq!(1.631545940765, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_metric_horse_power_2() {
+		let result: f64 = power::watts::to_metric_horse_power(5080.0);
+		assert_approx_eq!(6.906877815904, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_metric_horse_power_3() {
+		let result: f64 = power::watts::to_metric_horse_power(3660.0);
+		assert_approx_eq!(4.976215119332, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_kilowatts_1() {
+		let result: f64 = power::watts::to_kilowatts(7000.0);
+		assert_approx_eq!(7.0, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_kilowatts_2() {
+		let result: f64 = power::watts::to_kilowatts(3660.0);
+		assert_approx_eq!(3.66, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_kilowatts_3() {
+		let result: f64 = power::watts::to_kilowatts(1100.0);
+		assert_approx_eq!(1.1, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_megawatts_1() {
+		let result: f64 = power::watts::to_megawatts(1.2e+6);
+		assert_approx_eq!(1.2, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_megawatts_2() {
+		let result: f64 = power::watts::to_megawatts(6.4e+6);
+		assert_approx_eq!(6.4, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_megawatts_3() {
+		let result: f64 = power::watts::to_megawatts(9.09e+6);
+		assert_approx_eq!(9.09, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_btu_per_hour_1() {
+		let result: f64 = power::watts::to_btu_per_hour(150.0);
+		assert_approx_eq!(511.8212449692, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_btu_per_hour_2() {
+		let result: f64 = power::watts::to_btu_per_hour(3.3);
+		assert_approx_eq!(11.26006738932, result, 0.01);
+	}
+
+	/// Need to convert to parameterized tests
+	#[test]
+	fn it_convert_knownwatts_to_btu_per_hour_3() {
+		let result: f64 = power::watts::to_btu_per_hour(6.7);
+		assert_approx_eq!(22.86134894196, result, 0.01);
 	}
 
 }

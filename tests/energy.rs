@@ -293,7 +293,7 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncalories_to_u_s_therms_2() {
-		let result: f64 = energy::calories::to_u_s_therms(12e6);
+		let result: f64 = energy::calories::to_u_s_therms(12.0e6);
 		assert_approx_eq!(0.475993657, result, 0.01);
 	}
 
@@ -370,22 +370,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncalories_to_electronvolts_1() {
-		let result: f64 = energy::calories::to_electronvolts(0.0000091);
-		assert_approx_eq!(237800626261534.66, result, 0.01);
+		let result: f64 = energy::calories::to_electronvolts(7.89e-15);
+		assert_approx_eq!(206043.1996039, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncalories_to_electronvolts_2() {
-		let result: f64 = energy::calories::to_electronvolts(0.0008);
-		assert_approx_eq!(20905549561453600.0, result, 0.01);
+		let result: f64 = energy::calories::to_electronvolts(4.5e-15);
+		assert_approx_eq!(117515.1328539, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knowncalories_to_electronvolts_3() {
-		let result: f64 = energy::calories::to_electronvolts(0.00123);
-		assert_approx_eq!(32142282450734908.0, result, 0.01);
+		let result: f64 = energy::calories::to_electronvolts(1.999e-14);
+		assert_approx_eq!(522028.3346112, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -412,22 +412,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_kilocalories_1() {
-		let result: f64 = energy::electronvolts::to_kilocalories(100200300400.0);
-		assert_approx_eq!(1.6053857310684e-11, result, 0.01);
+		let result: f64 = energy::electronvolts::to_kilocalories(1.5e+23);
+		assert_approx_eq!(5.743941087476, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_kilocalories_2() {
-		let result: f64 = energy::electronvolts::to_kilocalories(123456789.0);
-		assert_approx_eq!(1.9779957413e-14, result, 0.01);
+		let result: f64 = energy::electronvolts::to_kilocalories(1.7e+23);
+		assert_approx_eq!(6.50979989914, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_kilocalories_3() {
-		let result: f64 = energy::electronvolts::to_kilocalories(900800700600.0);
-		assert_approx_eq!(1.4432417722369e-10, result, 0.01);
+		let result: f64 = energy::electronvolts::to_kilocalories(9.09e+22);
+		assert_approx_eq!(3.480828299011, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -496,22 +496,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_u_s_therms_1() {
-		let result: f64 = energy::electronvolts::to_u_s_therms(666333111999.0);
-		assert_approx_eq!(1.0118737258101e-10, result, 0.01);
+		let result: f64 = energy::electronvolts::to_u_s_therms(2.5e+27);
+		assert_approx_eq!(3.79733257079, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_u_s_therms_2() {
-		let result: f64 = energy::electronvolts::to_u_s_therms(999888777666555.0);
-		assert_approx_eq!(1.5184014791308327e-7, result, 0.01);
+		let result: f64 = energy::electronvolts::to_u_s_therms(1.7e+27);
+		assert_approx_eq!(2.582186148137, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownelectronvolts_to_u_s_therms_3() {
-		let result: f64 = energy::electronvolts::to_u_s_therms(12345678901234.0);
-		assert_approx_eq!(1.874778227659974e-9, result, 0.01);
+		let result: f64 = energy::electronvolts::to_u_s_therms(6.4e+27);
+		assert_approx_eq!(9.721171381223, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1126,22 +1126,22 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkilocalories_to_electronvolts_1() {
-		let result: f64 = energy::kilocalories::to_electronvolts(0.0000000666);
-		assert_approx_eq!(1740388069688132.2, result, 0.01);
+		let result: f64 = energy::kilocalories::to_electronvolts(8.1e-18);
+		assert_approx_eq!(211527.2391371, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkilocalories_to_electronvolts_2() {
-		let result: f64 = energy::kilocalories::to_electronvolts(0.000002);
-		assert_approx_eq!(52263905996640608.0, result, 0.01);
+		let result: f64 = energy::kilocalories::to_electronvolts(3.33e-17);
+		assert_approx_eq!(869611.9831192, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownkilocalories_to_electronvolts_3() {
-		let result: f64 = energy::kilocalories::to_electronvolts(0.000000999);
-		assert_approx_eq!(26105821045321988.0, result, 0.01);
+		let result: f64 = energy::kilocalories::to_electronvolts(6.7e-18);
+		assert_approx_eq!(174966.9755825, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1532,15 +1532,15 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_kilojoules_2() {
-		let result: f64 = energy::u_s_therms::to_kilojoules(3.0);
-		assert_approx_eq!(316440.12, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_kilojoules(4.2195);
+		assert_approx_eq!(445074.5478, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_kilojoules_3() {
-		let result: f64 = energy::u_s_therms::to_kilojoules(1.9);
-		assert_approx_eq!(200412.075, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_kilojoules(1.1);
+		assert_approx_eq!(116028.44, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
@@ -1672,43 +1672,43 @@ mod tests {
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_foot_pounds_1() {
-		let result: f64 = energy::u_s_therms::to_foot_pounds(0.009);
-		assert_approx_eq!(700352.43389267, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_foot_pounds(0.0081);
+		assert_approx_eq!(630166.6392981, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_foot_pounds_2() {
-		let result: f64 = energy::u_s_therms::to_foot_pounds(0.02);
-		assert_approx_eq!(1556338.74198, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_foot_pounds(0.0025);
+		assert_approx_eq!(194495.8763266, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_foot_pounds_3() {
-		let result: f64 = energy::u_s_therms::to_foot_pounds(0.0003);
-		assert_approx_eq!(23345.081129, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_foot_pounds(0.0015);
+		assert_approx_eq!(116697.5257959, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_electronvolts_1() {
-		let result: f64 = energy::u_s_therms::to_electronvolts(0.0000009);
-		assert_approx_eq!(592520940098199000000.0, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_electronvolts(1.999e-22);
+		assert_approx_eq!(131605.5390682, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_electronvolts_2() {
-		let result: f64 = energy::u_s_therms::to_electronvolts(0.000000001339);
-		assert_approx_eq!(8.815394875460983E+17, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_electronvolts(9.09e-22);
+		assert_approx_eq!(598446.398264, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests
 	#[test]
 	fn it_convert_knownu_s_therms_to_electronvolts_3() {
-		let result: f64 = energy::u_s_therms::to_electronvolts(0.0000000000666);
-		assert_approx_eq!(43846549567266728.0, result, 0.01);
+		let result: f64 = energy::u_s_therms::to_electronvolts(1.1e-21);
+		assert_approx_eq!(724192.5611555, result, 0.01);
 	}
 
 	/// Need to convert to parameterized tests

@@ -192,7 +192,7 @@ pub mod square_kilometres {
 	/// # Arguments
 	/// * `value` - The Square Kilometres input value
 	pub fn to_square_metres(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Square Kilometres value to Square Miles
 	/// # Arguments
@@ -237,7 +237,7 @@ pub mod square_metres {
 	/// # Arguments
 	/// * `value` - The Square Metres input value
 	pub fn to_square_kilometres(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 	/// Converts the supplied Square Metres value to Square Miles
 	/// # Arguments

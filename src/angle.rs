@@ -38,6 +38,12 @@ pub mod degrees {
 	pub fn to_seconds_of_arc(value: f64) -> f64 {
 		return value * 3600.0;
 	}
+	/// Converts the supplied Degrees value to Turns
+	/// # Arguments
+	/// * `value` - The Degrees input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / 360.0;
+	}
 }
 /// Gradians conversion functions
 pub mod gradians {
@@ -70,6 +76,12 @@ pub mod gradians {
 	/// * `value` - The Gradians input value
 	pub fn to_seconds_of_arc(value: f64) -> f64 {
 		return value * 3240.0;
+	}
+	/// Converts the supplied Gradians value to Turns
+	/// # Arguments
+	/// * `value` - The Gradians input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / 400.0;
 	}
 }
 /// Milliradians conversion functions
@@ -104,6 +116,12 @@ pub mod milliradians {
 	pub fn to_seconds_of_arc(value: f64) -> f64 {
 		return value * (3600.0 * 180.0)/(1000.0 * std::f64::consts::PI);
 	}
+	/// Converts the supplied Milliradians value to Turns
+	/// # Arguments
+	/// * `value` - The Milliradians input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / (2000.0 * std::f64::consts::PI);
+	}
 }
 /// Minute Of Arc conversion functions
 pub mod minute_of_arc {
@@ -136,6 +154,12 @@ pub mod minute_of_arc {
 	/// * `value` - The Minute Of Arc input value
 	pub fn to_seconds_of_arc(value: f64) -> f64 {
 		return value * 60.0;
+	}
+	/// Converts the supplied Minute Of Arc value to Turns
+	/// # Arguments
+	/// * `value` - The Minute Of Arc input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / 21600.0;
 	}
 }
 /// Radians conversion functions
@@ -170,6 +194,12 @@ pub mod radians {
 	pub fn to_seconds_of_arc(value: f64) -> f64 {
 		return value * (3600.0 * 180.0)/std::f64::consts::PI;
 	}
+	/// Converts the supplied Radians value to Turns
+	/// # Arguments
+	/// * `value` - The Radians input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / (2.0 * std::f64::consts::PI);
+	}
 }
 /// Seconds Of Arc conversion functions
 pub mod seconds_of_arc {
@@ -202,5 +232,50 @@ pub mod seconds_of_arc {
 	/// * `value` - The Seconds Of Arc input value
 	pub fn to_minute_of_arc(value: f64) -> f64 {
 		return value / 60.0;
+	}
+	/// Converts the supplied Seconds Of Arc value to Turns
+	/// # Arguments
+	/// * `value` - The Seconds Of Arc input value
+	pub fn to_turns(value: f64) -> f64 {
+		return value / 1.296e+6;
+	}
+}
+/// Turns conversion functions
+pub mod turns {
+	/// Converts the supplied Turns value to Degrees
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_degrees(value: f64) -> f64 {
+		return value * 360.0;
+	}
+	/// Converts the supplied Turns value to Radians
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_radians(value: f64) -> f64 {
+		return value * 2.0 * std::f64::consts::PI;
+	}
+	/// Converts the supplied Turns value to Gradians
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_gradians(value: f64) -> f64 {
+		return value * 400.0;
+	}
+	/// Converts the supplied Turns value to Milliradians
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_milliradians(value: f64) -> f64 {
+		return value * 2000.0 * std::f64::consts::PI;
+	}
+	/// Converts the supplied Turns value to Minute Of Arc
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_minute_of_arc(value: f64) -> f64 {
+		return value * 21600.0;
+	}
+	/// Converts the supplied Turns value to Seconds Of Arc
+	/// # Arguments
+	/// * `value` - The Turns input value
+	pub fn to_seconds_of_arc(value: f64) -> f64 {
+		return value * 1.296e+6;
 	}
 }

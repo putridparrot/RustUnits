@@ -6,6 +6,72 @@
 
 //! # Power based converters
 
+/// Btu Per Hour conversion functions
+pub mod btu_per_hour {
+	/// Converts the supplied Btu Per Hour value to Mechanical Horse Power
+	/// # Arguments
+	/// * `value` - The Btu Per Hour input value
+	pub fn to_mechanical_horse_power(value: f64) -> f64 {
+		return value / 2544.4335776440241;
+	}
+	/// Converts the supplied Btu Per Hour value to Metric Horse Power
+	/// # Arguments
+	/// * `value` - The Btu Per Hour input value
+	pub fn to_metric_horse_power(value: f64) -> f64 {
+		return value / 2509.6259059885599;
+	}
+	/// Converts the supplied Btu Per Hour value to Watts
+	/// # Arguments
+	/// * `value` - The Btu Per Hour input value
+	pub fn to_watts(value: f64) -> f64 {
+		return value / 3.4121416331279419;
+	}
+	/// Converts the supplied Btu Per Hour value to Kilowatts
+	/// # Arguments
+	/// * `value` - The Btu Per Hour input value
+	pub fn to_kilowatts(value: f64) -> f64 {
+		return value / 3412.1416331279419;
+	}
+	/// Converts the supplied Btu Per Hour value to Megawatts
+	/// # Arguments
+	/// * `value` - The Btu Per Hour input value
+	pub fn to_megawatts(value: f64) -> f64 {
+		return value / 3412141.6331279419;
+	}
+}
+/// Kilowatts conversion functions
+pub mod kilowatts {
+	/// Converts the supplied Kilowatts value to Mechanical Horse Power
+	/// # Arguments
+	/// * `value` - The Kilowatts input value
+	pub fn to_mechanical_horse_power(value: f64) -> f64 {
+		return value / 0.74569987158227022;
+	}
+	/// Converts the supplied Kilowatts value to Metric Horse Power
+	/// # Arguments
+	/// * `value` - The Kilowatts input value
+	pub fn to_metric_horse_power(value: f64) -> f64 {
+		return value / 0.73549875;
+	}
+	/// Converts the supplied Kilowatts value to Watts
+	/// # Arguments
+	/// * `value` - The Kilowatts input value
+	pub fn to_watts(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Kilowatts value to Megawatts
+	/// # Arguments
+	/// * `value` - The Kilowatts input value
+	pub fn to_megawatts(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Kilowatts value to Btu Per Hour
+	/// # Arguments
+	/// * `value` - The Kilowatts input value
+	pub fn to_btu_per_hour(value: f64) -> f64 {
+		return value * 3412.1416331279419;
+	}
+}
 /// Mechanical Horse Power conversion functions
 pub mod mechanical_horse_power {
 	/// Converts the supplied Mechanical Horse Power value to Metric Horse Power
@@ -13,6 +79,63 @@ pub mod mechanical_horse_power {
 	/// * `value` - The Mechanical Horse Power input value
 	pub fn to_metric_horse_power(value: f64) -> f64 {
 		return value * 1.013869665424;
+	}
+	/// Converts the supplied Mechanical Horse Power value to Watts
+	/// # Arguments
+	/// * `value` - The Mechanical Horse Power input value
+	pub fn to_watts(value: f64) -> f64 {
+		return value * 745.69987158227022;
+	}
+	/// Converts the supplied Mechanical Horse Power value to Kilowatts
+	/// # Arguments
+	/// * `value` - The Mechanical Horse Power input value
+	pub fn to_kilowatts(value: f64) -> f64 {
+		return value * 0.74569987158227022;
+	}
+	/// Converts the supplied Mechanical Horse Power value to Megawatts
+	/// # Arguments
+	/// * `value` - The Mechanical Horse Power input value
+	pub fn to_megawatts(value: f64) -> f64 {
+		return value * 0.00074569987158227022;
+	}
+	/// Converts the supplied Mechanical Horse Power value to Btu Per Hour
+	/// # Arguments
+	/// * `value` - The Mechanical Horse Power input value
+	pub fn to_btu_per_hour(value: f64) -> f64 {
+		return value * 2544.4335776440241;
+	}
+}
+/// Megawatts conversion functions
+pub mod megawatts {
+	/// Converts the supplied Megawatts value to Mechanical Horse Power
+	/// # Arguments
+	/// * `value` - The Megawatts input value
+	pub fn to_mechanical_horse_power(value: f64) -> f64 {
+		return value / 0.00074569987158227022;
+	}
+	/// Converts the supplied Megawatts value to Metric Horse Power
+	/// # Arguments
+	/// * `value` - The Megawatts input value
+	pub fn to_metric_horse_power(value: f64) -> f64 {
+		return value / 0.00073549875;
+	}
+	/// Converts the supplied Megawatts value to Watts
+	/// # Arguments
+	/// * `value` - The Megawatts input value
+	pub fn to_watts(value: f64) -> f64 {
+		return value * 1.0e+6;
+	}
+	/// Converts the supplied Megawatts value to Kilowatts
+	/// # Arguments
+	/// * `value` - The Megawatts input value
+	pub fn to_kilowatts(value: f64) -> f64 {
+		return value * 1000.0;
+	}
+	/// Converts the supplied Megawatts value to Btu Per Hour
+	/// # Arguments
+	/// * `value` - The Megawatts input value
+	pub fn to_btu_per_hour(value: f64) -> f64 {
+		return value * 3412141.6331279419;
 	}
 }
 /// Metric Horse Power conversion functions
@@ -22,5 +145,62 @@ pub mod metric_horse_power {
 	/// * `value` - The Metric Horse Power input value
 	pub fn to_mechanical_horse_power(value: f64) -> f64 {
 		return value / 1.013869665424;
+	}
+	/// Converts the supplied Metric Horse Power value to Watts
+	/// # Arguments
+	/// * `value` - The Metric Horse Power input value
+	pub fn to_watts(value: f64) -> f64 {
+		return value * 735.49875;
+	}
+	/// Converts the supplied Metric Horse Power value to Kilowatts
+	/// # Arguments
+	/// * `value` - The Metric Horse Power input value
+	pub fn to_kilowatts(value: f64) -> f64 {
+		return value * 0.73549875;
+	}
+	/// Converts the supplied Metric Horse Power value to Megawatts
+	/// # Arguments
+	/// * `value` - The Metric Horse Power input value
+	pub fn to_megawatts(value: f64) -> f64 {
+		return value * 0.00073549875;
+	}
+	/// Converts the supplied Metric Horse Power value to Btu Per Hour
+	/// # Arguments
+	/// * `value` - The Metric Horse Power input value
+	pub fn to_btu_per_hour(value: f64) -> f64 {
+		return value * 2509.6259059885599;
+	}
+}
+/// Watts conversion functions
+pub mod watts {
+	/// Converts the supplied Watts value to Mechanical Horse Power
+	/// # Arguments
+	/// * `value` - The Watts input value
+	pub fn to_mechanical_horse_power(value: f64) -> f64 {
+		return value / 745.69987158227022;
+	}
+	/// Converts the supplied Watts value to Metric Horse Power
+	/// # Arguments
+	/// * `value` - The Watts input value
+	pub fn to_metric_horse_power(value: f64) -> f64 {
+		return value / 735.49875;
+	}
+	/// Converts the supplied Watts value to Kilowatts
+	/// # Arguments
+	/// * `value` - The Watts input value
+	pub fn to_kilowatts(value: f64) -> f64 {
+		return value / 1000.0;
+	}
+	/// Converts the supplied Watts value to Megawatts
+	/// # Arguments
+	/// * `value` - The Watts input value
+	pub fn to_megawatts(value: f64) -> f64 {
+		return value / 1.0e+6;
+	}
+	/// Converts the supplied Watts value to Btu Per Hour
+	/// # Arguments
+	/// * `value` - The Watts input value
+	pub fn to_btu_per_hour(value: f64) -> f64 {
+		return value * 3.4121416331279419;
 	}
 }

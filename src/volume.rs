@@ -102,7 +102,7 @@ pub mod cubic_feet {
 	/// # Arguments
 	/// * `value` - The Cubic Feet input value
 	pub fn to_u_s_cups(value: f64) -> f64 {
-		return value * 117.987;
+		return value * 119.68831168831169;
 	}
 	/// Converts the supplied Cubic Feet value to Cubic Metres
 	/// # Arguments
@@ -219,7 +219,7 @@ pub mod cubic_inches {
 	/// # Arguments
 	/// * `value` - The Cubic Inches input value
 	pub fn to_u_s_cups(value: f64) -> f64 {
-		return value / 14.6457;
+		return value / 14.4375;
 	}
 	/// Converts the supplied Cubic Inches value to Cubic Metres
 	/// # Arguments
@@ -336,7 +336,7 @@ pub mod cubic_metres {
 	/// # Arguments
 	/// * `value` - The Cubic Metres input value
 	pub fn to_u_s_cups(value: f64) -> f64 {
-		return value * 4166.67;
+		return value / 0.0002365882365;
 	}
 	/// Converts the supplied Cubic Metres value to Cubic Feet
 	/// # Arguments
@@ -1038,7 +1038,7 @@ pub mod oil_barrels {
 	/// # Arguments
 	/// * `value` - The Oil Barrels input value
 	pub fn to_u_s_cups(value: f64) -> f64 {
-		return value * 662.447;
+		return value * 672.0;
 	}
 	/// Converts the supplied Oil Barrels value to Cubic Metres
 	/// # Arguments
@@ -1623,25 +1623,25 @@ pub mod u_s_cups {
 	/// # Arguments
 	/// * `value` - The US Cups input value
 	pub fn to_cubic_metres(value: f64) -> f64 {
-		return value / 4166.67;
+		return value * 0.0002365882365;
 	}
 	/// Converts the supplied US Cups value to Cubic Feet
 	/// # Arguments
 	/// * `value` - The US Cups input value
 	pub fn to_cubic_feet(value: f64) -> f64 {
-		return value / 117.987;
+		return value / 119.68831168831169;
 	}
 	/// Converts the supplied US Cups value to Cubic Inches
 	/// # Arguments
 	/// * `value` - The US Cups input value
 	pub fn to_cubic_inches(value: f64) -> f64 {
-		return value * 14.6457;
+		return value * 14.4375;
 	}
 	/// Converts the supplied US Cups value to Oil Barrels
 	/// # Arguments
 	/// * `value` - The US Cups input value
 	pub fn to_oil_barrels(value: f64) -> f64 {
-		return value / 662.447;
+		return value / 672.0;
 	}
 }
 /// US Fluid Ounces conversion functions

@@ -12,13 +12,13 @@ pub mod gigahertz {
 	/// # Arguments
 	/// * `value` - The Gigahertz input value
 	pub fn to_hertz(value: f64) -> f64 {
-		return value * 1e+9;
+		return value * 1.0e+9;
 	}
 	/// Converts the supplied Gigahertz value to Kilohertz
 	/// # Arguments
 	/// * `value` - The Gigahertz input value
 	pub fn to_kilohertz(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Gigahertz value to Megahertz
 	/// # Arguments
@@ -39,13 +39,13 @@ pub mod hertz {
 	/// # Arguments
 	/// * `value` - The Hertz input value
 	pub fn to_megahertz(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 	/// Converts the supplied Hertz value to Gigahertz
 	/// # Arguments
 	/// * `value` - The Hertz input value
 	pub fn to_gigahertz(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
 	}
 }
 /// Kilohertz conversion functions
@@ -66,7 +66,7 @@ pub mod kilohertz {
 	/// # Arguments
 	/// * `value` - The Kilohertz input value
 	pub fn to_gigahertz(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 }
 /// Megahertz conversion functions
@@ -75,7 +75,7 @@ pub mod megahertz {
 	/// # Arguments
 	/// * `value` - The Megahertz input value
 	pub fn to_hertz(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Megahertz value to Kilohertz
 	/// # Arguments

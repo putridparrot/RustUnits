@@ -12,25 +12,25 @@ pub mod centuries {
 	/// # Arguments
 	/// * `value` - The Centuries input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 3.154e+18;
+		return value * 3.1536e+18;
 	}
 	/// Converts the supplied Centuries value to Microseconds
 	/// # Arguments
 	/// * `value` - The Centuries input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 3.154e+15;
+		return value * 3153600000000000.0;
 	}
 	/// Converts the supplied Centuries value to Milliseconds
 	/// # Arguments
 	/// * `value` - The Centuries input value
 	pub fn to_milliseconds(value: f64) -> f64 {
-		return value * 3.154e+12;
+		return value * 3153600000000.0;
 	}
 	/// Converts the supplied Centuries value to Seconds
 	/// # Arguments
 	/// * `value` - The Centuries input value
 	pub fn to_seconds(value: f64) -> f64 {
-		return value * 3.154e+9;
+		return value * 3153600000.0;
 	}
 	/// Converts the supplied Centuries value to Minutes
 	/// # Arguments
@@ -54,7 +54,7 @@ pub mod centuries {
 	/// # Arguments
 	/// * `value` - The Centuries input value
 	pub fn to_weeks(value: f64) -> f64 {
-		return value * 5214.29;
+		return value * 5214.2857142857143;
 	}
 	/// Converts the supplied Centuries value to Months
 	/// # Arguments
@@ -123,7 +123,7 @@ pub mod days {
 	/// # Arguments
 	/// * `value` - The Days input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 30.4167;
+		return value / 30.416666666666667;
 	}
 	/// Converts the supplied Days value to Years
 	/// # Arguments
@@ -150,25 +150,25 @@ pub mod decades {
 	/// # Arguments
 	/// * `value` - The Decades input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 3.154e+17;
+		return value * 315360000000000000.0;
 	}
 	/// Converts the supplied Decades value to Microseconds
 	/// # Arguments
 	/// * `value` - The Decades input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 3.154e+14;
+		return value * 315360000000000.0;
 	}
 	/// Converts the supplied Decades value to Milliseconds
 	/// # Arguments
 	/// * `value` - The Decades input value
 	pub fn to_milliseconds(value: f64) -> f64 {
-		return value * 3.154e+11;
+		return value * 315360000000.0;
 	}
 	/// Converts the supplied Decades value to Seconds
 	/// # Arguments
 	/// * `value` - The Decades input value
 	pub fn to_seconds(value: f64) -> f64 {
-		return value * 3.154e+8;
+		return value * 315360000.0;
 	}
 	/// Converts the supplied Decades value to Minutes
 	/// # Arguments
@@ -192,7 +192,7 @@ pub mod decades {
 	/// # Arguments
 	/// * `value` - The Decades input value
 	pub fn to_weeks(value: f64) -> f64 {
-		return value * 521.429;
+		return value * 521.42857142857143;
 	}
 	/// Converts the supplied Decades value to Months
 	/// # Arguments
@@ -261,7 +261,7 @@ pub mod hours {
 	/// # Arguments
 	/// * `value` - The Hours input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 730.001;
+		return value / 730.0;
 	}
 	/// Converts the supplied Hours value to Years
 	/// # Arguments
@@ -300,13 +300,13 @@ pub mod microseconds {
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_seconds(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 	/// Converts the supplied Microseconds value to Minutes
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_minutes(value: f64) -> f64 {
-		return value / 6e+7;
+		return value / 6.0e+7;
 	}
 	/// Converts the supplied Microseconds value to Hours
 	/// # Arguments
@@ -330,25 +330,25 @@ pub mod microseconds {
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 2629746000000.0;
+		return value / 2.628e+12;
 	}
 	/// Converts the supplied Microseconds value to Years
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_years(value: f64) -> f64 {
-		return value / 3.154e+13;
+		return value / 31536000000000.0;
 	}
 	/// Converts the supplied Microseconds value to Decades
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_decades(value: f64) -> f64 {
-		return value / 3.154e+14;
+		return value / 315360000000000.0;
 	}
 	/// Converts the supplied Microseconds value to Centuries
 	/// # Arguments
 	/// * `value` - The Microseconds input value
 	pub fn to_centuries(value: f64) -> f64 {
-		return value / 3.154e+15;
+		return value / 3153600000000000.0;
 	}
 }
 /// Milliseconds conversion functions
@@ -357,7 +357,7 @@ pub mod milliseconds {
 	/// # Arguments
 	/// * `value` - The Milliseconds input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Milliseconds value to Microseconds
 	/// # Arguments
@@ -399,25 +399,25 @@ pub mod milliseconds {
 	/// # Arguments
 	/// * `value` - The Milliseconds input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 2629746000.0;
+		return value / 2.628e+9;
 	}
 	/// Converts the supplied Milliseconds value to Years
 	/// # Arguments
 	/// * `value` - The Milliseconds input value
 	pub fn to_years(value: f64) -> f64 {
-		return value / 31556952000.0;
+		return value / 31536000000.0;
 	}
 	/// Converts the supplied Milliseconds value to Decades
 	/// # Arguments
 	/// * `value` - The Milliseconds input value
 	pub fn to_decades(value: f64) -> f64 {
-		return value / 3.154e+11;
+		return value / 315360000000.0;
 	}
 	/// Converts the supplied Milliseconds value to Centuries
 	/// # Arguments
 	/// * `value` - The Milliseconds input value
 	pub fn to_centuries(value: f64) -> f64 {
-		return value / 3.154e+12;
+		return value / 3153600000000.0;
 	}
 }
 /// Minutes conversion functions
@@ -426,13 +426,13 @@ pub mod minutes {
 	/// # Arguments
 	/// * `value` - The Minutes input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 6e+10;
+		return value * 6.0e+10;
 	}
 	/// Converts the supplied Minutes value to Microseconds
 	/// # Arguments
 	/// * `value` - The Minutes input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 6e+7;
+		return value * 6.0e+7;
 	}
 	/// Converts the supplied Minutes value to Milliseconds
 	/// # Arguments
@@ -495,19 +495,19 @@ pub mod months {
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 2629746000000000.0;
+		return value * 2.628e+15;
 	}
 	/// Converts the supplied Months value to Microseconds
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 2629746000000.0;
+		return value * 2.628e+12;
 	}
 	/// Converts the supplied Months value to Milliseconds
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_milliseconds(value: f64) -> f64 {
-		return value * 2629746000.0;
+		return value * 2.628e+9;
 	}
 	/// Converts the supplied Months value to Seconds
 	/// # Arguments
@@ -525,19 +525,19 @@ pub mod months {
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_hours(value: f64) -> f64 {
-		return value * 730.001;
+		return value * 730.0;
 	}
 	/// Converts the supplied Months value to Days
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_days(value: f64) -> f64 {
-		return value * 30.4167;
+		return value * 30.416666666666667;
 	}
 	/// Converts the supplied Months value to Weeks
 	/// # Arguments
 	/// * `value` - The Months input value
 	pub fn to_weeks(value: f64) -> f64 {
-		return value * 4.34524;
+		return value * 4.3452380952380952;
 	}
 	/// Converts the supplied Months value to Years
 	/// # Arguments
@@ -570,19 +570,19 @@ pub mod nanoseconds {
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_milliseconds(value: f64) -> f64 {
-		return value / 1e+6;
+		return value / 1.0e+6;
 	}
 	/// Converts the supplied Nanoseconds value to Seconds
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_seconds(value: f64) -> f64 {
-		return value / 1e+9;
+		return value / 1.0e+9;
 	}
 	/// Converts the supplied Nanoseconds value to Minutes
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_minutes(value: f64) -> f64 {
-		return value / 6e+10;
+		return value / 6.0e+10;
 	}
 	/// Converts the supplied Nanoseconds value to Hours
 	/// # Arguments
@@ -606,25 +606,25 @@ pub mod nanoseconds {
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 2629746000000000.0;
+		return value / 2.628e+15;
 	}
 	/// Converts the supplied Nanoseconds value to Years
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_years(value: f64) -> f64 {
-		return value / 3.154e+16;
+		return value / 31536000000000000.0;
 	}
 	/// Converts the supplied Nanoseconds value to Decades
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_decades(value: f64) -> f64 {
-		return value / 3.154e+17;
+		return value / 315360000000000000.0;
 	}
 	/// Converts the supplied Nanoseconds value to Centuries
 	/// # Arguments
 	/// * `value` - The Nanoseconds input value
 	pub fn to_centuries(value: f64) -> f64 {
-		return value / 3.154e+18;
+		return value / 3.1536e+18;
 	}
 }
 /// Seconds conversion functions
@@ -633,13 +633,13 @@ pub mod seconds {
 	/// # Arguments
 	/// * `value` - The Seconds input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 1e+9;
+		return value * 1.0e+9;
 	}
 	/// Converts the supplied Seconds value to Microseconds
 	/// # Arguments
 	/// * `value` - The Seconds input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 1e+6;
+		return value * 1.0e+6;
 	}
 	/// Converts the supplied Seconds value to Milliseconds
 	/// # Arguments
@@ -687,13 +687,13 @@ pub mod seconds {
 	/// # Arguments
 	/// * `value` - The Seconds input value
 	pub fn to_decades(value: f64) -> f64 {
-		return value / 3.154e+8;
+		return value / 315360000.0;
 	}
 	/// Converts the supplied Seconds value to Centuries
 	/// # Arguments
 	/// * `value` - The Seconds input value
 	pub fn to_centuries(value: f64) -> f64 {
-		return value / 3.154e+9;
+		return value / 3153600000.0;
 	}
 }
 /// Weeks conversion functions
@@ -744,25 +744,25 @@ pub mod weeks {
 	/// # Arguments
 	/// * `value` - The Weeks input value
 	pub fn to_months(value: f64) -> f64 {
-		return value / 4.34524;
+		return value / 4.3452380952380952;
 	}
 	/// Converts the supplied Weeks value to Years
 	/// # Arguments
 	/// * `value` - The Weeks input value
 	pub fn to_years(value: f64) -> f64 {
-		return value / 52.143;
+		return value / 52.142857142857143;
 	}
 	/// Converts the supplied Weeks value to Decades
 	/// # Arguments
 	/// * `value` - The Weeks input value
 	pub fn to_decades(value: f64) -> f64 {
-		return value / 521.429;
+		return value / 521.42857142857143;
 	}
 	/// Converts the supplied Weeks value to Centuries
 	/// # Arguments
 	/// * `value` - The Weeks input value
 	pub fn to_centuries(value: f64) -> f64 {
-		return value / 5214.29;
+		return value / 5214.2857142857143;
 	}
 }
 /// Years conversion functions
@@ -771,19 +771,19 @@ pub mod years {
 	/// # Arguments
 	/// * `value` - The Years input value
 	pub fn to_nanoseconds(value: f64) -> f64 {
-		return value * 3.154e+16;
+		return value * 31536000000000000.0;
 	}
 	/// Converts the supplied Years value to Microseconds
 	/// # Arguments
 	/// * `value` - The Years input value
 	pub fn to_microseconds(value: f64) -> f64 {
-		return value * 3.154e+13;
+		return value * 31536000000000.0;
 	}
 	/// Converts the supplied Years value to Milliseconds
 	/// # Arguments
 	/// * `value` - The Years input value
 	pub fn to_milliseconds(value: f64) -> f64 {
-		return value * 31556952000.0;
+		return value * 31536000000.0;
 	}
 	/// Converts the supplied Years value to Seconds
 	/// # Arguments
@@ -813,7 +813,7 @@ pub mod years {
 	/// # Arguments
 	/// * `value` - The Years input value
 	pub fn to_weeks(value: f64) -> f64 {
-		return value * 52.143;
+		return value * 52.142857142857143;
 	}
 	/// Converts the supplied Years value to Months
 	/// # Arguments
