@@ -12,18 +12,38 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+      id-token: write # Sign in to crates.io with trusted publishing
+
     steps:
       - uses: actions/checkout@v7
       - name: Build
         run: cargo build --verbose
       - name: Run tests
         run: cargo test --verbose
-
-      # - uses: actions-rs/toolchain@v1
-      #   with:
-      #     toolchain: stable
-      #     override: true
-      # - uses: katyo/publish-crates@v1
-      #   with:
-      #     registry-token: ${{ secrets.CRATES_TOKEN }}      
-      
+      # Pull requests and manual runs on other branches only build, test and check the package
+      - name: Check package
+        run: cargo package
+      - name: Check whether this version is already published
+        if: github.ref == 'refs/heads/main'
+        id: version
+        run: |
+          version=$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[0].version')
+          status=$(curl -s -o /dev/null -w '%{http_code}' -A 'RustUnits-build' "https://crates.io/api/v1/crates/unit-conversions/$version")
+          echo "unit-conversions $version: crates.io returned $status"
+          case "$status" in
+            200) echo "publish=false" >> "$GITHUB_OUTPUT" ;;
+            404) echo "publish=true" >> "$GITHUB_OUTPUT" ;;
+            *) exit 1 ;;
+          esac
+      # Uses the trusted publisher set up on crates.io, which names this repository and workflow file
+      - name: Log in to crates.io
+        if: steps.version.outputs.publish == 'true'
+        id: crates-login
+        uses: rust-lang/crates-io-auth-action@v1
+      - name: Publish to crates.io
+        if: steps.version.outputs.publish == 'true'
+        run: cargo publish
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.crates-login.outputs.token }}
