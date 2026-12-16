@@ -5,10 +5,4 @@ cargo test --verbose
 
 # Deploy to crates.io
 
-Change Cargo.toml package version
-
-cargo login abcdefghijklmnopqrstuvwxyz
-
-where abcdefghijklmnopqrstuvwxyz is you key
-	
-cargo publish
+Increase the version in Cargo.toml and merge to main. The Build workflow publishes any version that isn't on crates.io yet, using the trusted publisher set up on crates.io.

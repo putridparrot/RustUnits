@@ -9,6 +9,10 @@ The main aim for this project is to produce conversion functions for the various
 
 Package available via [crates.io](https://crates.io/crates/unit-conversions)
 
+```
+cargo add unit-conversions
+```
+
 ### Unit conversions also available for 
 
 [C#](https://github.com/putridparrot/PutridParrot.Units)  
